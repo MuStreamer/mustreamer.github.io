@@ -363,6 +363,55 @@ header.site-header {
   transform: translateY(-2px);
 }
 
+.social-pill-btn.social-kofi {
+  border-color: rgba(255, 94, 91, 0.42);
+  background: linear-gradient(135deg, rgba(255, 94, 91, 0.14), rgba(255, 149, 0, 0.14));
+}
+
+.social-pill-btn.social-kofi:hover {
+  border-color: rgba(255, 130, 91, 0.78);
+  background: linear-gradient(135deg, rgba(255, 94, 91, 0.26), rgba(255, 149, 0, 0.26));
+  transform: translateY(-2px);
+}
+
+.nav-social-link.social-kofi:hover {
+  color: #ffffff;
+  background: linear-gradient(135deg, #ff5e5b 0%, #ff8c38 100%);
+  border-color: rgba(255, 110, 91, 0.75);
+  box-shadow: 0 4px 16px rgba(255, 94, 91, 0.36);
+  transform: translateY(-1px);
+}
+
+.kofi-story-box {
+  margin-top: 26px;
+  padding: 20px 22px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(255, 94, 91, 0.08), rgba(255, 149, 0, 0.07));
+  border: 1px solid rgba(255, 120, 82, 0.3);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.kofi-story-copy {
+  flex: 1 1 280px;
+}
+
+.kofi-story-copy h3 {
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+}
+
+.kofi-story-copy p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
 /* MuDJ & MuAI Coming Soon Aurora Spotlight */
 .mudj-aurora-banner {
   margin-top: 34px;
