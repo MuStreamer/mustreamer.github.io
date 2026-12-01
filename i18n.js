@@ -62,7 +62,18 @@
       "features.badge": "Acoustic Engineering • Apple v1.1 &amp; Win/Android v1.2",
       "features.title": "Built by Audiophiles, for Audiophiles",
       "features.subtitle": "Every source and technology you need to overcome legacy protocol limits and enjoy every musical nuance.",
-      "features.newTag": "New in 1.0.1",
+      "features.newTag": "v1.2",
+      "social.instagram": "Instagram @mustreamer",
+      "social.reddit": "Reddit r/mustreamer",
+      "muai.badge": "COMING SOON • NEXT UPDATE",
+      "muai.title": "MuDJ &amp; MuAI: Your Personal Hi-Fi DJ",
+      "muai.desc": "Ask for a mood, genre, or tracks similar to what's playing: <strong>MuDJ</strong> builds 24-bit Hi-Res sets without repeats, learns from your skips, and introduces tracks with a natural studio voice. With <strong>MuAI</strong> you can chat about your catalog and discover audiophile recordings using your own local API key (BYOK) or the built-in free engine.",
+      "muai.p1": "🎧 24-bit Sets on Qobuz &amp; TIDAL",
+      "muai.p2": "🎙️ Neural DJ Voice &amp; Radio Personas",
+      "muai.p3": "🔒 100% Local API Keys (BYOK)",
+      "muai.cardKicker": "MUDJ LIVE • 24-BIT / 96 KHZ SET",
+      "muai.cardTitle": "Late-Night Jazz &amp; Warm Vocals",
+      "muai.cardQuote": "“Opening with a warm analog master, then gently lifting the dynamics without repeating any recent tracks.”",
       "features.c7Title": "Worldwide Live Radio (50,000+)",
       "features.c7Desc": "Stations from 224 countries and audiophile lossless FLAC streams with live now-playing titles. Save Favorites, set quick P1–P6 Presets, add custom URLs, and export/import .M3U backups.",
       "features.c8Title": "Podcasts &amp; Daily Episodes",
@@ -79,11 +90,11 @@
       "features.c4Desc": "Instant discovery of network streamers, all-in-ones, and Wi-Fi DACs. Predictive anti-jitter buffering ensures rock-solid continuity even on busy wireless networks.",
       "features.c5Title": "Equalizer & Room Correction",
       "features.c5Desc": "10-band parametric equalizer with audiophile presets or fine-grained customization tailored to your room acoustics.",
-      "features.c6Title": "Dark Hi-Fi Interface",
-      "features.c6Desc": "Pure elegance in Hi-Fi orange and titanium black. Crisp typography, ultra-high-resolution artwork, and controls designed to feel intuitive and effortless.",
+      "features.c6Title": "Liquid Glass, Petrol Blue &amp; Playlists",
+      "features.c6Desc": "Dark Liquid Glass interface customizable with Hi-Fi Orange and Classic Petrol Blue accents, ultra-high-resolution artwork, and full Qobuz, TIDAL &amp; local Playlist management.",
       "signal.badge": "BIT-PERFECT SIGNAL PATH",
       "signal.title": "How MuStreamer eliminates dropouts on Hi-Fi streamers",
-      "signal.subtitle": "Compare both audio engine modes in real time: choose between local decoding on your Mac/iPhone or native FLAC pass-through to your streamer's DAC.",
+      "signal.subtitle": "Compare all three audio engine modes in real time: Local WAV with 64-bit DSP, Pure FLAC Pass-Through, or Cloud Direct straight to your streamer's DAC.",
       "signal.modeWav": "⚡ Local WAV (64-Bit DSP)",
       "signal.modeFlac": "📡 Pure FLAC (Pass-Through)",
       "signal.s1Kicker": "Lossless Source",
@@ -143,7 +154,7 @@
       "specs.r5Label": "Platforms",
       "specs.r5Soon": "🪟 <strong>Windows 10/11 (64-bit)</strong> &bull; 🤖 <strong>Android 8.0+</strong> — Available Now (v1.2)!",
       "specs.r6Label": "Languages &amp; Version",
-      "specs.r6Val": "<strong>8 languages</strong> (IT, EN, FR, DE, ES, PT, NL, JA) &bull; <strong>Apple v1.1.0</strong> &bull; <strong>Windows &amp; Android v1.2.0</strong>",
+      "specs.r6Val": "<strong>8 languages</strong> (IT, EN, FR, DE, ES, PT, NL, JA) &bull; <strong>Apple v1.2.0</strong> &bull; <strong>Windows &amp; Android v1.2.0</strong>",
       "footer.home": "Home",
       "footer.privacy": "Privacy Policy",
       "footer.support": "Support & Contact",
@@ -151,7 +162,7 @@
       "footer.disclaimer": "<em>Legal & Trademarks Notice:</em> Naim, Mu-so, Qobuz, and TIDAL are registered trademarks of their respective owners and are mentioned here solely for descriptive and hardware/software compatibility purposes. MuStreamer is an independent application crafted by enthusiasts for the Hi-Fi community.",
       "privacy.badge": "Official Document",
       "privacy.title": "Privacy Policy",
-      "privacy.updated": "Last updated: November 25, 2026",
+      "privacy.updated": "Last updated: December 1, 2026",
       "privacy.s1Title": "1. Our Privacy Philosophy",
       "privacy.s1Text": "MuStreamer was built for lovers of music and high-fidelity sound. We firmly believe your listening habits and personal data belong exclusively to you. For this reason, <strong>MuStreamer DOES NOT collect, store on remote servers, or sell any of your personal data or listening statistics to third parties</strong>.",
       "privacy.s2Title": "2. Streaming Service Credentials (Qobuz & TIDAL)",
@@ -163,8 +174,8 @@
       "privacy.s3Text": "MuStreamer discovers compatible speakers and streamers on your local Wi-Fi or Ethernet network using the standard SSDP / UPnP protocol. This process takes place <strong>entirely within your local network (LAN)</strong> and never sends data or IP addresses externally.",
       "privacy.s4Title": "4. Microphone & SPL Meter Permissions",
       "privacy.s4Text": "The Acoustic SPL Meter requires access to your built-in microphone to measure real-time sound pressure levels (dBA/dBC) at your listening spot. <strong>No audio samples are recorded, saved, or transmitted over the network</strong>: microphone audio is analyzed instantaneously in volatile memory and discarded immediately after measuring decibels.",
-      "privacy.s4bTitle": "5. Live Radio, Podcasts & Local Audio Files",
-      "privacy.s4bText": "Favorite Radio stations, P1–P6 Presets, custom URLs, and saved Podcasts stay stored exclusively on your device. Audio streams connect directly from your device to the selected broadcaster or RSS feed with no intermediary servers. When opening <strong>Local Audio Files</strong> (FLAC, WAV, AIFF, ALAC, MP3), MuStreamer reads tracks strictly via Apple Sandbox / Files app permissions: no local file is ever uploaded or shared externally.",
+      "privacy.s4bTitle": "5. Live Radio, Podcasts, Local Files &amp; AI Keys (BYOK)",
+      "privacy.s4bText": "Favorite Radio stations, P1–P6 Presets, custom URLs, and saved Podcasts stay stored exclusively on your device. When opening <strong>Local Audio Files</strong> (FLAC, WAV, AIFF, ALAC, MP3) on macOS, iOS, Windows, or Android, MuStreamer reads tracks locally and never uploads them. Any optional API keys for beta <strong>MuAI / MuDJ (BYOK)</strong> features are stored strictly on-device and sent directly over HTTPS only to your chosen AI provider (e.g., Google Gemini, OpenAI, Groq, OpenRouter, or local server), never through MuStreamer servers.",
       "privacy.s5Title": "6. Zero Tracking & No Third-Party Cookies",
       "privacy.s5Text": "The application contains no advertising trackers, profiling libraries, Google Analytics, or third-party frameworks that collect behavioral metrics.",
       "privacy.s6Title": "7. Privacy Contact",
@@ -1792,6 +1803,13 @@
       }
     } catch (_) {}
 
+    try {
+      const navLang = (navigator.language || "").slice(0, 2).toLowerCase();
+      if (isValidLang(navLang)) {
+        return navLang;
+      }
+    } catch (_) {}
+
     return "it";
   }
 
@@ -2064,13 +2082,14 @@
 
     mobileNavMenu.querySelectorAll(".mobile-nav-option").forEach((item) => {
       item.addEventListener("click", (e) => {
-        const target = item.getAttribute("data-mobile-target");
+        const rawTarget = item.getAttribute("data-mobile-target");
+        const target = rawTarget === "platforms" ? "home" : rawTarget;
         const rawHref = item.getAttribute("href") || "";
         const page = document.documentElement.getAttribute("data-page") || "index";
         if (page === "index" && MOBILE_SECTIONS.includes(target)) {
           e.preventDefault();
           if (isMobileViewport()) {
-            const hashTargetEl = rawHref === "#platforms" ? document.getElementById("platforms") : null;
+            const hashTargetEl = (rawHref === "#platforms" || rawTarget === "platforms") ? document.getElementById("platforms") : null;
             activateMobileSection(target, { scroll: !hashTargetEl, updateHash: true });
             if (hashTargetEl) {
               hashTargetEl.scrollIntoView({ behavior: "smooth", block: "start" });

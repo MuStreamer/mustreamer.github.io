@@ -183,6 +183,285 @@ header.site-header {
 
 .nav-links {
   display: none;
+  list-style: none;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: color 0.18s ease;
+  white-space: nowrap;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--accent-light);
+}
+
+@media (min-width: 1120px) {
+  .nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .mobile-nav-switcher {
+    display: none;
+  }
+
+  .brand {
+    justify-self: start;
+  }
+
+  .nav-links {
+    display: flex;
+  }
+}
+
+/* Official Social Icon Links (Instagram & Reddit) */
+.nav-social-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+
+.nav-social-link svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+}
+
+.nav-social-link.social-instagram:hover {
+  color: #ffffff;
+  background: linear-gradient(135deg, #f58529 0%, #dd2a7b 55%, #8134af 100%);
+  border-color: rgba(221, 42, 123, 0.65);
+  box-shadow: 0 4px 16px rgba(221, 42, 123, 0.35);
+  transform: translateY(-1px);
+}
+
+.nav-social-link.social-reddit:hover {
+  color: #ffffff;
+  background: #ff4500;
+  border-color: rgba(255, 69, 0, 0.7);
+  box-shadow: 0 4px 16px rgba(255, 69, 0, 0.35);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 520px) {
+  .nav-social-group {
+    display: none;
+  }
+}
+
+.mobile-nav-social-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  padding: 4px 4px 2px;
+}
+
+.mobile-nav-social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.mobile-nav-social-btn svg {
+  width: 15px;
+  height: 15px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.mobile-nav-social-btn.social-instagram:hover {
+  background: rgba(221, 42, 123, 0.2);
+  border-color: rgba(221, 42, 123, 0.5);
+  color: #ff9fd0;
+}
+
+.mobile-nav-social-btn.social-reddit:hover {
+  background: rgba(255, 69, 0, 0.2);
+  border-color: rgba(255, 69, 0, 0.5);
+  color: #ff9c78;
+}
+
+.social-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.social-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 9999px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  transition: var(--transition);
+}
+
+.social-pill-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.social-pill-btn.social-instagram {
+  border-color: rgba(221, 42, 123, 0.35);
+  background: linear-gradient(135deg, rgba(245, 133, 41, 0.12), rgba(221, 42, 123, 0.14), rgba(129, 52, 175, 0.14));
+}
+
+.social-pill-btn.social-instagram:hover {
+  border-color: rgba(221, 42, 123, 0.7);
+  background: linear-gradient(135deg, rgba(245, 133, 41, 0.24), rgba(221, 42, 123, 0.26), rgba(129, 52, 175, 0.24));
+  transform: translateY(-2px);
+}
+
+.social-pill-btn.social-reddit {
+  border-color: rgba(255, 69, 0, 0.38);
+  background: rgba(255, 69, 0, 0.11);
+}
+
+.social-pill-btn.social-reddit:hover {
+  border-color: rgba(255, 69, 0, 0.72);
+  background: rgba(255, 69, 0, 0.22);
+  transform: translateY(-2px);
+}
+
+/* MuDJ & MuAI Coming Soon Aurora Spotlight */
+.mudj-aurora-banner {
+  margin-top: 34px;
+  padding: clamp(22px, 3.6vw, 34px);
+  border-radius: var(--radius-xl);
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 107, 0, 0.2), transparent 44%),
+    radial-gradient(circle at 88% 82%, rgba(56, 189, 248, 0.16), transparent 46%),
+    linear-gradient(155deg, rgba(18, 22, 34, 0.94) 0%, rgba(11, 13, 21, 0.98) 100%);
+  border: 1px solid rgba(255, 133, 51, 0.36);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.mudj-aurora-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 9999px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: rgba(255, 107, 0, 0.18);
+  border: 1px solid rgba(255, 133, 51, 0.45);
+  color: var(--accent-light);
+  margin-bottom: 12px;
+}
+
+.mudj-aurora-banner h3 {
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  margin-bottom: 10px;
+}
+
+.mudj-aurora-banner p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.mudj-aurora-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.mudj-aurora-pill {
+  padding: 6px 12px;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--text-primary);
+}
+
+.mudj-aurora-visual {
+  padding: 20px;
+  border-radius: var(--radius-lg);
+  background: rgba(8, 10, 16, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mudj-aurora-wave {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mudj-medallion-dot {
+  width: 46px;
+  height: 46px;
+  border-radius: 15px;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, #ff6b00 0%, #ff9a3c 48%, #38bdf8 100%);
+  box-shadow: 0 8px 24px rgba(255, 107, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+}
+
+@media (max-width: 860px) {
+  .mudj-aurora-banner {
+    grid-template-columns: 1fr;
+  }
+
+  .platforms-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .header-cta {
@@ -412,6 +691,7 @@ header.site-header {
   display: inline-flex;
   align-items: center;
   gap: 14px;
+  min-height: 62px;
   background: #000000;
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.22);
@@ -420,6 +700,10 @@ header.site-header {
   text-decoration: none;
   transition: var(--transition);
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.5);
+}
+
+.hero-cta-discover {
+  min-height: 62px;
 }
 
 .app-store-btn:hover {
@@ -931,7 +1215,15 @@ footer.site-footer {
 
 .footer-nav {
   display: flex;
-  gap: 24px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 22px;
+}
+
+.footer-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .footer-nav a:hover {
@@ -1479,6 +1771,11 @@ footer.site-footer {
   transition: border-color 0.2s ease;
 }
 
+.community-field select option {
+  background-color: #0e1118;
+  color: #f8fafc;
+}
+
 .community-field input:focus,
 .community-field select:focus,
 .community-field textarea:focus {
@@ -1962,6 +2259,10 @@ footer.site-footer {
     text-align: center;
     border-radius: 10px;
   }
+
+  .signal-mode-switch .signal-mode-btn:nth-child(3) {
+    grid-column: 1 / -1;
+  }
 }
 
 /* ==========================================================================
@@ -2167,20 +2468,29 @@ footer.site-footer {
   }
 
   .hero-actions.show-all-downloads .hero-cta-mac-store svg,
-  .hero-actions.show-all-downloads .hero-cta-mac-dmg svg {
+  .hero-actions.show-all-downloads .hero-cta-mac-dmg svg,
+  .hero-actions.show-all-downloads .hero-cta-windows svg,
+  .hero-actions.show-all-downloads .hero-cta-android svg,
+  .hero-actions.show-all-downloads .hero-cta-ios svg {
     width: 20px;
     height: 20px;
   }
 
   .hero-actions.show-all-downloads .hero-cta-mac-store .caption,
-  .hero-actions.show-all-downloads .hero-cta-mac-dmg .caption {
+  .hero-actions.show-all-downloads .hero-cta-mac-dmg .caption,
+  .hero-actions.show-all-downloads .hero-cta-windows .caption,
+  .hero-actions.show-all-downloads .hero-cta-android .caption,
+  .hero-actions.show-all-downloads .hero-cta-ios .caption {
     font-size: 0.56rem;
     letter-spacing: 0.02em;
   }
 
   .hero-actions.show-all-downloads .hero-cta-mac-store .store-name,
-  .hero-actions.show-all-downloads .hero-cta-mac-dmg .store-name {
-    font-size: 0.82rem;
+  .hero-actions.show-all-downloads .hero-cta-mac-dmg .store-name,
+  .hero-actions.show-all-downloads .hero-cta-windows .store-name,
+  .hero-actions.show-all-downloads .hero-cta-android .store-name,
+  .hero-actions.show-all-downloads .hero-cta-ios .store-name {
+    font-size: 0.8rem;
     white-space: nowrap;
   }
 
