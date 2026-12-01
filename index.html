@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#08090c">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>MuStreamer 1.2 - Streaming Audiophile Bit-Perfect per Mac, iPhone, Windows & Android</title>
-  <meta id="metaDesc" name="description" content="MuStreamer è ora disponibile per Mac, iPhone, iPad, Windows 10/11 e Android: streaming Bit-Perfect 24-bit/192 kHz, 3 modalità (FLAC Puro, Cloud Diretto, WAV Locale), Qobuz, TIDAL, 50.000+ Radio FLAC, Podcast e strumenti Hi-Fi.">
+  <meta id="metaDesc" name="description" content="MuStreamer è ora disponibile per Mac, iPhone, iPad, Windows 10/11 e Android: streaming Bit-Perfect 24-bit/192 kHz, 3 modalità (FLAC Puro, Cloud Diretto, WAV Locale), Qobuz, 50.000+ Radio FLAC, Podcast e strumenti Hi-Fi.">
   <meta name="apple-itunes-app" content="app-id=6834350144">
   <meta name="robots" content="index, follow">
   <meta name="google-site-verification" content="jEijojMqZN0PzeMGrOBVJyZ8z1R-L2QBl49ekKjC9LM" />
@@ -19,18 +19,18 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
   <link rel="shortcut icon" href="/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=20261201">
+  <link rel="stylesheet" href="style.css?v=20261201b">
   
   <!-- Open Graph / Meta Social -->
   <meta property="og:site_name" content="MuStreamer">
   <meta property="og:title" content="MuStreamer 1.2 - Streaming Hi-Fi Bit-Perfect per Mac, iPhone, Windows & Android">
-  <meta property="og:description" content="Ora anche su Windows 10/11 e Android! Streaming Bit-Perfect 24-bit/192 kHz per Qobuz, TIDAL, 50.000+ Radio Live FLAC, Podcast, File Locali e streamer UPnP/DLNA.">
+  <meta property="og:description" content="Ora anche su Windows 10/11 e Android! Streaming Bit-Perfect 24-bit/192 kHz per Qobuz, 50.000+ Radio Live FLAC, Podcast, File Locali e streamer UPnP/DLNA.">
   <meta property="og:url" content="https://mustreamer.github.io/">
   <meta property="og:image" content="https://mustreamer.github.io/assets/windows-showcase.png">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MuStreamer 1.2 - Ora su Windows & Android oltre a Mac e iPhone">
-  <meta name="twitter:description" content="Streaming audiophile Bit-Perfect fino a 24-bit/192 kHz per Qobuz, TIDAL, Radio FLAC, Podcast e File Locali su Mac, iPhone, iPad, Windows 10/11 e Android.">
+  <meta name="twitter:description" content="Streaming audiophile Bit-Perfect fino a 24-bit/192 kHz per Qobuz, Radio FLAC, Podcast e File Locali su Mac, iPhone, iPad, Windows 10/11 e Android.">
   <meta name="twitter:image" content="https://mustreamer.github.io/assets/windows-showcase.png">
 
   <!-- Structured Data (Google Rich Results / Site Name) -->
@@ -54,7 +54,7 @@
         "installUrl": "https://mustreamer.github.io/downloads/MuStreamer-macOS.dmg",
         "softwareVersion": "1.2.0",
         "image": "https://mustreamer.github.io/assets/icon.png",
-        "description": "Riproduttore audiophile Bit-Perfect fino a 24-bit/192 kHz per Mac, iPhone, iPad, Windows 10/11 e Android con integrazione nativa Qobuz e TIDAL, 50.000+ Radio Live FLAC, Podcast universali, File Locali Hi-Res, 3 modalità di streaming UPnP/DLNA (FLAC Puro, Cloud Diretto, WAV Locale) e strumenti Hi-Fi.",
+        "description": "Riproduttore audiophile Bit-Perfect fino a 24-bit/192 kHz per Mac, iPhone, iPad, Windows 10/11 e Android con integrazione nativa Qobuz, 50.000+ Radio Live FLAC, Podcast universali, File Locali Hi-Res, 3 modalità di streaming UPnP/DLNA (FLAC Puro, Cloud Diretto, WAV Locale) e strumenti Hi-Fi.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -184,6 +184,19 @@
     </div>
   </header>
 
+  <!-- Avviso di servizio: TIDAL temporaneamente sospeso -->
+  <div class="service-notice" id="serviceNotice" role="status">
+    <div class="container service-notice-inner">
+      <span class="service-notice-icon" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+      </span>
+      <p class="service-notice-text" data-i18n="notice.tidal"><strong>Supporto TIDAL temporaneamente sospeso.</strong> Stiamo lavorando a un'integrazione ufficiale con TIDAL. Qobuz, Radio Live, Podcast e File Locali funzionano normalmente.</p>
+      <button type="button" class="service-notice-close" id="serviceNoticeClose" aria-label="Chiudi avviso / Close notice">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+  </div>
+
   <!-- Hero Section -->
   <main>
     <section class="hero mobile-active" id="home" data-mobile-section="home">
@@ -193,10 +206,10 @@
           <span data-i18n="hero.badge">Novità v1.2 • Ora anche su Windows &amp; Android!</span>
         </div>
         
-        <h1 data-i18n="hero.title">Nuova vita al tuo impianto Hi-Fi.<br><span class="text-gradient">Zero compromessi sonori.</span></h1>
+        <h1 data-i18n="hero.title">Nuova vita al tuo impianto Hi&#8209;Fi.<br><span class="text-gradient">Zero compromessi sonori.</span></h1>
         
         <p class="lead" data-i18n="hero.lead">
-          MuStreamer è il riproduttore audiophile definitivo ora disponibile su <strong>Mac, iPhone, iPad, Windows 10/11 e Android</strong>. Unisce la purezza <strong>Bit-Perfect 24-bit/192 kHz</strong> di <strong>Qobuz</strong>, <strong>TIDAL</strong> e <strong>File Locali</strong> a <strong>50.000+ Radio Live FLAC</strong> e <strong>Podcast</strong>, con 3 modalità di streaming (<em>FLAC Puro</em>, <em>Cloud Diretto</em>, <em>WAV Locale</em>) per il tuo streamer UPnP.
+          MuStreamer è il riproduttore audiophile definitivo ora disponibile su <strong>Mac, iPhone, iPad, Windows 10/11 e Android</strong>. Unisce la purezza <strong>Bit-Perfect 24-bit/192 kHz</strong> di <strong>Qobuz</strong> e <strong>File Locali</strong> a <strong>50.000+ Radio Live FLAC</strong> e <strong>Podcast</strong>, con 3 modalità di streaming (<em>FLAC Puro</em>, <em>Cloud Diretto</em>, <em>WAV Locale</em>) per il tuo streamer UPnP.
         </p>
 
         <div class="hero-actions" id="download">
@@ -384,7 +397,7 @@
               <span class="platform-os-label">Android 8.0+ (ARM64)</span>
             </div>
             <h3 data-i18n="plat.andTitle">MuStreamer per Smartphone &amp; Tablet Android</h3>
-            <p data-i18n="plat.andDesc">Porta in tasca Qobuz Studio Master, TIDAL Max, 50.000+ Radio FLAC, Podcast e la tua libreria locale con trasmissione Bit-Perfect 24-bit/192 kHz verso Naim Mu-so e qualsiasi streamer UPnP.</p>
+            <p data-i18n="plat.andDesc">Porta in tasca Qobuz Studio Master, 50.000+ Radio FLAC, Podcast e la tua libreria locale con trasmissione Bit-Perfect 24-bit/192 kHz verso Naim Mu-so e qualsiasi streamer UPnP.</p>
             <div class="platform-shot-wrap">
               <img src="assets/android-showcase.png" alt="MuStreamer su Android" loading="lazy">
             </div>
@@ -463,7 +476,7 @@
           <!-- Card 3 -->
           <div class="feature-card">
             <div class="feature-icon">🎵</div>
-            <h3 data-i18n="features.c3Title">Qobuz & TIDAL Integrati</h3>
+            <h3 data-i18n="features.c3Title">Qobuz Integrati</h3>
             <p data-i18n="features.c3Desc">Libertà totale di ascolto. Accedi direttamente a cataloghi immensi, sfoglia le novità in studio master, i tuoi album e brani preferiti senza mai uscire dall'app.</p>
           </div>
 
@@ -485,7 +498,7 @@
           <div class="feature-card">
             <div class="feature-icon">🎨</div>
             <h3 data-i18n="features.c6Title">Liquid Glass, Blu Petrolio &amp; Playlist</h3>
-            <p data-i18n="features.c6Desc">Interfaccia scura Liquid Glass personalizzabile con accenti Arancione Hi-Fi e Blu Petrolio Classico, copertine ad altissima risoluzione e gestione completa delle Playlist Qobuz, TIDAL e locali.</p>
+            <p data-i18n="features.c6Desc">Interfaccia scura Liquid Glass personalizzabile con accenti Arancione Hi-Fi e Blu Petrolio Classico, copertine ad altissima risoluzione e gestione completa delle Playlist Qobuz e locali.</p>
           </div>
         </div>
 
@@ -499,7 +512,7 @@
             <h3 data-i18n="muai.title">MuDJ &amp; MuAI: il tuo DJ Hi-Fi personale</h3>
             <p data-i18n="muai.desc">Chiedi un genere, un'atmosfera o un brano simile a quello in ascolto: <strong>MuDJ</strong> costruisce scalette Hi-Res 24-bit senza ripetizioni, impara dai tuoi skip e presenta i brani con voce neurale da studio. Con <strong>MuAI</strong> puoi chattare sul tuo catalogo e scoprire incisioni audiophile usando la tua chiave API locale (BYOK) o il motore gratuito integrato.</p>
             <div class="mudj-aurora-pills">
-              <span class="mudj-aurora-pill" data-i18n="muai.p1">🎧 Scalette 24-bit su Qobuz &amp; TIDAL</span>
+              <span class="mudj-aurora-pill" data-i18n="muai.p1">🎧 Scalette 24-bit su Qobuz</span>
               <span class="mudj-aurora-pill" data-i18n="muai.p2">🎙️ Voce DJ Neurale &amp; Stili Radio</span>
               <span class="mudj-aurora-pill" data-i18n="muai.p3">🔒 Chiavi API 100% Locali (BYOK)</span>
             </div>
@@ -543,7 +556,7 @@
               <div class="signal-node-step">01</div>
               <div class="signal-node-icon">💿</div>
               <div class="signal-node-kicker" data-i18n="signal.s1Kicker">Sorgente Lossless</div>
-              <div class="signal-node-title" data-i18n="signal.s1Title">Qobuz • TIDAL • Radio • File</div>
+              <div class="signal-node-title" data-i18n="signal.s1Title">Qobuz • Radio • File</div>
               <div class="signal-node-meta" data-i18n="signal.s1Meta">Master FLAC fino a 24-bit / 192 kHz</div>
             </div>
 
@@ -668,7 +681,7 @@
             </p>
             <p data-i18n="story.p3">
               Per questo è nata <strong>MuStreamer</strong>: un'applicazione moderna, veloce e pensata da chi ascolta musica per soddisfare davvero le esigenze degli audiofili.
-              All'interno troverete strumenti di precisione come il <em>VU Meter analogico</em>, l'<em>analizzatore di spettro in tempo reale</em>, il <em>fonometro acustico</em> nel punto d'ascolto e un <em>generatore di segnali audio</em> (toni di prova a frequenza variabile, rumore rosa e bianco per la calibrazione). Non ci siamo limitati a Qobuz, ma abbiamo integrato anche TIDAL, così da garantire a tutti la massima libertà di scelta.
+              All'interno troverete strumenti di precisione come il <em>VU Meter analogico</em>, l'<em>analizzatore di spettro in tempo reale</em>, il <em>fonometro acustico</em> nel punto d'ascolto e un <em>generatore di segnali audio</em> (toni di prova a frequenza variabile, rumore rosa e bianco per la calibrazione).
             </p>
             <p data-i18n="story.p4">
               Inoltre, per chi possiede streamer o diffusori con CPU meno recenti, MuStreamer introduce una funzione fondamentale: la possibilità di scegliere se delegare la decodifica al Mac o all'iPhone, alleggerendo completamente lo stereo dal carico computazionale, oppure affidarla al DAC interno. In entrambi i casi il flusso viene gestito rigorosamente in <strong>Bit-Perfect</strong>, garantendo la massima purezza sonora possibile.
@@ -727,7 +740,7 @@
             </tr>
             <tr>
               <td data-i18n="specs.r3Label">Servizi &amp; Sorgenti</td>
-              <td data-i18n="specs.r3Val"><strong>Qobuz</strong> (Hi-Res FLAC) &bull; <strong>TIDAL</strong> (Max Hi-Res FLAC) &bull; <strong>50.000+ Radio Live</strong> (anche FLAC) &bull; <strong>Podcast RSS</strong> &bull; <strong>File Locali</strong></td>
+              <td data-i18n="specs.r3Val"><strong>Qobuz</strong> (Hi-Res FLAC) &bull; <strong>50.000+ Radio Live</strong> (anche FLAC) &bull; <strong>Podcast RSS</strong> &bull; <strong>File Locali</strong></td>
             </tr>
             <tr>
               <td data-i18n="specs.r4Label">Protocollo di Uscita</td>
@@ -799,7 +812,7 @@
       <div class="footer-disclaimer">
         <p data-i18n="footer.copy">&copy; 2026 MuStreamer. Tutti i diritti riservati.</p>
         <p style="margin-top: 8px;" data-i18n="footer.disclaimer">
-          <em>Nota Legale & Marchi:</em> Naim, Mu-so, Qobuz e TIDAL sono marchi registrati dei rispettivi proprietari e sono qui citati esclusivamente a scopo descrittivo e di compatibilità hardware/software. MuStreamer è un'applicazione indipendente sviluppata da appassionati per la comunità Hi-Fi.
+          <em>Nota Legale & Marchi:</em> Naim, Mu-so e Qobuz sono marchi registrati dei rispettivi proprietari e sono qui citati esclusivamente a scopo descrittivo e di compatibilità hardware/software. MuStreamer è un'applicazione indipendente sviluppata da appassionati per la comunità Hi-Fi.
         </p>
       </div>
     </div>
@@ -821,7 +834,7 @@
   </div>
 
   <!-- Multilingua i18n -->
-  <script src="i18n.js?v=20261201"></script>
+  <script src="i18n.js?v=20261201b"></script>
 
   <!-- Toggle interattivo Signal Path (WAV Locale / FLAC Puro / Cloud Diretto) -->
   <script>

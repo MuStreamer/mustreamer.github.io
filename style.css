@@ -3004,3 +3004,128 @@ footer.site-footer {
   flex-wrap: wrap;
   gap: 10px;
 }
+
+/* ==============================================================================
+   Avviso di servizio (banner sotto l'header)
+   ============================================================================== */
+.service-notice {
+  position: relative;
+  z-index: 5;
+  background:
+    linear-gradient(90deg, rgba(255, 107, 0, 0.16), rgba(255, 133, 51, 0.07) 55%, rgba(255, 107, 0, 0.12));
+  border-bottom: 1px solid rgba(255, 133, 51, 0.28);
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+.service-notice.is-closing { opacity: 0; transform: translateY(-6px); }
+.service-notice[hidden] { display: none; }
+.service-notice-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 11px;
+  padding-bottom: 11px;
+}
+.service-notice-icon {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: var(--accent-light);
+  background: rgba(255, 107, 0, 0.14);
+  box-shadow: 0 0 0 1px rgba(255, 133, 51, 0.25) inset;
+}
+.service-notice-text {
+  flex: 1 1 auto;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+.service-notice-text strong { color: var(--text-primary); font-weight: 700; }
+.service-notice-close {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.service-notice-close:hover { color: var(--text-primary); border-color: var(--border-focus); background: rgba(255, 107, 0, 0.12); }
+.service-notice-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 640px) {
+  .service-notice-inner { align-items: flex-start; gap: 10px; padding-top: 10px; padding-bottom: 10px; }
+  .service-notice-icon { width: 26px; height: 26px; }
+  .service-notice-text { font-size: 0.84rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .service-notice { transition: none; }
+}
+
+/* ==============================================================================
+   Rifinitura grafica 2026-12 (solo aggiunte: nessuna regola esistente rimossa)
+   ============================================================================== */
+html { scroll-behavior: smooth; }
+::selection { background: rgba(255, 107, 0, 0.35); color: #fff; }
+
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+
+.hero h1 { letter-spacing: -0.025em; }
+.section-head h2 { letter-spacing: -0.02em; }
+.text-gradient {
+  background: linear-gradient(120deg, #ffffff 0%, #ffd2ad 38%, #ff8533 72%, #ff6b00 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Header più solido quando si scorre la pagina */
+header.site-header { transition: background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; }
+header.site-header.is-scrolled {
+  background: rgba(8, 9, 12, 0.86);
+  border-bottom-color: rgba(255, 133, 51, 0.16);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* Schede: luce morbida in alto e bordo caldo al passaggio */
+.feature-card {
+  background:
+    radial-gradient(120% 70% at 50% -10%, rgba(255, 133, 51, 0.07), transparent 60%),
+    var(--bg-surface);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+.feature-card:hover .feature-icon { transform: scale(1.06); }
+.feature-icon { transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+.platform-card { transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease; }
+.platform-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 133, 51, 0.45);
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.5), 0 0 34px rgba(255, 107, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+/* Pulsanti di download: focus visibile da tastiera */
+.app-store-btn:focus-visible,
+.platform-action-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* Comparsa graduale delle sezioni (attiva solo se JavaScript è disponibile) */
+html.has-reveal .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+html.has-reveal .reveal.is-visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  html.has-reveal .reveal { opacity: 1; transform: none; transition: none; }
+  .feature-card:hover .feature-icon, .platform-card:hover { transform: none; }
+}
