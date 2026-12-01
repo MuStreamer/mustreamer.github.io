@@ -185,11 +185,19 @@ header.site-header {
   display: none;
   list-style: none;
   align-items: center;
-  gap: 20px;
+  justify-content: center;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.nav-links li {
+  flex-shrink: 0;
 }
 
 .nav-links a {
-  font-size: 0.88rem;
+  font-size: 0.85rem;
   font-weight: 600;
   color: var(--text-secondary);
   transition: color 0.18s ease;
@@ -199,27 +207,6 @@ header.site-header {
 .nav-links a:hover,
 .nav-links a.active {
   color: var(--accent-light);
-}
-
-@media (min-width: 1120px) {
-  .nav-container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-  }
-
-  .mobile-nav-switcher {
-    display: none;
-  }
-
-  .brand {
-    justify-self: start;
-  }
-
-  .nav-links {
-    display: flex;
-  }
 }
 
 /* Official Social Icon Links (Instagram & Reddit) */
@@ -264,7 +251,7 @@ header.site-header {
   transform: translateY(-1px);
 }
 
-@media (max-width: 520px) {
+@media (max-width: 900px) {
   .nav-social-group {
     display: none;
   }
@@ -1291,6 +1278,30 @@ footer.site-footer {
   display: block;
   position: relative;
   justify-self: start;
+}
+
+@media (min-width: 1180px) {
+  .nav-container {
+    max-width: 1280px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .mobile-nav-switcher {
+    display: none;
+  }
+
+  .brand {
+    justify-self: start;
+  }
+
+  .nav-links {
+    display: flex;
+    flex: 1 1 auto;
+    justify-content: center;
+  }
 }
 
 .mobile-nav-btn {
@@ -2333,6 +2344,12 @@ footer.site-footer {
 
   body {
     padding-top: calc(72px + env(safe-area-inset-top));
+  }
+
+  @media (max-width: 540px) {
+    body {
+      padding-top: calc(62px + env(safe-area-inset-top));
+    }
   }
 
   /* Tactile iOS press states */
