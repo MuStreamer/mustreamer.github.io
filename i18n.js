@@ -20,7 +20,61 @@
   };
 
   const TRANSLATIONS = {
+    "it": {
+      "signal.badge": "PERCORSO DEL SEGNALE BIT-PERFECT",
+      "signal.title": "Tre percorsi bit-perfect fino al tuo streamer",
+      "signal.subtitle": "Scegli come viaggia l'audio tra la sorgente, il tuo dispositivo e lo streamer: i campioni arrivano al DAC fino a 24-bit / 192 kHz senza ricampionamento.",
+      "signal.switchAria": "Modalità di invio allo streamer",
+      "signal.diagramAria": "Schema animato del percorso del segnale dalla sorgente allo streamer",
+      "signal.modeWav": "WAV Locale",
+      "signal.modeFlac": "FLAC Puro",
+      "signal.modeCloud": "Cloud Diretto",
+      "signal.svgSource": "Qobuz, radio, file",
+      "signal.svgSourceMeta": "fino a 24-bit / 192 kHz",
+      "signal.svgDevice": "Il tuo dispositivo",
+      "signal.svgStreamer": "Il tuo streamer",
+      "signal.svgStreamerMeta": "DAC e diffusori",
+      "signal.svgDevWav": "decodifica + DSP 64-bit",
+      "signal.svgDevFlac": "ponte HTTP byte-per-byte",
+      "signal.svgDevCloud": "invia solo l'indirizzo",
+      "signal.svgWireWav": "WAV LPCM 24/192",
+      "signal.svgWireFlac": "FLAC originale 1:1",
+      "signal.svgWireCloudArc": "HTTPS dal servizio",
+      "signal.svgWireCloudCtrl": "solo l'indirizzo",
+      "signal.bestWav": "IDEALE PER STREAMER DATATI &amp; DSP 64-BIT",
+      "signal.bestFlac": "BIT-PERFECT PREDEFINITO • RETE LEGGERA",
+      "signal.bestCloud": "IDEALE PER STREAMER MODERNI &amp; BATTERIA",
+      "signal.descWav": "<strong>WAV Locale:</strong> il dispositivo decodifica il FLAC in WAV LPCM bit-perfect (con DSP 64-bit, EQ e crossfeed facoltativi) e lo invia pronto allo streamer. Utile per streamer datati o lenti come il Naim Mu-so 1ª gen.",
+      "signal.descFlac": "<strong>FLAC Puro:</strong> il file FLAC originale passa intatto byte-per-byte tramite un ponte HTTP trasparente (zero decodifica e zero buffer RAM) e decodifica direttamente il DAC dello streamer.",
+      "signal.descCloud": "<strong>Cloud Diretto:</strong> il dispositivo manda solo l'indirizzo e lo streamer scarica direttamente da Qobuz via HTTPS (con fallback automatico al ponte FLAC sui modelli HTTP-only). Il telefono si può spegnere."
+    },
     "en": {
+      "signal.badge": "BIT-PERFECT SIGNAL PATH",
+      "signal.title": "Three bit-perfect paths to your streamer",
+      "signal.subtitle": "Choose how audio travels from the source through your device to your streamer: samples reach your DAC up to 24-bit / 192 kHz with zero resampling.",
+      "signal.switchAria": "Streamer transport mode",
+      "signal.diagramAria": "Animated signal path diagram from source to streamer",
+      "signal.modeWav": "Local WAV",
+      "signal.modeFlac": "Pure FLAC",
+      "signal.modeCloud": "Cloud Direct",
+      "signal.svgSource": "Qobuz, radio, files",
+      "signal.svgSourceMeta": "up to 24-bit / 192 kHz",
+      "signal.svgDevice": "Your device",
+      "signal.svgStreamer": "Your streamer",
+      "signal.svgStreamerMeta": "DAC & speakers",
+      "signal.svgDevWav": "decode + 64-bit DSP",
+      "signal.svgDevFlac": "byte-for-byte HTTP bridge",
+      "signal.svgDevCloud": "sends URL only",
+      "signal.svgWireWav": "Linear WAV 24/192",
+      "signal.svgWireFlac": "Original FLAC 1:1",
+      "signal.svgWireCloudArc": "HTTPS from service",
+      "signal.svgWireCloudCtrl": "URL only",
+      "signal.bestWav": "IDEAL FOR OLDER STREAMERS &amp; 64-BIT DSP",
+      "signal.bestFlac": "DEFAULT BIT-PERFECT • LIGHTWEIGHT LAN",
+      "signal.bestCloud": "IDEAL FOR MODERN STREAMERS &amp; BATTERY",
+      "signal.descWav": "<strong>Local WAV:</strong> your device decodes FLAC to bit-perfect LPCM WAV (with optional 64-bit DSP, EQ and crossfeed) and sends it ready to play. Ideal for older or slower streamers such as the 1st-gen Naim Mu-so.",
+      "signal.descFlac": "<strong>Pure FLAC:</strong> the original FLAC stream passes untouched byte-for-byte through a transparent local HTTP bridge (zero decoding, zero RAM buffering), while your streamer's DAC handles decoding.",
+      "signal.descCloud": "<strong>Cloud Direct:</strong> your device sends only the stream address while your streamer downloads directly from Qobuz over HTTPS (with automatic FLAC bridge fallback on HTTP-only models). You can turn off your phone.",
       "community.emptyTitle": "Your reviews will be the first",
       "community.emptyText": "Only <strong>real reviews</strong> from people who use MuStreamer are published here, sent through the form above and approved by the developer. No review is ever invented or edited. Using MuStreamer? Tell us about your experience!",
       "community.emptyCta": "Write your review",
@@ -101,31 +155,6 @@
       "features.c5Desc": "10-band parametric equalizer with audiophile presets or fine-grained customization tailored to your room acoustics.",
       "features.c6Title": "Liquid Glass, Petrol Blue &amp; Playlists",
       "features.c6Desc": "Dark Liquid Glass interface customizable with Hi-Fi Orange and Classic Petrol Blue accents, ultra-high-resolution artwork, and full Qobuz &amp; local Playlist management.",
-      "signal.badge": "BIT-PERFECT SIGNAL PATH",
-      "signal.title": "How MuStreamer eliminates dropouts on Hi-Fi streamers",
-      "signal.subtitle": "Compare all three audio engine modes in real time: Local WAV with 64-bit DSP, Pure FLAC Pass-Through, or Cloud Direct straight to your streamer's DAC.",
-      "signal.modeWav": "⚡ Local WAV (64-Bit DSP)",
-      "signal.modeFlac": "📡 Pure FLAC (Pass-Through)",
-      "signal.s1Kicker": "Lossless Source",
-      "signal.s1Title": "Qobuz • Radio • Files",
-      "signal.s1Meta": "Master FLAC up to 24-bit / 192 kHz",
-      "signal.s2Kicker": "MuStreamer Engine",
-      "signal.s2TitleWav": "Local Decoding + 64-Bit DSP",
-      "signal.s2TitleFlac": "FLAC HTTP Pass-Through Bridge",
-      "signal.s2MetaWav": "FLAC → PCM/WAV + EQ, Phase &amp; Range Seek",
-      "signal.s2MetaFlac": "Byte-for-byte relay with zero RAM recoding",
-      "signal.s3Kicker": "LAN / Wi-Fi Transport",
-      "signal.s3TitleWav": "Uncompressed Linear WAV",
-      "signal.s3TitleFlac": "Compressed Lossless FLAC",
-      "signal.s3MetaWav": "~0.2s start • 0% Streamer CPU load",
-      "signal.s3MetaFlac": "Lower Wi-Fi bandwidth • DAC decoding",
-      "signal.s4Kicker": "Your Hi-Fi System",
-      "signal.s4Title": "Naim • UPnP • AirPlay • USB DAC",
-      "signal.s4Meta": "100% Bit-Perfect • Zero Resampling",
-      "signal.noteBadgeWav": "IDEAL FOR NAIM MU-SO 1ST GEN &amp; 64-BIT DSP",
-      "signal.noteBadgeFlac": "IDEAL FOR HI-FI STREAMERS &amp; ETHERNET/WI-FI",
-      "signal.noteTextWav": "Offloading FLAC decoding to Mac, iPhone, Windows, or Android sends DAC-ready PCM/WAV with 64-bit parametric EQ and Instant HTTP Range Seek.",
-      "signal.noteTextFlac": "Forwards the original FLAC stream byte-for-byte over the local HTTP bridge without RAM buffering: also supports legacy streamers (incl. audio/x-flac for Mu-so 1st Gen).",
       "tools.badge": "Measurement Lab",
       "tools.title": "A Suite of Precision Tools",
       "tools.subtitle": "MuStreamer is more than a player: it integrates genuine acoustic analysis and calibration instruments praised by enthusiasts.",
@@ -257,13 +286,6 @@
       "plat.andB3": "Real-time Wi-Fi jitter monitoring and Ethernet/Wi-Fi streamer link diagnostics",
       "plat.andBtn": "Download Android v1.2 (.apk)",
       "plat.andReq": "Phones &amp; Tablets",
-      "signal.modeCloud": "☁️ Cloud Direct CDN",
-      "signal.s2TitleCloud": "Direct CDN → Streamer Handover",
-      "signal.s2MetaCloud": "Zero local proxy &bull; Certified CDN URL",
-      "signal.s3TitleCloud": "Direct HTTPS Stream → DAC",
-      "signal.s3MetaCloud": "Minimal app load &bull; Maximum battery life",
-      "signal.noteBadgeCloud": "IDEAL FOR MODERN STREAMERS &amp; CONTINUOUS PLAYBACK",
-      "signal.noteTextCloud": "Connects your compatible streamer directly to lossless CDN servers, minimizing CPU, battery, and LAN traffic on your phone or PC.",
       "modal.contactBtn": "Request Link / Support",
       "modal.guideBtn": "Guide &amp; FAQ",
       "modal.winTitle": "MuStreamer v1.2 for Windows Desktop",
@@ -274,6 +296,32 @@
       "modal.andReqs": "<strong>Requirements:</strong> Android 8.0+ (ARM64) &bull; Phone or Tablet on your local Wi-Fi network"
     },
     "fr": {
+      "signal.badge": "CHEMIN DU SIGNAL BIT-PERFECT",
+      "signal.title": "Trois chemins bit-perfect jusqu'à votre streamer",
+      "signal.subtitle": "Choisissez comment l'audio circule entre la source, votre appareil et le streamer : les échantillons atteignent votre DAC jusqu'en 24 bits / 192 kHz sans rééchantillonnage.",
+      "signal.switchAria": "Mode de transport vers le streamer",
+      "signal.diagramAria": "Schéma animé du chemin du signal de la source au streamer",
+      "signal.modeWav": "WAV Local",
+      "signal.modeFlac": "FLAC Pur",
+      "signal.modeCloud": "Cloud Direct",
+      "signal.svgSource": "Qobuz, radio, fichiers",
+      "signal.svgSourceMeta": "jusqu'à 24 bits / 192 kHz",
+      "signal.svgDevice": "Votre appareil",
+      "signal.svgStreamer": "Votre streamer",
+      "signal.svgStreamerMeta": "DAC et enceintes",
+      "signal.svgDevWav": "décodage + DSP 64 bits",
+      "signal.svgDevFlac": "pont HTTP bit à bit",
+      "signal.svgDevCloud": "envoie l'adresse seule",
+      "signal.svgWireWav": "WAV LPCM 24/192",
+      "signal.svgWireFlac": "FLAC d'origine 1:1",
+      "signal.svgWireCloudArc": "HTTPS du service",
+      "signal.svgWireCloudCtrl": "l'adresse seule",
+      "signal.bestWav": "IDÉAL POUR STREAMERS ANCIENS &amp; DSP 64 BITS",
+      "signal.bestFlac": "BIT-PERFECT PAR DÉFAUT • RÉSEAU LÉGER",
+      "signal.bestCloud": "IDÉAL POUR STREAMERS MODERNES &amp; BATTERIE",
+      "signal.descWav": "<strong>WAV Local :</strong> votre appareil décode le FLAC en WAV LPCM bit-perfect (DSP 64 bits, EQ et crossfeed en option) et l'envoie prêt au streamer. Utile pour les streamers anciens ou lents comme le Naim Mu-so 1re gén.",
+      "signal.descFlac": "<strong>FLAC Pur :</strong> le fichier FLAC d'origine passe intact octet par octet via un pont HTTP transparent (sans décodage ni tampon RAM), et le DAC du streamer décode lui-même.",
+      "signal.descCloud": "<strong>Cloud Direct :</strong> votre appareil n'envoie que l'adresse, et le streamer télécharge directement depuis Qobuz en HTTPS (bascule auto sur le pont FLAC pour les modèles HTTP-only). Votre téléphone peut s'éteindre.",
       "community.emptyTitle": "Les premiers avis viendront de vous",
       "community.emptyText": "Seuls des <strong>avis réels</strong> de personnes qui utilisent MuStreamer sont publiés ici, envoyés via le formulaire ci-dessus et approuvés par le développeur. Aucun avis n'est inventé ni modifié. Vous utilisez MuStreamer ? Racontez-nous votre expérience !",
       "community.emptyCta": "Écrire votre avis",
@@ -339,31 +387,6 @@
       "features.c5Desc": "Égaliseur paramétrique 10 bandes avec préréglages audiophiles ou réglage millimétré adapté à l'acoustique de votre pièce.",
       "features.c6Title": "Interface Hi-Fi Dark",
       "features.c6Desc": "Élégance pure en orange Hi-Fi et noir titane. Typographie soignée, pochettes haute résolution et commandes fluides et intuitives.",
-      "signal.badge": "SIGNAL PATH BIT-PERFECT",
-      "signal.title": "Comment MuStreamer supprime les coupures sur les streamers Hi-Fi",
-      "signal.subtitle": "Comparez les deux modes du moteur audio en temps réel : choisissez entre le décodage local sur Mac/iPhone ou le FLAC natif vers le DAC du streamer.",
-      "signal.modeWav": "⚡ WAV Local (DSP 64-Bit)",
-      "signal.modeFlac": "📡 FLAC Pur (Pass-Through)",
-      "signal.s1Kicker": "Source Lossless",
-      "signal.s1Title": "Qobuz • Radio • Fichiers",
-      "signal.s1Meta": "Master FLAC jusqu'à 24-bit / 192 kHz",
-      "signal.s2Kicker": "Moteur MuStreamer",
-      "signal.s2TitleWav": "Décodage Local + DSP 64-Bit",
-      "signal.s2TitleFlac": "Pont HTTP FLAC Pass-Through",
-      "signal.s2MetaWav": "FLAC → PCM/WAV + EQ, Phase &amp; Range Seek",
-      "signal.s2MetaFlac": "Pont bit-à-bit sans réencodage RAM",
-      "signal.s3Kicker": "Transport Réseau LAN / Wi-Fi",
-      "signal.s3TitleWav": "WAV Linéaire Bit-Perfect",
-      "signal.s3TitleFlac": "FLAC Lossless Compressé",
-      "signal.s3MetaWav": "Démarrage ~0,2s • CPU Streamer 0 %",
-      "signal.s3MetaFlac": "Bande Wi-Fi réduite • Décodage DAC",
-      "signal.s4Kicker": "Votre Système Hi-Fi",
-      "signal.s4Title": "Naim • UPnP • AirPlay • DAC USB",
-      "signal.s4Meta": "100 % Bit-Perfect • Zéro Rééchantillonnage",
-      "signal.noteBadgeWav": "IDÉAL POUR NAIM MU-SO 1RE GÉN. &amp; DSP 64-BIT",
-      "signal.noteBadgeFlac": "IDÉAL POUR STREAMERS HI-FI &amp; ETHERNET/WI-FI",
-      "signal.noteTextWav": "Décode le FLAC sur Mac, iPhone, Windows ou Android pour envoyer du PCM/WAV prêt pour le DAC avec EQ paramétrique 64-bit et Seek Instantané HTTP Range.",
-      "signal.noteTextFlac": "Transmet le flux FLAC original bit-à-bit via le pont HTTP local sans tampon RAM (y compris audio/x-flac pour Naim Mu-so 1re gén.).",
       "tools.badge": "Laboratoire de Mesure",
       "tools.title": "Une Suite d'Outils de Précision",
       "tools.subtitle": "MuStreamer est plus qu'un lecteur : il intègre de véritables instruments d'analyse et de calibration acoustique.",
@@ -495,13 +518,6 @@
       "plat.andB3": "Suivi en temps réel du jitter Wi-Fi et état du lien Ethernet/Wi-Fi du streamer",
       "plat.andBtn": "Télécharger APK Android v1.2 (.apk)",
       "plat.andReq": "Smartphones &amp; Tablettes",
-      "signal.modeCloud": "☁️ Cloud Direct CDN",
-      "signal.s2TitleCloud": "Relais Direct CDN → Streamer",
-      "signal.s2MetaCloud": "Zéro proxy local &bull; URL CDN certifiée",
-      "signal.s3TitleCloud": "Flux HTTPS Direct → DAC",
-      "signal.s3MetaCloud": "Charge app minimale &bull; Autonomie optimale",
-      "signal.noteBadgeCloud": "IDÉAL POUR STREAMERS RÉCENTS &amp; ÉCOUTE CONTINUE",
-      "signal.noteTextCloud": "Relie directement votre streamer aux serveurs CDN lossless en réduisant au minimum la charge réseau et batterie.",
       "modal.contactBtn": "Demander le Lien / Support",
       "modal.guideBtn": "Guide &amp; FAQ",
       "modal.winTitle": "MuStreamer v1.2 pour Windows Desktop",
@@ -512,6 +528,32 @@
       "modal.andReqs": "<strong>Prérequis :</strong> Android 8.0+ (ARM64) &bull; Smartphone ou tablette sur réseau Wi-Fi local"
     },
     "de": {
+      "signal.badge": "BIT-PERFECT SIGNALWEG",
+      "signal.title": "Drei Bit-Perfect-Wege bis zu Ihrem Streamer",
+      "signal.subtitle": "Wählen Sie, wie das Signal von der Quelle über Ihr Gerät zum Streamer gelangt: bis zu 24 Bit / 192 kHz ohne Resampling bis zum DAC.",
+      "signal.switchAria": "Übertragungsmodus zum Streamer",
+      "signal.diagramAria": "Animiertes Signalweg-Schema von der Quelle zum Streamer",
+      "signal.modeWav": "Lokales WAV",
+      "signal.modeFlac": "Reines FLAC",
+      "signal.modeCloud": "Cloud Direkt",
+      "signal.svgSource": "Qobuz, Radio, Dateien",
+      "signal.svgSourceMeta": "bis 24 Bit / 192 kHz",
+      "signal.svgDevice": "Ihr Gerät",
+      "signal.svgStreamer": "Ihr Streamer",
+      "signal.svgStreamerMeta": "DAC & Lautsprecher",
+      "signal.svgDevWav": "Decodierung + 64-Bit-DSP",
+      "signal.svgDevFlac": "Byte-für-Byte HTTP-Brücke",
+      "signal.svgDevCloud": "sendet nur die Adresse",
+      "signal.svgWireWav": "WAV LPCM 24/192",
+      "signal.svgWireFlac": "Original-FLAC 1:1",
+      "signal.svgWireCloudArc": "HTTPS vom Dienst",
+      "signal.svgWireCloudCtrl": "nur die Adresse",
+      "signal.bestWav": "IDEAL FÜR ÄLTERE STREAMER &amp; 64-BIT-DSP",
+      "signal.bestFlac": "STANDARD BIT-PERFECT • LEICHTES NETZ",
+      "signal.bestCloud": "IDEAL FÜR MODERNE STREAMER &amp; AKKU",
+      "signal.descWav": "<strong>Lokales WAV:</strong> Ihr Gerät decodiert FLAC bitgenau in LPCM-WAV (optional mit 64-Bit-DSP, EQ und Crossfeed) und sendet es spielfertig an den Streamer. Ideal für ältere oder langsamere Streamer wie den Naim Mu-so 1. Gen.",
+      "signal.descFlac": "<strong>Reines FLAC:</strong> Die originale FLAC-Datei fließt Byte für Byte unverändert über eine transparente HTTP-Brücke (ohne Decodierung und ohne RAM-Puffer), während der DAC des Streamers decodiert.",
+      "signal.descCloud": "<strong>Cloud Direkt:</strong> Ihr Gerät sendet nur die Adresse und der Streamer lädt direkt per HTTPS von Qobuz (mit automatischem FLAC-Brücken-Fallback bei reinen HTTP-Modellen). Das Smartphone kann ausgeschaltet werden.",
       "community.emptyTitle": "Die ersten Bewertungen kommen von euch",
       "community.emptyText": "Hier werden <strong>nur echte Bewertungen</strong> von Menschen veröffentlicht, die MuStreamer nutzen – gesendet über das Formular oben und vom Entwickler freigegeben. Keine Bewertung wird erfunden oder verändert. Du nutzt MuStreamer? Erzähl uns von deiner Erfahrung!",
       "community.emptyCta": "Bewertung schreiben",
@@ -577,31 +619,6 @@
       "features.c5Desc": "Parametrischer 10-Band-Equalizer mit audiophilen Presets oder präziser Anpassung an Ihre Raumakustik.",
       "features.c6Title": "Hi-Fi Dark Interface",
       "features.c6Desc": "Klare Eleganz in Hi-Fi-Orange und Titanschwarz. Hochauflösende Cover und flüssige Bedienung.",
-      "signal.badge": "BIT-PERFECT SIGNALWEG",
-      "signal.title": "Wie MuStreamer Aussetzer auf Hi-Fi-Streamern beseitigt",
-      "signal.subtitle": "Vergleichen Sie beide Audio-Engine-Modi in Echtzeit: lokales Decoding auf Mac/iPhone oder natives FLAC Pass-Through zum DAC Ihres Streamers.",
-      "signal.modeWav": "⚡ Lokales WAV (64-Bit-DSP)",
-      "signal.modeFlac": "📡 Reines FLAC (Pass-Through)",
-      "signal.s1Kicker": "Lossless-Quelle",
-      "signal.s1Title": "Qobuz • Radio • Dateien",
-      "signal.s1Meta": "Master FLAC bis 24-Bit / 192 kHz",
-      "signal.s2Kicker": "MuStreamer Engine",
-      "signal.s2TitleWav": "Lokale Decodierung + 64-Bit-DSP",
-      "signal.s2TitleFlac": "HTTP-FLAC-Pass-Through-Brücke",
-      "signal.s2MetaWav": "FLAC → PCM/WAV + EQ, Phase &amp; Range Seek",
-      "signal.s2MetaFlac": "Byte-für-Byte ohne RAM-Neucodierung",
-      "signal.s3Kicker": "LAN / WLAN-Transport",
-      "signal.s3TitleWav": "Lineares Bit-Perfect WAV",
-      "signal.s3TitleFlac": "Komprimiertes Lossless FLAC",
-      "signal.s3MetaWav": "Start ~0,2s • 0 % Streamer-CPU-Last",
-      "signal.s3MetaFlac": "Geringere WLAN-Last • DAC-Decoding",
-      "signal.s4Kicker": "Ihr Hi-Fi-System",
-      "signal.s4Title": "Naim • UPnP • AirPlay • USB-DAC",
-      "signal.s4Meta": "100 % Bit-Perfect • Kein Resampling",
-      "signal.noteBadgeWav": "IDEAL FÜR NAIM MU-SO 1. GEN. &amp; 64-BIT-DSP",
-      "signal.noteBadgeFlac": "IDEAL FÜR HI-FI-STREAMER &amp; ETHERNET/WLAN",
-      "signal.noteTextWav": "Lagert die FLAC-Decodierung auf Mac, iPhone, Windows oder Android aus und sendet DAC-fertiges PCM/WAV samt 64-Bit-EQ und HTTP-Range-Seek.",
-      "signal.noteTextFlac": "Leitet den originalen FLAC-Stream Byte-für-Byte über die lokale HTTP-Brücke ohne RAM-Puffer weiter (inkl. audio/x-flac für Mu-so 1. Gen.).",
       "tools.badge": "Messlabor",
       "tools.title": "Präzisions-Tools inklusive",
       "tools.subtitle": "MuStreamer ist mehr als ein Player: Es bietet echte Akustik- und Kalibrierungswerkzeuge.",
@@ -733,13 +750,6 @@
       "plat.andB3": "Echtzeit-WLAN-Jitter-Überwachung &amp; Ethernet/Wi-Fi-Link-Diagnose des Streamers",
       "plat.andBtn": "Android-APK v1.2 laden (.apk)",
       "plat.andReq": "Smartphones &amp; Tablets",
-      "signal.modeCloud": "☁️ Cloud Direkt CDN",
-      "signal.s2TitleCloud": "Direkte CDN → Streamer-Übergabe",
-      "signal.s2MetaCloud": "Ohne lokalen Proxy &bull; Zertifizierte CDN-URL",
-      "signal.s3TitleCloud": "Direkter HTTPS-Stream → DAC",
-      "signal.s3MetaCloud": "Minimale App-Last &bull; Maximale Akkulaufzeit",
-      "signal.noteBadgeCloud": "IDEAL FÜR MODERNE STREAMER &amp; DAUERBETRIEB",
-      "signal.noteTextCloud": "Verbindet kompatible Streamer direkt mit den Lossless-CDN-Servern und schont CPU sowie Akku.",
       "modal.contactBtn": "Link / Support anfordern",
       "modal.guideBtn": "Anleitung &amp; FAQ",
       "modal.winTitle": "MuStreamer v1.2 für Windows Desktop",
@@ -750,6 +760,32 @@
       "modal.andReqs": "<strong>Systemanforderungen:</strong> Android 8.0+ (ARM64) &bull; Smartphone oder Tablet im lokalen WLAN"
     },
     "es": {
+      "signal.badge": "RUTA DE SEÑAL BIT-PERFECT",
+      "signal.title": "Tres rutas bit-perfect hasta tu streamer",
+      "signal.subtitle": "Elige cómo viaja el audio entre la fuente, tu dispositivo y el streamer: las muestras llegan al DAC hasta 24 bits / 192 kHz sin remuestreo.",
+      "signal.switchAria": "Modo de envío al streamer",
+      "signal.diagramAria": "Esquema animado de la ruta de señal desde la fuente hasta el streamer",
+      "signal.modeWav": "WAV Local",
+      "signal.modeFlac": "FLAC Puro",
+      "signal.modeCloud": "Cloud Directo",
+      "signal.svgSource": "Qobuz, radio, archivos",
+      "signal.svgSourceMeta": "hasta 24 bits / 192 kHz",
+      "signal.svgDevice": "Tu dispositivo",
+      "signal.svgStreamer": "Tu streamer",
+      "signal.svgStreamerMeta": "DAC y altavoces",
+      "signal.svgDevWav": "decodifica + DSP 64 bits",
+      "signal.svgDevFlac": "puente HTTP byte a byte",
+      "signal.svgDevCloud": "envía solo la dirección",
+      "signal.svgWireWav": "WAV LPCM 24/192",
+      "signal.svgWireFlac": "FLAC original 1:1",
+      "signal.svgWireCloudArc": "HTTPS del servicio",
+      "signal.svgWireCloudCtrl": "solo la dirección",
+      "signal.bestWav": "IDEAL PARA STREAMERS ANTIGUOS Y DSP 64 BITS",
+      "signal.bestFlac": "BIT-PERFECT POR DEFECTO • RED LIGERA",
+      "signal.bestCloud": "IDEAL PARA STREAMERS MODERNOS Y BATERÍA",
+      "signal.descWav": "<strong>WAV Local:</strong> tu dispositivo decodifica FLAC a WAV LPCM bit-perfect (con DSP 64 bits, EQ y crossfeed opcionales) y lo envía listo al streamer. Útil para streamers antiguos o lentos como el Naim Mu-so 1.ª gen.",
+      "signal.descFlac": "<strong>FLAC Puro:</strong> el archivo FLAC original pasa intacto byte a byte mediante un puente HTTP transparente (sin decodificar ni usar búfer RAM) y decodifica directamente el DAC del streamer.",
+      "signal.descCloud": "<strong>Cloud Directo:</strong> tu dispositivo envía solo la dirección y el streamer descarga directamente desde Qobuz por HTTPS (con cambio automático al puente FLAC en modelos solo HTTP). Puedes apagar el teléfono.",
       "community.emptyTitle": "Las primeras reseñas llegarán de vosotros",
       "community.emptyText": "Aquí solo se publican <strong>reseñas reales</strong> de personas que usan MuStreamer, enviadas con el formulario de arriba y aprobadas por el desarrollador. Ninguna reseña se inventa ni se modifica. ¿Usas MuStreamer? ¡Cuéntanos tu experiencia!",
       "community.emptyCta": "Escribe tu reseña",
@@ -815,31 +851,6 @@
       "features.c5Desc": "Ecualizador paramétrico de 10 bandas con ajustes preestablecidos o calibración milimétrica para tu sala.",
       "features.c6Title": "Interfaz Hi-Fi Dark",
       "features.c6Desc": "Elegancia en naranja Hi-Fi y negro titanio, portadas en alta resolución y controles fluidos.",
-      "signal.badge": "RUTA DE SEÑAL BIT-PERFECT",
-      "signal.title": "Cómo MuStreamer elimina los cortes en streamers Hi-Fi",
-      "signal.subtitle": "Compara en tiempo real los dos modos del motor de audio: elige entre decodificación local en tu Mac/iPhone o envío FLAC nativo al DAC del streamer.",
-      "signal.modeWav": "⚡ WAV Local (DSP 64-Bit)",
-      "signal.modeFlac": "📡 FLAC Puro (Pass-Through)",
-      "signal.s1Kicker": "Fuente Lossless",
-      "signal.s1Title": "Qobuz • Radio • Archivos",
-      "signal.s1Meta": "Master FLAC hasta 24-bit / 192 kHz",
-      "signal.s2Kicker": "Motor MuStreamer",
-      "signal.s2TitleWav": "Decodificación Local + DSP 64-Bit",
-      "signal.s2TitleFlac": "Puente HTTP FLAC Pass-Through",
-      "signal.s2MetaWav": "FLAC → PCM/WAV + EQ, Fase y Range Seek",
-      "signal.s2MetaFlac": "Puente bit a bit sin recodificación RAM",
-      "signal.s3Kicker": "Transporte Red LAN / Wi-Fi",
-      "signal.s3TitleWav": "WAV Lineal Bit-Perfect",
-      "signal.s3TitleFlac": "FLAC Lossless Comprimido",
-      "signal.s3MetaWav": "Inicio ~0,2s • Carga CPU Streamer 0%",
-      "signal.s3MetaFlac": "Menor ancho Wi-Fi • Decodifica el DAC",
-      "signal.s4Kicker": "Tu Equipo Hi-Fi",
-      "signal.s4Title": "Naim • UPnP • AirPlay • DAC USB",
-      "signal.s4Meta": "100% Bit-Perfect • Cero Remuestreo",
-      "signal.noteBadgeWav": "IDEAL PARA NAIM MU-SO 1.ª GEN. Y DSP 64-BIT",
-      "signal.noteBadgeFlac": "IDEAL PARA STREAMERS HI-FI Y ETHERNET/WI-FI",
-      "signal.noteTextWav": "Traslada la decodificación FLAC a Mac, iPhone, Windows o Android enviando PCM/WAV listo para el DAC con EQ 64-bit y Seek Instantáneo HTTP Range.",
-      "signal.noteTextFlac": "Reenvía el flujo FLAC original byte a byte por el puente HTTP local sin búfer RAM (compatible con audio/x-flac para Mu-so 1.ª gen.).",
       "tools.badge": "Laboratorio de Medición",
       "tools.title": "Suite de Herramientas de Precisión",
       "tools.subtitle": "MuStreamer integra verdaderos instrumentos de análisis y calibración acústica.",
@@ -971,13 +982,6 @@
       "plat.andB3": "Monitor de jitter Wi-Fi en tiempo real y enlace Ethernet/Wi-Fi del streamer",
       "plat.andBtn": "Descargar APK Android v1.2 (.apk)",
       "plat.andReq": "Móviles y Tablets",
-      "signal.modeCloud": "☁️ Cloud Directo CDN",
-      "signal.s2TitleCloud": "Entrega Directa CDN → Streamer",
-      "signal.s2MetaCloud": "Cero proxy local &bull; URL CDN certificada",
-      "signal.s3TitleCloud": "Flujo HTTPS Directo → DAC",
-      "signal.s3MetaCloud": "Carga mínima de app &bull; Batería óptima",
-      "signal.noteBadgeCloud": "IDEAL PARA STREAMERS MODERNOS Y USO CONTINUO",
-      "signal.noteTextCloud": "Conecta directamente el streamer compatible a servidores CDN lossless minimizando el gasto de CPU y batería.",
       "modal.contactBtn": "Solicitar Enlace / Soporte",
       "modal.guideBtn": "Guía y FAQ",
       "modal.winTitle": "MuStreamer v1.2 para Windows Desktop",
@@ -988,6 +992,32 @@
       "modal.andReqs": "<strong>Requisitos:</strong> Android 8.0+ (ARM64) &bull; Smartphone o Tablet en red Wi-Fi local"
     },
     "pt": {
+      "signal.badge": "CAMINHO DE SINAL BIT-PERFECT",
+      "signal.title": "Três caminhos bit-perfect até ao teu streamer",
+      "signal.subtitle": "Escolhe como o áudio viaja da fonte através do teu dispositivo até ao streamer: as amostras chegam ao DAC até 24 bits / 192 kHz sem reamostragem.",
+      "signal.switchAria": "Modo de envio para o streamer",
+      "signal.diagramAria": "Esquema animado do caminho do sinal da fonte ao streamer",
+      "signal.modeWav": "WAV Local",
+      "signal.modeFlac": "FLAC Puro",
+      "signal.modeCloud": "Cloud Direto",
+      "signal.svgSource": "Qobuz, rádio, ficheiros",
+      "signal.svgSourceMeta": "até 24 bits / 192 kHz",
+      "signal.svgDevice": "O teu dispositivo",
+      "signal.svgStreamer": "O teu streamer",
+      "signal.svgStreamerMeta": "DAC e colunas",
+      "signal.svgDevWav": "descodifica + DSP 64 bits",
+      "signal.svgDevFlac": "ponte HTTP byte a byte",
+      "signal.svgDevCloud": "envia apenas o endereço",
+      "signal.svgWireWav": "WAV LPCM 24/192",
+      "signal.svgWireFlac": "FLAC original 1:1",
+      "signal.svgWireCloudArc": "HTTPS do serviço",
+      "signal.svgWireCloudCtrl": "apenas o endereço",
+      "signal.bestWav": "IDEAL PARA STREAMERS ANTIGOS E DSP 64 BITS",
+      "signal.bestFlac": "BIT-PERFECT PREDEFINIDO • REDE LEVE",
+      "signal.bestCloud": "IDEAL PARA STREAMERS MODERNOS E BATERIA",
+      "signal.descWav": "<strong>WAV Local:</strong> o dispositivo descodifica FLAC em WAV LPCM bit-perfect (com DSP 64 bits, EQ e crossfeed opcionais) e envia-o pronto ao streamer. Útil para streamers antigos ou lentos como o Naim Mu-so 1.ª ger.",
+      "signal.descFlac": "<strong>FLAC Puro:</strong> o ficheiro FLAC original passa intacto byte a byte através de uma ponte HTTP transparente (sem descodificação nem buffer RAM), enquanto o DAC do streamer faz a descodificação.",
+      "signal.descCloud": "<strong>Cloud Direto:</strong> o dispositivo envia apenas o endereço e o streamer transfere diretamente da Qobuz por HTTPS (com fallback automático para a ponte FLAC em modelos só HTTP). O telemóvel pode ser desligado.",
       "community.emptyTitle": "As primeiras avaliações virão de vocês",
       "community.emptyText": "Aqui são publicadas <strong>apenas avaliações reais</strong> de pessoas que usam o MuStreamer, enviadas através do formulário acima e aprovadas pelo programador. Nenhuma avaliação é inventada ou alterada. Usa o MuStreamer? Conte-nos a sua experiência!",
       "community.emptyCta": "Escrever a sua avaliação",
@@ -1053,31 +1083,6 @@
       "features.c5Desc": "Equalizador paramétrico de 10 bandas para adaptar o som à acústica da sua sala.",
       "features.c6Title": "Interface Hi-Fi Dark",
       "features.c6Desc": "Estética em laranja Hi-Fi e preto titânio com capas em alta resolução.",
-      "signal.badge": "CAMINHO DE SINAL BIT-PERFECT",
-      "signal.title": "Como o MuStreamer elimina bloqueios em streamers Hi-Fi",
-      "signal.subtitle": "Compare em tempo real os dois modos do motor de áudio: escolha entre descodificação local no Mac/iPhone ou FLAC nativo para o DAC do streamer.",
-      "signal.modeWav": "⚡ WAV Local (DSP 64-Bit)",
-      "signal.modeFlac": "📡 FLAC Puro (Pass-Through)",
-      "signal.s1Kicker": "Fonte Lossless",
-      "signal.s1Title": "Qobuz • Rádio • Ficheiros",
-      "signal.s1Meta": "Master FLAC até 24-bit / 192 kHz",
-      "signal.s2Kicker": "Motor MuStreamer",
-      "signal.s2TitleWav": "Descodificação Local + DSP 64-Bit",
-      "signal.s2TitleFlac": "Ponte HTTP FLAC Pass-Through",
-      "signal.s2MetaWav": "FLAC → PCM/WAV + EQ, Fase e Range Seek",
-      "signal.s2MetaFlac": "Ponte bit-a-bit sem recodificação RAM",
-      "signal.s3Kicker": "Transporte Rede LAN / Wi-Fi",
-      "signal.s3TitleWav": "WAV Linear Bit-Perfect",
-      "signal.s3TitleFlac": "FLAC Lossless Comprimido",
-      "signal.s3MetaWav": "Arranque ~0,2s • Carga CPU Streamer 0%",
-      "signal.s3MetaFlac": "Menor banda Wi-Fi • Descodificação DAC",
-      "signal.s4Kicker": "O Seu Sistema Hi-Fi",
-      "signal.s4Title": "Naim • UPnP • AirPlay • DAC USB",
-      "signal.s4Meta": "100% Bit-Perfect • Zero Resampling",
-      "signal.noteBadgeWav": "IDEAL PARA NAIM MU-SO 1.ª GER. E DSP 64-BIT",
-      "signal.noteBadgeFlac": "IDEAL PARA STREAMERS HI-FI E ETHERNET/WI-FI",
-      "signal.noteTextWav": "Descodifica o FLAC no Mac, iPhone, Windows ou Android enviando PCM/WAV pronto para o DAC com EQ 64-bit e Seek Instantâneo HTTP Range.",
-      "signal.noteTextFlac": "Reencaminha o fluxo FLAC original bit-a-bit pela ponte HTTP local sem buffer RAM (incl. audio/x-flac para Mu-so 1.ª ger.).",
       "tools.badge": "Laboratório de Medição",
       "tools.title": "Suite de Ferramentas de Precisão",
       "tools.subtitle": "Instrumentos reais de análise e calibração acústica integrados.",
@@ -1209,13 +1214,6 @@
       "plat.andB3": "Monitorização de jitter Wi-Fi em tempo real e ligação Ethernet/Wi-Fi do streamer",
       "plat.andBtn": "Transferir APK Android v1.2 (.apk)",
       "plat.andReq": "Smartphones e Tablets",
-      "signal.modeCloud": "☁️ Cloud Direto CDN",
-      "signal.s2TitleCloud": "Entrega Direta CDN → Streamer",
-      "signal.s2MetaCloud": "Zero proxy local &bull; URL CDN certificado",
-      "signal.s3TitleCloud": "Stream HTTPS Direto → DAC",
-      "signal.s3MetaCloud": "Carga mínima da app &bull; Máxima bateria",
-      "signal.noteBadgeCloud": "IDEAL PARA STREAMERS MODERNOS E ESCUTA CONTÍNUA",
-      "signal.noteTextCloud": "Liga diretamente o streamer compatível aos servidores CDN lossless com consumo mínimo de CPU e bateria.",
       "modal.contactBtn": "Pedir Link / Suporte",
       "modal.guideBtn": "Guia e FAQ",
       "modal.winTitle": "MuStreamer v1.2 para Windows Desktop",
@@ -1226,6 +1224,32 @@
       "modal.andReqs": "<strong>Requisitos:</strong> Android 8.0+ (ARM64) &bull; Smartphone ou Tablet na rede Wi-Fi local"
     },
     "nl": {
+      "signal.badge": "BIT-PERFECT SIGNAALPAD",
+      "signal.title": "Drie bit-perfect routes naar je streamer",
+      "signal.subtitle": "Kies hoe de audio van de bron via je apparaat naar je streamer loopt: tot 24-bit / 192 kHz zonder resampling rechtstreeks naar je DAC.",
+      "signal.switchAria": "Verzendmodus naar de streamer",
+      "signal.diagramAria": "Geanimeerd signaalpad van bron naar streamer",
+      "signal.modeWav": "Lokaal WAV",
+      "signal.modeFlac": "Puur FLAC",
+      "signal.modeCloud": "Cloud Direct",
+      "signal.svgSource": "Qobuz, radio, bestanden",
+      "signal.svgSourceMeta": "tot 24-bit / 192 kHz",
+      "signal.svgDevice": "Jouw apparaat",
+      "signal.svgStreamer": "Jouw streamer",
+      "signal.svgStreamerMeta": "DAC & luidsprekers",
+      "signal.svgDevWav": "decodeert + 64-bit DSP",
+      "signal.svgDevFlac": "byte-voor-byte HTTP-brug",
+      "signal.svgDevCloud": "stuurt alleen het adres",
+      "signal.svgWireWav": "WAV LPCM 24/192",
+      "signal.svgWireFlac": "Originele FLAC 1:1",
+      "signal.svgWireCloudArc": "HTTPS van dienst",
+      "signal.svgWireCloudCtrl": "alleen het adres",
+      "signal.bestWav": "IDEAAL VOOR OUDERE STREAMERS &amp; 64-BIT DSP",
+      "signal.bestFlac": "STANDAARD BIT-PERFECT • LICHT NETWERK",
+      "signal.bestCloud": "IDEAAL VOOR MODERNE STREAMERS &amp; ACCU",
+      "signal.descWav": "<strong>Lokaal WAV:</strong> je apparaat decodeert FLAC naar bit-perfect LPCM WAV (met optionele 64-bit DSP, EQ en crossfeed) en stuurt het speelklaar naar de streamer. Handig voor oudere of tragere streamers zoals de 1e gen. Naim Mu-so.",
+      "signal.descFlac": "<strong>Puur FLAC:</strong> het originele FLAC-bestand gaat byte voor byte ongewijzigd door een transparante HTTP-brug (zonder decodering of RAM-buffer), terwijl de DAC van je streamer decodeert.",
+      "signal.descCloud": "<strong>Cloud Direct:</strong> je apparaat stuurt alleen het adres en de streamer haalt de muziek rechtstreeks via HTTPS bij Qobuz op (met automatische FLAC-brug-fallback op HTTP-only modellen). Je telefoon kan uit.",
       "community.emptyTitle": "De eerste reviews komen van jullie",
       "community.emptyText": "Hier verschijnen <strong>alleen echte reviews</strong> van mensen die MuStreamer gebruiken, verstuurd via het formulier hierboven en goedgekeurd door de ontwikkelaar. Geen enkele review wordt verzonnen of aangepast. Gebruik je MuStreamer? Vertel ons over je ervaring!",
       "community.emptyCta": "Schrijf je review",
@@ -1291,31 +1315,6 @@
       "features.c5Desc": "10-bands parametrische equalizer voor perfecte afstemming op uw luisterruimte.",
       "features.c6Title": "Hi-Fi Dark Interface",
       "features.c6Desc": "Stijlvol ontwerp in titaniumzwart en Hi-Fi-oranje met haarscherpe albumhoezen.",
-      "signal.badge": "BIT-PERFECT SIGNAALPAD",
-      "signal.title": "Hoe MuStreamer haperingen op Hi-Fi-streamers verhelpt",
-      "signal.subtitle": "Vergelijk beide modi van de audio-engine live: kies tussen lokale decodering op je Mac/iPhone of native FLAC pass-through naar de DAC van je streamer.",
-      "signal.modeWav": "⚡ Lokale WAV (64-Bit DSP)",
-      "signal.modeFlac": "📡 Pure FLAC (Pass-Through)",
-      "signal.s1Kicker": "Lossless Bron",
-      "signal.s1Title": "Qobuz • Radio • Bestanden",
-      "signal.s1Meta": "Master FLAC tot 24-bit / 192 kHz",
-      "signal.s2Kicker": "MuStreamer Engine",
-      "signal.s2TitleWav": "Lokale Decodering + 64-Bit DSP",
-      "signal.s2TitleFlac": "HTTP FLAC Pass-Through Bridge",
-      "signal.s2MetaWav": "FLAC → PCM/WAV + EQ, Fase &amp; Range Seek",
-      "signal.s2MetaFlac": "Bit-voor-bit brug zonder RAM-hercodering",
-      "signal.s3Kicker": "LAN / Wi-Fi Transport",
-      "signal.s3TitleWav": "Lineaire Bit-Perfect WAV",
-      "signal.s3TitleFlac": "Gecomprimeerde Lossless FLAC",
-      "signal.s3MetaWav": "Start ~0,2s • 0% Streamer CPU-belasting",
-      "signal.s3MetaFlac": "Minder Wi-Fi-bandbreedte • DAC-decodering",
-      "signal.s4Kicker": "Jouw Hi-Fi-systeem",
-      "signal.s4Title": "Naim • UPnP • AirPlay • USB-DAC",
-      "signal.s4Meta": "100% Bit-Perfect • Geen Resampling",
-      "signal.noteBadgeWav": "IDEAAL VOOR NAIM MU-SO 1E GEN. &amp; 64-BIT DSP",
-      "signal.noteBadgeFlac": "IDEAAL VOOR HI-FI STREAMERS &amp; ETHERNET/WI-FI",
-      "signal.noteTextWav": "Verplaatst FLAC-decodering naar Mac, iPhone, Windows of Android en levert DAC-klare PCM/WAV met 64-bit EQ en HTTP Range Seek.",
-      "signal.noteTextFlac": "Stuurt de originele FLAC-stream bit-voor-bit door via de lokale HTTP-brug zonder RAM-buffer (incl. audio/x-flac voor Mu-so 1e gen.).",
       "tools.badge": "Meetlaboratorium",
       "tools.title": "Een Suite Precisie-instrumenten",
       "tools.subtitle": "Geïntegreerde akoestische analyse- en kalibratietools.",
@@ -1447,13 +1446,6 @@
       "plat.andB3": "Realtime Wi-Fi jittermonitor en Ethernet/Wi-Fi streamerstatus",
       "plat.andBtn": "Download Android-APK v1.2 (.apk)",
       "plat.andReq": "Smartphones &amp; Tablets",
-      "signal.modeCloud": "☁️ Cloud Direct CDN",
-      "signal.s2TitleCloud": "Directe CDN → Streamer Overdracht",
-      "signal.s2MetaCloud": "Geen lokale proxy &bull; Geverifieerde CDN-URL",
-      "signal.s3TitleCloud": "Directe HTTPS Stream → DAC",
-      "signal.s3MetaCloud": "Minimale app-belasting &bull; Maximale batterijduur",
-      "signal.noteBadgeCloud": "IDEAAL VOOR MODERNE STREAMERS &amp; LANG LUISTEREN",
-      "signal.noteTextCloud": "Verbindt geschikte streamers rechtstreeks met lossless CDN-servers en bespaart CPU en batterij.",
       "modal.contactBtn": "Link / Support aanvragen",
       "modal.guideBtn": "Gids &amp; FAQ",
       "modal.winTitle": "MuStreamer v1.2 voor Windows Desktop",
@@ -1464,6 +1456,32 @@
       "modal.andReqs": "<strong>Vereisten:</strong> Android 8.0+ (ARM64) &bull; Smartphone of Tablet op lokaal Wi-Fi-netwerk"
     },
     "ja": {
+      "signal.badge": "ビットパーフェクト信号経路",
+      "signal.title": "ストリーマーへ届く3つのビットパーフェクト経路",
+      "signal.subtitle": "音源から端末、ストリーマーまでの信号経路を選択できます。リサンプリングなしで最大24bit / 192kHzをDACへ届けます。",
+      "signal.switchAria": "ストリーマー送信モード",
+      "signal.diagramAria": "音源からストリーマーまでの信号経路アニメーション図",
+      "signal.modeWav": "ローカルWAV",
+      "signal.modeFlac": "ピュアFLAC",
+      "signal.modeCloud": "クラウド直接",
+      "signal.svgSource": "Qobuz・ラジオ・ファイル",
+      "signal.svgSourceMeta": "最大 24-bit / 192 kHz",
+      "signal.svgDevice": "お使いの端末",
+      "signal.svgStreamer": "ストリーマー",
+      "signal.svgStreamerMeta": "DAC・スピーカー",
+      "signal.svgDevWav": "デコード + 64bit DSP",
+      "signal.svgDevFlac": "HTTP 1:1 透過ブリッジ",
+      "signal.svgDevCloud": "URLのみ送信",
+      "signal.svgWireWav": "リニアWAV 24/192",
+      "signal.svgWireFlac": "オリジナルFLAC 1:1",
+      "signal.svgWireCloudArc": "サービスからHTTPS",
+      "signal.svgWireCloudCtrl": "URLのみ",
+      "signal.bestWav": "旧型ストリーマー・64bit DSPに最適",
+      "signal.bestFlac": "標準ビットパーフェクト・軽量ネットワーク",
+      "signal.bestCloud": "最新ストリーマー・省電力に最適",
+      "signal.descWav": "<strong>ローカルWAV:</strong> 端末側でFLACをビットパーフェクトLPCM WAVへデコード（64bit DSP・EQ・クロスフィード対応）して送信。初代Naim Mu-soなど処理性能が限られる旧型ストリーマーに最適です。",
+      "signal.descFlac": "<strong>ピュアFLAC:</strong> 元のFLACデータを透過HTTPブリッジ経由でバイト単位そのまま転送（デコードなし・RAMバッファなし）。ストリーマー内蔵DACが直接デコードします。",
+      "signal.descCloud": "<strong>クラウド直接:</strong> 端末はURLのみを送り、ストリーマーがQobuzからHTTPSで直接取得します（HTTP専用機はFLACブリッジへ自動切替）。再生中はスマホをスリープ・オフにできます。",
       "community.emptyTitle": "最初のレビューはあなたから",
       "community.emptyText": "ここには、MuStreamerを実際にお使いの方が上のフォームから送信し、開発者が承認した<strong>本物のレビューのみ</strong>を掲載します。レビューを創作したり改変したりすることは一切ありません。MuStreamerをお使いですか？ぜひご感想をお聞かせください！",
       "community.emptyCta": "レビューを書く",
@@ -1529,31 +1547,6 @@
       "features.c5Desc": "10バンド・パラメトリックイコライザーにより、お部屋の音響特性に合わせた精密なチューニングが可能です。",
       "features.c6Title": "Hi-Fi ダークインターフェース",
       "features.c6Desc": "チタニウムブラックとHi-Fiオレンジを基調とした洗練されたUI。高精細なアートワークと直感的な操作性を実現。",
-      "signal.badge": "BIT-PERFECT シグナルパス",
-      "signal.title": "MuStreamerがHi-Fiストリーマーの音切れをなくす仕組み",
-      "signal.subtitle": "2つのオーディオエンジンモードをリアルタイム比較：Mac/iPhoneでのローカルデコードと、ストリーマーDACへのネイティブFLACパススルーを切り替えられます。",
-      "signal.modeWav": "⚡ Local WAV (64-Bit DSP)",
-      "signal.modeFlac": "📡 Pure FLAC (Pass-Through)",
-      "signal.s1Kicker": "ロスレス音源",
-      "signal.s1Title": "Qobuz • ラジオ • ファイル",
-      "signal.s1Meta": "最大 24-bit / 192 kHz Master FLAC",
-      "signal.s2Kicker": "MuStreamer エンジン",
-      "signal.s2TitleWav": "ローカルデコード + 64-Bit DSP",
-      "signal.s2TitleFlac": "HTTP FLAC パススルーブリッジ",
-      "signal.s2MetaWav": "FLAC → PCM/WAV + EQ・位相・Rangeシーク",
-      "signal.s2MetaFlac": "RAM再圧縮なしのビット完全リレー",
-      "signal.s3Kicker": "LAN / Wi-Fi 伝送",
-      "signal.s3TitleWav": "非圧縮リニア Bit-Perfect WAV",
-      "signal.s3TitleFlac": "ロスレス圧縮 FLAC",
-      "signal.s3MetaWav": "約0.2秒で再生開始 • 機器CPU負荷 0%",
-      "signal.s3MetaFlac": "Wi-Fi帯域を節約 • 機器側DACでデコード",
-      "signal.s4Kicker": "お使いのHi-Fi機器",
-      "signal.s4Title": "Naim • UPnP • AirPlay • USB DAC",
-      "signal.s4Meta": "100% Bit-Perfect • リサンプリングなし",
-      "signal.noteBadgeWav": "NAIM MU-SO 第1世代 &amp; 64-BIT DSP に最適",
-      "signal.noteBadgeFlac": "ハイレゾ・ストリーマー &amp; 有線/WI-FI に最適",
-      "signal.noteTextWav": "Mac・iPhone・Windows・Android側でFLACをLPCM/WAVへデコードし、64-bitパラメトリックEQや高速HTTP RangeシークとともにDACへ送信します。",
-      "signal.noteTextFlac": "元のFLACストリームをローカルHTTPブリッジ経由でバイト単位そのまま転送（Mu-so第1世代のaudio/x-flacにも対応）。",
       "tools.badge": "音響測定ラボ",
       "tools.title": "精密測定ツールスイート",
       "tools.subtitle": "単なるプレーヤーにとどまらず、本格的な音響解析・キャリブレーションツールを内蔵。",
@@ -1685,13 +1678,6 @@
       "plat.andB3": "リアルタイムWi-Fiジッター計測＆ストリーマーのEthernet/Wi-Fi接続診断",
       "plat.andBtn": "Android APK v1.2 をダウンロード (.apk)",
       "plat.andReq": "スマホ &amp; タブレット対応",
-      "signal.modeCloud": "☁️ Cloud Direct CDN",
-      "signal.s2TitleCloud": "CDN → ストリーマー直接引き渡し",
-      "signal.s2MetaCloud": "ローカルプロキシ不要 &bull; 正規CDN URL",
-      "signal.s3TitleCloud": "直接HTTPSストリーム → DAC",
-      "signal.s3MetaCloud": "端末負荷最小 &bull; バッテリー持ち最適化",
-      "signal.noteBadgeCloud": "最新ストリーマー &amp; 長時間再生に最適",
-      "signal.noteTextCloud": "対応ストリーマーをCDNへ直接接続し、端末のCPU・バッテリー消費を最小限に抑えます。",
       "modal.contactBtn": "リンク / サポートを依頼",
       "modal.guideBtn": "ガイド &amp; FAQ",
       "modal.winTitle": "MuStreamer v1.2 Windows デスクトップ版",
@@ -1776,6 +1762,7 @@
 
     document.documentElement.lang = safeLang;
 
+    const activeDict = TRANSLATIONS[safeLang] || TRANSLATIONS.it || {};
     if (safeLang === "it") {
       document.title = originalIT.metaTitle;
       const descEl = document.getElementById("metaDesc");
@@ -1783,7 +1770,9 @@
 
       document.querySelectorAll("[data-i18n]").forEach((el) => {
         const key = el.getAttribute("data-i18n");
-        if (key && key in originalIT.nodes) {
+        if (key && activeDict[key] !== undefined) {
+          el.innerHTML = activeDict[key];
+        } else if (key && key in originalIT.nodes) {
           el.innerHTML = originalIT.nodes[key];
         }
       });
@@ -1799,11 +1788,22 @@
         const key = el.getAttribute("data-i18n");
         if (key && dict[key] !== undefined) {
           el.innerHTML = dict[key];
+        } else if (key && TRANSLATIONS.it && TRANSLATIONS.it[key] !== undefined) {
+          el.innerHTML = TRANSLATIONS.it[key];
         } else if (key && originalIT.nodes[key] !== undefined) {
           el.innerHTML = originalIT.nodes[key];
         }
       });
     }
+
+    document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-aria");
+      if (!key) return;
+      const val = (activeDict && activeDict[key] !== undefined)
+        ? activeDict[key]
+        : (TRANSLATIONS.it && TRANSLATIONS.it[key] !== undefined ? TRANSLATIONS.it[key] : "");
+      if (val) el.setAttribute("aria-label", val);
+    });
 
     // Aggiorna UI del selettore lingua e menu mobile
     const flagEl = document.getElementById("currentLangFlag");
@@ -1850,10 +1850,27 @@
         window.history.replaceState({}, "", url.toString());
       } catch (_) {}
     }
+
+    try {
+      document.dispatchEvent(new CustomEvent("mustreamer:langchange", { detail: { lang: safeLang } }));
+    } catch (_) {}
   }
 
   // Inizializzazione Dropdown (Lingua + Navigazione Mobile) & Selettore Pagine Mobile
   window.MUSTREAMER_I18N = TRANSLATIONS;
+  window.MUSTREAMER_T = function (key) {
+    const lang = document.documentElement.lang || "it";
+    if (TRANSLATIONS[lang] && TRANSLATIONS[lang][key] !== undefined) {
+      return TRANSLATIONS[lang][key];
+    }
+    if (TRANSLATIONS.it && TRANSLATIONS.it[key] !== undefined) {
+      return TRANSLATIONS.it[key];
+    }
+    if (TRANSLATIONS.en && TRANSLATIONS.en[key] !== undefined) {
+      return TRANSLATIONS.en[key];
+    }
+    return "";
+  };
 
   // Rilevamento piattaforma mobile per mostrare il CTA primario piu' adatto (Android vs iOS)
   try {
@@ -2220,14 +2237,30 @@
     }
   });
 
-  // Applica lingua iniziale (senza alterare cronologia o HTML se è 'it')
+  // Applica lingua iniziale (senza alterare cronologia; popola chiavi dizionario anche per 'it')
   const initialLang = getInitialLanguage();
   if (initialLang !== "it") {
     applyLanguage(initialLang, false);
   } else {
+    const itDict = TRANSLATIONS.it || {};
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      if (key && itDict[key] !== undefined) {
+        el.innerHTML = itDict[key];
+      }
+    });
+    document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-aria");
+      if (key && itDict[key] !== undefined) {
+        el.setAttribute("aria-label", itDict[key]);
+      }
+    });
     syncInternalLinks("it");
     syncMobileDock("it");
     syncMobileNavLabels();
+    try {
+      document.dispatchEvent(new CustomEvent("mustreamer:langchange", { detail: { lang: "it" } }));
+    } catch (_) {}
   }
 })();
 

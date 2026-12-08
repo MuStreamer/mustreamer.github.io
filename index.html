@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
   <link rel="shortcut icon" href="/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=20261201d">
+  <link rel="stylesheet" href="style.css?v=20261208b">
   
   <!-- Open Graph / Meta Social -->
   <meta property="og:site_name" content="MuStreamer">
@@ -529,91 +529,37 @@
         </div>
 
         <!-- Interactive Bit-Perfect Signal Path Showcase -->
-        <div class="signal-path-panel" id="signalPathPanel" data-signal-mode="wav">
+        <div class="signal-path-panel" id="signalPathPanel" data-signal-mode="flac">
           <div class="signal-path-head">
             <div>
               <div class="signal-path-eyebrow">
                 <span class="signal-live-dot" aria-hidden="true"></span>
-                <span data-i18n="signal.badge">PERCORSO DEL SEGNALE BIT-PERFECT</span>
+                <span data-i18n="signal.badge"></span>
               </div>
-              <h3 data-i18n="signal.title">Come MuStreamer elimina i blocchi sugli streamer Hi-Fi</h3>
-              <p data-i18n="signal.subtitle">Confronta in tempo reale le tre modalità del motore audio: WAV Locale con DSP 64-bit, FLAC Puro Pass-Through o Cloud Diretto verso il DAC dello streamer.</p>
-            </div>
-            <div class="signal-mode-switch" role="tablist" aria-label="Modalità Signal Path">
-              <button type="button" class="signal-mode-btn active" data-mode="wav" role="tab" aria-selected="true" data-i18n="signal.modeWav">⚡ WAV Locale (DSP 64-Bit)</button>
-              <button type="button" class="signal-mode-btn" data-mode="flac" role="tab" aria-selected="false" data-i18n="signal.modeFlac">📡 FLAC Puro (Pass-Through)</button>
-              <button type="button" class="signal-mode-btn" data-mode="cloud" role="tab" aria-selected="false" data-i18n="signal.modeCloud">☁️ Cloud Diretto CDN</button>
+              <h3 data-i18n="signal.title"></h3>
+              <p data-i18n="signal.subtitle"></p>
             </div>
           </div>
 
-          <div class="signal-chain">
-            <!-- Stage 1 -->
-            <div class="signal-node">
-              <div class="signal-node-step">01</div>
-              <div class="signal-node-icon">💿</div>
-              <div class="signal-node-kicker" data-i18n="signal.s1Kicker">Sorgente Lossless</div>
-              <div class="signal-node-title" data-i18n="signal.s1Title">Qobuz • Radio • File</div>
-              <div class="signal-node-meta" data-i18n="signal.s1Meta">Master FLAC fino a 24-bit / 192 kHz</div>
-            </div>
+          <div class="signal-stage" id="signalStage" role="img" data-i18n-aria="signal.diagramAria">
+            <svg id="signalSvg" class="signal-svg" aria-hidden="true"></svg>
+          </div>
 
-            <div class="signal-connector" aria-hidden="true">
-              <span class="signal-line"></span>
-              <span class="signal-arrow">→</span>
-            </div>
-
-            <!-- Stage 2 -->
-            <div class="signal-node signal-node-core">
-              <div class="signal-node-step">02</div>
-              <div class="signal-node-icon">⚙️</div>
-              <div class="signal-node-kicker" data-i18n="signal.s2Kicker">Motore MuStreamer</div>
-              <div class="signal-node-title sp-wav-only" data-i18n="signal.s2TitleWav">Decodifica Locale + DSP 64-Bit</div>
-              <div class="signal-node-title sp-flac-only" data-i18n="signal.s2TitleFlac">Proxy HTTP FLAC Pass-Through</div>
-              <div class="signal-node-title sp-cloud-only" data-i18n="signal.s2TitleCloud">Handover Diretto CDN → Streamer</div>
-              <div class="signal-node-meta sp-wav-only" data-i18n="signal.s2MetaWav">FLAC → PCM/WAV + EQ, Fase &amp; Range Seek</div>
-              <div class="signal-node-meta sp-flac-only" data-i18n="signal.s2MetaFlac">Ponte byte-per-byte senza ricodifica RAM</div>
-              <div class="signal-node-meta sp-cloud-only" data-i18n="signal.s2MetaCloud">Zero proxy locale &bull; URL certificato CDN</div>
-            </div>
-
-            <div class="signal-connector" aria-hidden="true">
-              <span class="signal-line"></span>
-              <span class="signal-arrow">→</span>
-            </div>
-
-            <!-- Stage 3 -->
-            <div class="signal-node">
-              <div class="signal-node-step">03</div>
-              <div class="signal-node-icon">📶</div>
-              <div class="signal-node-kicker" data-i18n="signal.s3Kicker">Trasporto Rete LAN / Wi-Fi</div>
-              <div class="signal-node-title sp-wav-only" data-i18n="signal.s3TitleWav">WAV Lineare Bit-Perfect</div>
-              <div class="signal-node-title sp-flac-only" data-i18n="signal.s3TitleFlac">FLAC Lossless Compresso</div>
-              <div class="signal-node-title sp-cloud-only" data-i18n="signal.s3TitleCloud">Stream Diretto HTTPS → DAC</div>
-              <div class="signal-node-meta sp-wav-only" data-i18n="signal.s3MetaWav">Avvio ~0.2s • Carico CPU Streamer 0%</div>
-              <div class="signal-node-meta sp-flac-only" data-i18n="signal.s3MetaFlac">Banda LAN leggera • Decodifica su DAC</div>
-              <div class="signal-node-meta sp-cloud-only" data-i18n="signal.s3MetaCloud">Carico app minimo • Batteria al top</div>
-            </div>
-
-            <div class="signal-connector" aria-hidden="true">
-              <span class="signal-line"></span>
-              <span class="signal-arrow">→</span>
-            </div>
-
-            <!-- Stage 4 -->
-            <div class="signal-node signal-node-out">
-              <div class="signal-node-step">04</div>
-              <div class="signal-node-icon">🔊</div>
-              <div class="signal-node-kicker" data-i18n="signal.s4Kicker">Il Tuo Impianto Hi-Fi</div>
-              <div class="signal-node-title" data-i18n="signal.s4Title">Naim • UPnP • AirPlay • DAC USB</div>
-              <div class="signal-node-meta" data-i18n="signal.s4Meta">100% Bit-Perfect • Zero Resampling</div>
+          <div class="signal-controls-row">
+            <div class="signal-mode-switch" role="tablist" data-i18n-aria="signal.switchAria">
+              <button type="button" id="sigTabWav" class="signal-mode-btn" data-mode="wav" role="tab" aria-selected="false" aria-controls="sigPanelDesc" tabindex="-1" data-i18n="signal.modeWav"></button>
+              <button type="button" id="sigTabFlac" class="signal-mode-btn active" data-mode="flac" role="tab" aria-selected="true" aria-controls="sigPanelDesc" tabindex="0" data-i18n="signal.modeFlac"></button>
+              <button type="button" id="sigTabCloud" class="signal-mode-btn" data-mode="cloud" role="tab" aria-selected="false" aria-controls="sigPanelDesc" tabindex="-1" data-i18n="signal.modeCloud"></button>
             </div>
           </div>
 
-          <div class="signal-path-note">
-            <span class="signal-note-badge sp-wav-only" data-i18n="signal.noteBadgeWav">IDEALE PER NAIM MU-SO 1ª GEN &amp; DSP 64-BIT</span>
-            <span class="signal-note-badge sp-flac-only" data-i18n="signal.noteBadgeFlac">IDEALE PER STREAMER HI-FI &amp; RETI ETHERNET/WI-FI</span>
-            <span class="signal-note-badge sp-cloud-only" data-i18n="signal.noteBadgeCloud">IDEALE PER STREAMER MODERNI &amp; ASCOLTO CONTINUO</span>
-            <p class="sp-wav-only" data-i18n="signal.noteTextWav">Spostando la decodifica FLAC su Mac, iPhone, Windows o Android, lo streamer riceve campioni PCM/WAV pronti per il DAC con EQ parametrico a 64-bit e Seek Istantaneo HTTP Range.</p>
-            <p class="sp-flac-only" data-i18n="signal.noteTextFlac">Inoltra il flusso FLAC originale bit-per-byte attraverso il ponte HTTP locale senza buffer in RAM: compatibile anche con streamer legacy (incluso audio/x-flac per Mu-so 1st Gen).</p>
-            <p class="sp-cloud-only" data-i18n="signal.noteTextCloud">Collega direttamente lo streamer compatibile ai server CDN lossless riducendo al minimo il consumo di batteria e rete del telefono o PC.</p>
+          <div class="signal-path-note" id="sigPanelDesc" role="tabpanel" aria-labelledby="sigTabFlac" aria-live="polite">
+            <span class="signal-note-badge sp-wav-only" data-i18n="signal.bestWav"></span>
+            <span class="signal-note-badge sp-flac-only" data-i18n="signal.bestFlac"></span>
+            <span class="signal-note-badge sp-cloud-only" data-i18n="signal.bestCloud"></span>
+            <p class="sp-wav-only" data-i18n="signal.descWav"></p>
+            <p class="sp-flac-only" data-i18n="signal.descFlac"></p>
+            <p class="sp-cloud-only" data-i18n="signal.descCloud"></p>
           </div>
         </div>
       </div>
@@ -830,25 +776,371 @@
   </div>
 
   <!-- Multilingua i18n -->
-  <script src="i18n.js?v=20261208a"></script>
+  <script src="i18n.js?v=20261208b"></script>
 
-  <!-- Toggle interattivo Signal Path (WAV Locale / FLAC Puro / Cloud Diretto) -->
+  <!-- Schema animato interattivo Signal Path (WAV Locale / FLAC Puro / Cloud Diretto) -->
   <script>
     (function () {
       var panel = document.getElementById("signalPathPanel");
-      if (!panel) return;
-      var btns = panel.querySelectorAll(".signal-mode-btn");
-      btns.forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var mode = btn.getAttribute("data-mode") || "wav";
-          panel.setAttribute("data-signal-mode", mode);
-          btns.forEach(function (b) {
-            var active = b === btn;
-            b.classList.toggle("active", active);
-            b.setAttribute("aria-selected", active ? "true" : "false");
-          });
+      var stage = document.getElementById("signalStage");
+      var svg = document.getElementById("signalSvg");
+      var descPanel = document.getElementById("sigPanelDesc");
+      if (!panel || !stage || !svg) return;
+
+      var tablist = panel.querySelector(".signal-mode-switch");
+      var tabs = Array.prototype.slice.call(panel.querySelectorAll(".signal-mode-btn"));
+      var reduceQuery = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
+
+      var mode = "flac";
+      var t0 = performance.now();
+      var rafId = null;
+
+      var C_TEXT = "#f8fafc";
+      var C_SEC = "#94a3b8";
+      var C_MUTED = "#64748b";
+      var C_DIM = "rgba(148, 163, 184, 0.24)";
+      var C_ORG = "#ff6b00";
+      var C_ORGL = "#ff8533";
+      var FONT_SANS = '-apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif';
+      var FONT_MONO = '"SF Mono", Monaco, "Cascadia Code", Consolas, monospace';
+
+      function tr(key) {
+        if (typeof window.MUSTREAMER_T === "function") {
+          return window.MUSTREAMER_T(key);
+        }
+        return "";
+      }
+
+      function esc(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function txt(x, y, str, o) {
+        o = o || {};
+        var family = o.mono ? FONT_MONO : FONT_SANS;
+        return '<text x="' + x.toFixed(1) + '" y="' + y.toFixed(1) +
+          '" fill="' + (o.c || C_TEXT) +
+          '" font-size="' + (o.s || 13.5) +
+          '" font-weight="' + (o.w || 600) +
+          '" text-anchor="' + (o.a || "middle") +
+          '" font-family=\'' + family + '\'>' + esc(str) + "</text>";
+      }
+
+      function pill(x, y, str, opts) {
+        opts = opts || {};
+        var s = String(str || "");
+        var fs = opts.s || 11.5;
+        var padX = opts.padX || 10;
+        var h = opts.h || 24;
+        var cjk = /[\u3000-\u9fff]/.test(s);
+        var charW = fs * (cjk ? 1.02 : 0.62);
+        var w = Math.max(66, Math.round(s.length * charW + padX * 2));
+        var anchor = opts.a || "middle";
+        var rx = anchor === "start" ? x : (anchor === "end" ? x - w : x - w / 2);
+        var maxW = opts.maxW || 9999;
+        if (rx < 8) rx = 8;
+        if (rx + w > maxW - 8) rx = Math.max(8, maxW - 8 - w);
+        var ry = y - h / 2;
+        var stroke = opts.active ? "rgba(255, 133, 51, 0.55)" : "rgba(148, 163, 184, 0.35)";
+        var fill = opts.active ? "rgba(20, 14, 10, 0.94)" : "rgba(12, 14, 20, 0.92)";
+        var tc = opts.active ? C_ORGL : C_SEC;
+        return '<g>' +
+          '<rect x="' + rx.toFixed(1) + '" y="' + ry.toFixed(1) + '" width="' + w + '" height="' + h +
+          '" rx="' + (h / 2) + '" fill="' + fill + '" stroke="' + stroke + '" stroke-width="1.2"/>' +
+          '<text x="' + (rx + w / 2).toFixed(1) + '" y="' + (y + fs * 0.35).toFixed(1) +
+          '" fill="' + tc + '" font-size="' + fs + '" font-weight="700" text-anchor="middle" font-family=\'' + FONT_MONO + '\'>' + esc(s) + "</text>" +
+          "</g>";
+      }
+
+      function drawSource(x, y, r) {
+        var g = '<circle cx="' + x + '" cy="' + y + '" r="' + (r + 8) + '" fill="rgba(255,107,0,0.08)"/>';
+        g += '<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="#0d1017" stroke="rgba(148,163,184,0.42)" stroke-width="1.5"/>';
+        for (var i = 1; i <= 4; i++) {
+          g += '<circle cx="' + x + '" cy="' + y + '" r="' + (r * (0.38 + i * 0.125)).toFixed(1) + '" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="1"/>';
+        }
+        g += '<circle cx="' + x + '" cy="' + y + '" r="' + (r * 0.30).toFixed(1) + '" fill="' + C_ORG + '"/>';
+        g += '<circle cx="' + x + '" cy="' + y + '" r="' + (r * 0.18).toFixed(1) + '" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>';
+        g += '<circle cx="' + x + '" cy="' + y + '" r="3.2" fill="#08090c"/>';
+        return g;
+      }
+
+      function drawDevice(x, y, w, h, isCloud) {
+        var rim = isCloud ? "rgba(148,163,184,0.28)" : "rgba(255,133,51,0.52)";
+        var artFill = isCloud ? "rgba(255,107,0,0.45)" : C_ORG;
+        var progFill = isCloud ? "rgba(148,163,184,0.45)" : C_ORG;
+        var rx = x - w / 2, ry = y - h / 2;
+        var g = "";
+        if (!isCloud) {
+          g += '<rect x="' + (rx - 4) + '" y="' + (ry - 4) + '" width="' + (w + 8) + '" height="' + (h + 8) + '" rx="16" fill="rgba(255,107,0,0.08)"/>';
+        }
+        g += '<rect x="' + rx + '" y="' + ry + '" width="' + w + '" height="' + h + '" rx="13" fill="#181c26" stroke="' + rim + '" stroke-width="1.6"/>';
+        g += '<rect x="' + (rx + 6) + '" y="' + (ry + 6) + '" width="' + (w - 12) + '" height="' + (h - 16) + '" rx="8" fill="#08090c"/>';
+        var artSize = Math.min((w - 26) * 0.38, h - 34);
+        var artX = rx + 13;
+        var artY = ry + 13;
+        g += '<rect x="' + artX + '" y="' + artY + '" width="' + artSize + '" height="' + artSize + '" rx="5" fill="' + artFill + '"/>';
+        var bx = artX + artSize + 9;
+        var bw = Math.max(16, (rx + w - 13) - bx);
+        g += '<rect x="' + bx + '" y="' + (artY + 4) + '" width="' + bw + '" height="5" rx="2.5" fill="rgba(248,250,252,0.75)"/>';
+        g += '<rect x="' + bx + '" y="' + (artY + 14) + '" width="' + (bw * 0.68) + '" height="4.5" rx="2.2" fill="rgba(148,163,184,0.45)"/>';
+        var barY = ry + h - 20;
+        g += '<rect x="' + (rx + 13) + '" y="' + barY + '" width="' + (w - 26) + '" height="3.5" rx="1.75" fill="rgba(148,163,184,0.22)"/>';
+        g += '<rect x="' + (rx + 13) + '" y="' + barY + '" width="' + ((w - 26) * 0.58) + '" height="3.5" rx="1.75" fill="' + progFill + '"/>';
+        return g;
+      }
+
+      function drawStreamer(x, y, w, h) {
+        var rx = x - w / 2, ry = y - h / 2;
+        var g = '<ellipse cx="' + x + '" cy="' + (y + h / 2 + 7) + '" rx="' + (w * 0.44) + '" ry="6" fill="rgba(0,0,0,0.55)"/>';
+        g += '<rect x="' + (rx - 4) + '" y="' + (ry - 4) + '" width="' + (w + 8) + '" height="' + (h + 8) + '" rx="' + (h * 0.25 + 3) + '" fill="rgba(255,107,0,0.07)"/>';
+        g += '<rect x="' + rx + '" y="' + ry + '" width="' + w + '" height="' + h + '" rx="' + (h * 0.22) + '" fill="#141822" stroke="rgba(248,250,252,0.20)" stroke-width="1.5"/>';
+        g += '<rect x="' + (rx + 6) + '" y="' + (ry + 1) + '" width="' + (w - 12) + '" height="3" rx="1.5" fill="rgba(248,250,252,0.16)"/>';
+        var dialX = x + w * 0.30;
+        var dialR = h * 0.31;
+        var cols = Math.floor((w - 26) / 9);
+        var rows = Math.floor((h - 18) / 9);
+        for (var i = 0; i < cols; i++) {
+          for (var j = 0; j < rows; j++) {
+            var cx = rx + 14 + i * 9;
+            var cy = ry + 11 + j * 9;
+            if (Math.hypot(cx - dialX, cy - y) > dialR + 7) {
+              g += '<circle cx="' + cx + '" cy="' + cy + '" r="1.4" fill="rgba(148,163,184,0.26)"/>';
+            }
+          }
+        }
+        g += '<circle cx="' + dialX + '" cy="' + y + '" r="' + dialR + '" fill="#0b0d13" stroke="rgba(148,163,184,0.5)" stroke-width="1.6"/>';
+        g += '<circle cx="' + dialX + '" cy="' + y + '" r="' + Math.max(4, dialR - 5.5) + '" fill="none" stroke="' + C_ORG + '" stroke-width="2" stroke-dasharray="3 4"/>';
+        return g;
+      }
+
+      function draw() {
+        var W = stage.clientWidth;
+        if (!W || W < 120) return;
+        var vertical = window.innerWidth < 700;
+        var H = vertical ? 492 : 326;
+        stage.style.height = H + "px";
+        svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+
+        var isCloud = mode === "cloud";
+        var isReduced = !!reduceQuery.matches;
+        var devLabel = mode === "wav" ? tr("signal.svgDevWav") : (mode === "flac" ? tr("signal.svgDevFlac") : tr("signal.svgDevCloud"));
+        var wireMain = mode === "wav" ? tr("signal.svgWireWav") : (mode === "flac" ? tr("signal.svgWireFlac") : tr("signal.svgWireCloudArc"));
+        var wireCtrl = tr("signal.svgWireCloudCtrl");
+
+        var defs = '<defs>' +
+          '<filter id="sigGlow" filterUnits="userSpaceOnUse" x="0" y="0" width="' + W + '" height="' + H + '">' +
+          '<feGaussianBlur stdDeviation="3.2" result="b"/>' +
+          '<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>' +
+          '</filter>' +
+          '<radialGradient id="sigOrbGrad" cx="50%" cy="50%" r="50%">' +
+          '<stop offset="0%" stop-color="#ffffff"/>' +
+          '<stop offset="40%" stop-color="#ff8533"/>' +
+          '<stop offset="100%" stop-color="#ff6b00" stop-opacity="0"/>' +
+          '</radialGradient>' +
+          '<marker id="sigArrOrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">' +
+          '<path d="M1,1.5 L8.5,5 L1,8.5 z" fill="' + C_ORG + '"/>' +
+          '</marker>' +
+          '<marker id="sigArrSoft" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">' +
+          '<path d="M1,1.5 L8.5,5 L1,8.5 z" fill="rgba(248,250,252,0.65)"/>' +
+          '</marker>' +
+          '</defs>';
+
+        var S, D, T, sr, dw, dh, tw, th, p1, p2, p3;
+        var g = defs;
+
+        if (!vertical) {
+          S = [W * 0.13, H * 0.56];
+          D = [W * 0.49, H * 0.56];
+          T = [W * 0.85, H * 0.56];
+          sr = Math.max(36, Math.min(46, W * 0.052));
+          dw = Math.max(114, Math.min(164, W * 0.175));
+          dh = dw * 0.64;
+          tw = Math.max(146, Math.min(212, W * 0.225));
+          th = tw * 0.39;
+
+          p1 = "M" + (S[0] + sr + 2) + "," + S[1] + " L" + (D[0] - dw / 2 - 4) + "," + D[1];
+          p2 = "M" + (D[0] + dw / 2 + 2) + "," + D[1] + " L" + (T[0] - tw / 2 - 6) + "," + T[1];
+          p3 = "M" + S[0] + "," + (S[1] - sr - 2) +
+            " C" + (S[0] + W * 0.14) + ",26 " + (T[0] - W * 0.14) + ",26 " + T[0] + "," + (T[1] - th / 2 - 6);
+        } else {
+          var compact = W < 360;
+          var nx = Math.round(Math.max(compact ? 74 : 88, Math.min(W * 0.31, 175)));
+          S = [nx, 78];
+          D = [nx, 248];
+          T = [nx, 418];
+          sr = compact ? 29 : 33;
+          dw = compact ? 84 : 96;
+          dh = compact ? 58 : 64;
+          tw = compact ? 102 : 116;
+          th = compact ? 44 : 48;
+
+          p1 = "M" + S[0] + "," + (S[1] + sr + 2) + " L" + D[0] + "," + (D[1] - dh / 2 - 4);
+          p2 = "M" + D[0] + "," + (D[1] + dh / 2 + 2) + " L" + T[0] + "," + (T[1] - th / 2 - 6);
+          var arcCtrlX = Math.max(10, nx - tw / 2 - 22);
+          p3 = "M" + (S[0] - sr - 2) + "," + S[1] +
+            " C" + arcCtrlX + "," + (S[1] + 28) + " " + arcCtrlX + "," + (T[1] - 28) + " " + (T[0] - tw / 2 - 6) + "," + T[1];
+        }
+
+        // Cables
+        g += '<path d="' + p1 + '" fill="none" stroke="' + (isCloud ? C_DIM : "rgba(248,250,252,0.82)") + '" stroke-width="' + (isCloud ? 1.8 : 2.8) + '"' + (isCloud ? "" : ' marker-end="url(#sigArrSoft)"') + "/>";
+        if (isCloud) {
+          g += '<path d="' + p2 + '" fill="none" stroke="rgba(248,250,252,0.68)" stroke-width="2" stroke-dasharray="6 7" marker-end="url(#sigArrSoft)"/>';
+          g += '<path id="sigP3" d="' + p3 + '" fill="none" stroke="' + C_ORG + '" stroke-width="4.2" filter="url(#sigGlow)" marker-end="url(#sigArrOrg)"/>';
+        } else {
+          g += '<path id="sigP3" d="' + p3 + '" fill="none" stroke="' + C_DIM + '" stroke-width="1.6" stroke-dasharray="4 7"/>';
+          g += '<path d="' + p2 + '" fill="none" stroke="' + C_ORG + '" stroke-width="4.2" filter="url(#sigGlow)" marker-end="url(#sigArrOrg)"/>';
+        }
+        g += '<path id="sigPA" d="' + p1 + " " + p2.replace("M", "L") + '" fill="none" stroke="none"/>';
+
+        // Nodes
+        g += drawSource(S[0], S[1], sr);
+        g += drawDevice(D[0], D[1], dw, dh, isCloud);
+        g += drawStreamer(T[0], T[1], tw, th);
+
+        // Captions & wire labels
+        if (!vertical) {
+          var subY = Math.max(S[1] + sr, D[1] + dh / 2, T[1] + th / 2) + 28;
+          g += txt(S[0], subY, tr("signal.svgSource"), { w: 700, s: 13.5 }) +
+               txt(S[0], subY + 18, tr("signal.svgSourceMeta"), { c: C_SEC, s: 12, w: 500 });
+          g += txt(D[0], subY, tr("signal.svgDevice"), { w: 700, s: 13.5 }) +
+               txt(D[0], subY + 18, devLabel, { c: C_ORGL, s: 12, w: 600 });
+          g += txt(T[0], subY, tr("signal.svgStreamer"), { w: 700, s: 13.5 }) +
+               txt(T[0], subY + 18, tr("signal.svgStreamerMeta"), { c: C_SEC, s: 12, w: 500 });
+
+          var wireMidX = (D[0] + dw / 2 + T[0] - tw / 2) / 2;
+          var wireGap = (T[0] - tw / 2) - (D[0] + dw / 2);
+          var wirePillY = wireGap < 145 ? (D[1] - Math.max(dh, th) / 2 - 18) : (D[1] - 28);
+          g += pill(wireMidX, wirePillY, isCloud ? wireCtrl : wireMain, { active: !isCloud, a: "middle", maxW: W, s: 11 });
+          if (isCloud) {
+            g += pill((S[0] + T[0]) / 2, 42, wireMain, { active: true, a: "middle", maxW: W, s: 11.5 });
+          }
+        } else {
+          var tx = S[0] + Math.round(tw / 2) + 14;
+          var fsTitle = W < 360 ? 12.5 : 13.5;
+          var fsSub = W < 360 ? 11 : 11.8;
+
+          g += txt(tx, S[1] - 4, tr("signal.svgSource"), { w: 700, s: fsTitle, a: "start" }) +
+               txt(tx, S[1] + 14, tr("signal.svgSourceMeta"), { c: C_SEC, s: fsSub, w: 500, a: "start" });
+          g += txt(tx, D[1] - 4, tr("signal.svgDevice"), { w: 700, s: fsTitle, a: "start" }) +
+               txt(tx, D[1] + 14, devLabel, { c: C_ORGL, s: fsSub, w: 600, a: "start" });
+          g += txt(tx, T[1] - 4, tr("signal.svgStreamer"), { w: 700, s: fsTitle, a: "start" }) +
+               txt(tx, T[1] + 14, tr("signal.svgStreamerMeta"), { c: C_SEC, s: fsSub, w: 500, a: "start" });
+
+          var pillX = D[0] + 16;
+          var mid2Y = (D[1] + dh / 2 + T[1] - th / 2) / 2;
+          g += pill(pillX, mid2Y, isCloud ? wireCtrl : wireMain, { active: !isCloud, a: "start", maxW: W, s: 10.5 });
+
+          if (isCloud) {
+            var mid1Y = (S[1] + sr + D[1] - dh / 2) / 2;
+            g += pill(pillX, mid1Y, wireMain, { active: true, a: "start", maxW: W, s: 10.5 });
+          }
+        }
+
+        // Animated pulse orb (omitted completely under prefers-reduced-motion)
+        if (!isReduced) {
+          g += '<g id="sigPulse">' +
+            '<circle r="15" fill="url(#sigOrbGrad)"/>' +
+            '<circle r="5.5" fill="' + C_ORG + '" stroke="#ffffff" stroke-width="1.8"/>' +
+            "</g>";
+        }
+
+        svg.innerHTML = g;
+        tick(performance.now());
+      }
+
+      function tick(now) {
+        if (reduceQuery.matches) return;
+        var pathEl = svg.querySelector(mode === "cloud" ? "#sigP3" : "#sigPA");
+        var pulseEl = svg.querySelector("#sigPulse");
+        if (!pathEl || !pulseEl) return;
+        var len = pathEl.getTotalLength();
+        if (!len) return;
+        var f = ((now - t0) / 2600) % 1;
+        var pt = pathEl.getPointAtLength(len * f);
+        pulseEl.setAttribute("transform", "translate(" + pt.x.toFixed(1) + "," + pt.y.toFixed(1) + ")");
+      }
+
+      function loop(now) {
+        if (reduceQuery.matches) {
+          rafId = null;
+          return;
+        }
+        tick(now);
+        rafId = requestAnimationFrame(loop);
+      }
+
+      function startLoop() {
+        if (reduceQuery.matches) return;
+        if (!rafId) rafId = requestAnimationFrame(loop);
+      }
+
+      function setMode(nextMode, focusTab) {
+        mode = nextMode || "flac";
+        t0 = performance.now();
+        panel.setAttribute("data-signal-mode", mode);
+        tabs.forEach(function (tab) {
+          var active = tab.getAttribute("data-mode") === mode;
+          tab.classList.toggle("active", active);
+          tab.setAttribute("aria-selected", active ? "true" : "false");
+          tab.setAttribute("tabindex", active ? "0" : "-1");
+          if (active && descPanel) {
+            descPanel.setAttribute("aria-labelledby", tab.id);
+          }
+          if (active && focusTab) {
+            tab.focus();
+          }
+        });
+        draw();
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          setMode(tab.getAttribute("data-mode"), false);
         });
       });
+
+      if (tablist) {
+        tablist.addEventListener("keydown", function (e) {
+          var idx = tabs.indexOf(document.activeElement);
+          if (idx === -1) return;
+          var nextIdx = idx;
+          if (e.key === "ArrowRight" || e.key === "ArrowDown") {
+            nextIdx = (idx + 1) % tabs.length;
+          } else if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
+            nextIdx = (idx - 1 + tabs.length) % tabs.length;
+          } else if (e.key === "Home") {
+            nextIdx = 0;
+          } else if (e.key === "End") {
+            nextIdx = tabs.length - 1;
+          } else {
+            return;
+          }
+          e.preventDefault();
+          setMode(tabs[nextIdx].getAttribute("data-mode"), true);
+        });
+      }
+
+      if (typeof ResizeObserver !== "undefined") {
+        var ro = new ResizeObserver(draw);
+        ro.observe(stage);
+      } else {
+        window.addEventListener("resize", draw);
+      }
+
+      if (reduceQuery && typeof reduceQuery.addEventListener === "function") {
+        reduceQuery.addEventListener("change", function () {
+          draw();
+          startLoop();
+        });
+      }
+
+      document.addEventListener("mustreamer:langchange", draw);
+      setMode("flac", false);
+      startLoop();
     })();
   </script>
 
