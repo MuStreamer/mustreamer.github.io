@@ -52,7 +52,7 @@
         "url": "https://mustreamer.github.io/",
         "downloadUrl": "https://apps.apple.com/app/mustreamer/id6834350144",
         "installUrl": "https://mustreamer.github.io/downloads/MuStreamer-macOS.dmg",
-        "softwareVersion": "1.2.0",
+        "softwareVersion": "1.2.1",
         "image": "https://mustreamer.github.io/assets/icon.png",
         "description": "Riproduttore audiophile Bit-Perfect fino a 24-bit/192 kHz per Mac, iPhone, iPad, Windows 10/11 e Android con integrazione nativa Qobuz, 50.000+ Radio Live FLAC, Podcast universali, File Locali Hi-Res, 3 modalità di streaming UPnP/DLNA (FLAC Puro, Cloud Diretto, WAV Locale) e strumenti Hi-Fi.",
         "offers": {
@@ -382,7 +382,7 @@
               <li data-i18n="plat.winB3">VU Meter vintage, Spettro FFT, Dynamic Range (DR), EQ 10 bande e Mini-Player desktop</li>
             </ul>
             <div class="platform-card-foot">
-              <a href="https://github.com/MuStreamer/mustreamer.github.io/releases/latest/download/MuStreamer-Windows-x64.zip" class="platform-action-btn" data-platform-cta="windows" data-goatcounter-click="download-windows-card" data-i18n="plat.winBtn">Scarica Windows v1.2 (.zip)</a>
+              <a href="https://github.com/MuStreamer/mustreamer.github.io/releases/latest/download/MuStreamer-Windows-x64.zip" class="platform-action-btn" data-platform-cta="windows" data-goatcounter-click="download-windows-card" data-i18n="plat.winBtn">Scarica Windows v1.2.1 (.zip)</a>
               <span class="platform-os-label" data-i18n="plat.winReq">x64 Native • UPnP / DLNA</span>
             </div>
           </article>
@@ -403,7 +403,7 @@
               <li data-i18n="plat.andB3">Monitoraggio jitter Wi-Fi in tempo reale e stato collegamento streamer Ethernet/Wi-Fi</li>
             </ul>
             <div class="platform-card-foot">
-              <a href="https://github.com/MuStreamer/mustreamer.github.io/releases/latest/download/MuStreamer-Android.apk" class="platform-action-btn" data-platform-cta="android" data-goatcounter-click="download-android-card" data-i18n="plat.andBtn">Scarica APK Android v1.2 (.apk)</a>
+              <a href="https://github.com/MuStreamer/mustreamer.github.io/releases/latest/download/MuStreamer-Android.apk" class="platform-action-btn" data-platform-cta="android" data-goatcounter-click="download-android-card" data-i18n="plat.andBtn">Scarica APK Android v1.2.1 (.apk)</a>
               <span class="platform-os-label" data-i18n="plat.andReq">Smartphone &amp; Tablet</span>
             </div>
           </article>
@@ -830,7 +830,7 @@
   </div>
 
   <!-- Multilingua i18n -->
-  <script src="i18n.js?v=20261201b"></script>
+  <script src="i18n.js?v=20261208a"></script>
 
   <!-- Toggle interattivo Signal Path (WAV Locale / FLAC Puro / Cloud Diretto) -->
   <script>
@@ -888,13 +888,13 @@
 
       function openModal(platform) {
         if (platform === "windows") {
-          tagEl.textContent = "WINDOWS 10 / 11 • v1.2.0";
+          tagEl.textContent = "WINDOWS 10 / 11 • v1.2.1";
           titleEl.textContent = trOr("modal.winTitle", "MuStreamer v1.2 per Windows Desktop");
           bodyEl.textContent = trOr("modal.winBody", "La build desktop Windows 10/11 (64-bit) v1.2 si scarica come archivio .zip: estrai tutta la cartella e avvia mustreamer.exe (in caso di SmartScreen clicca Ulteriori informazioni -> Esegui comunque). Include UPnP multi-scheda, 3 modalità Bit-Perfect e strumenti Hi-Fi.");
           reqsEl.innerHTML = trOr("modal.winReqs", "<strong>Requisiti:</strong> Windows 10 / 11 (x64) &bull; Rete LAN Wi-Fi o Ethernet verso lo streamer UPnP/DLNA");
           mailEl.href = "mailto:mustreamer@outlook.it?subject=MuStreamer%20Windows%201.2%20Download";
         } else {
-          tagEl.textContent = "ANDROID 8.0+ • v1.2.0";
+          tagEl.textContent = "ANDROID 8.0+ • v1.2.1";
           titleEl.textContent = trOr("modal.andTitle", "MuStreamer v1.2 per Android");
           bodyEl.textContent = trOr("modal.andBody", "L'app Android v1.2 è disponibile al download diretto dal sito in formato .apk firmato: streaming Bit-Perfect 24-bit/192 kHz su Naim Mu-so e UPnP/DLNA, passi volume ±5%, Seek Istantaneo, 50.000+ Radio FLAC e diagnostica Wi-Fi.");
           reqsEl.innerHTML = trOr("modal.andReqs", "<strong>Requisiti:</strong> Android 8.0 o superiore (ARM64) &bull; Smartphone o Tablet su Wi-Fi locale");
