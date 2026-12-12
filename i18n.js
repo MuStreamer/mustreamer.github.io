@@ -98,10 +98,9 @@
       "nav.cta": "Download App",
       "nav.backToApp": "Back to App",
       "nav.menu": "Menu",
-      "hero.otherPlatforms": "Other platforms (Mac, Windows, Android, iOS)",
-      "hero.badge": "New v1.2 • Now also on Windows &amp; Android!",
+      "hero.otherPlatforms": "Other platforms",
       "hero.title": "New life for your Hi&#8209;Fi system.<br><span class=\"text-gradient\">Zero sonic compromises.</span>",
-      "hero.lead": "MuStreamer is the ultimate audiophile player now available on <strong>Mac, iPhone, iPad, Windows 10/11 and Android</strong>. It combines <strong>Bit-Perfect 24-bit/192 kHz</strong> purity from <strong>Qobuz</strong> and <strong>Local Files</strong> with <strong>50,000+ FLAC Live Radios</strong> and <strong>Podcasts</strong>, featuring 3 streaming modes (<em>Pure FLAC</em>, <em>Cloud Direct</em>, <em>Local WAV</em>) for your UPnP streamer.",
+      "hero.lead": "Play <strong>Qobuz</strong> and your files at up to <strong>24-bit/192 kHz</strong> on your UPnP streamer. Enjoy live radio, podcasts and music from your NAS in the same player.",
       "hero.macCaption": "Download free for Mac",
       "hero.macStore": "Download (.dmg)",
       "hero.iosCaption": "Download on the",
@@ -109,19 +108,8 @@
       "hero.subtitle": "Available for <strong>macOS 14+</strong>, <strong>iOS &amp; iPadOS 17+</strong>, <strong>Windows 10/11 (64-bit)</strong> and <strong>Android 8.0+</strong> &bull; UPnP / DLNA Bit-Perfect.",
       "hero.macTip": "<strong>Direct install:</strong> <strong>Mac</strong> open the <code>.dmg</code> and drag to Applications (if prompted: <em>System Settings &rarr; Privacy &amp; Security &rarr; Open Anyway</em>) &bull; <strong>Windows</strong> extract the <code>.zip</code> and run <code>mustreamer.exe</code> (SmartScreen: <em>More info &rarr; Run anyway</em>) &bull; <strong>Android</strong> open the <code>.apk</code> file and allow browser installation.",
       "hero.comingSoon": "Available now on <strong>Mac, iPhone, iPad, Windows &amp; Android</strong>!",
-      "mockup.title": "MuStreamer — Bit-Perfect Hi-Res Playback (FLAC 24-bit / 192 kHz)",
-      "mockup.nowPlaying": "Now Playing • Qobuz Studio Master",
-      "mockup.decodeLine": "⚡ Decoding: Local (Mac/iOS Offload) &bull; Output: Bit-Perfect WAV Lossless",
-      "mockup.vumeterTitle": "Stereo Analog VU Meter",
-      "mockup.newLabel": "New in v1.2",
-      "mockup.newRadio": "50,000+ Live Radio &amp; FLAC",
-      "mockup.newPodcast": "Podcasts &amp; Daily Episodes",
-      "mockup.newLocal": "📁 Local Hi-Res Files",
-      "mockup.newEngine": "⚙️ 3 Modes: Pure FLAC • Cloud • WAV",
-      "features.badge": "Acoustic Engineering • Apple v1.1 &amp; Win/Android v1.2",
       "features.title": "Built by Audiophiles, for Audiophiles",
       "features.subtitle": "Every source and technology you need to overcome legacy protocol limits and enjoy every musical nuance.",
-      "features.newTag": "v1.2",
       "social.instagram": "Instagram @mustreamer",
       "social.reddit": "Reddit r/mustreamer",
       "social.kofi": "Buy me a coffee on Ko-fi",
@@ -264,12 +252,9 @@
       "hero.winStore": "Windows (.zip)",
       "hero.andCaption": "Free APK Download",
       "hero.andStore": "Android (.apk)",
-      "mockup.newWinAnd": "🪟 Windows 10/11 &amp; 🤖 Android",
       "plat.badge": "Major Release • Complete Ecosystem",
       "plat.title": "Now Available also on <span class=\"text-gradient\">Windows &amp; Android</span>",
       "plat.subtitle": "Bringing the full 24-bit/192 kHz Bit-Perfect engine, 3 audiophile modes, and studio measurement suite to Windows PCs and Android phones &amp; tablets alongside Mac, iPhone, and iPad.",
-      "plat.chipWin": "🪟 Windows 10/11 (New v1.2)",
-      "plat.chipAnd": "🤖 Android 8.0+ (New v1.2)",
       "plat.winTag": "WINDOWS DESKTOP • 64-BIT",
       "plat.winTitle": "MuStreamer for Windows Desktop",
       "plat.winDesc": "Control your Hi-Fi system directly from a Windows PC with the same dark Liquid Glass interface, multi-NIC SSDP discovery (Ethernet + Wi-Fi), and built-in lossless HTTP audio proxy.",
@@ -345,10 +330,9 @@
       "nav.cta": "Télécharger l'App",
       "nav.backToApp": "Retour à l'App",
       "nav.menu": "Menu",
-      "hero.otherPlatforms": "Autres plateformes (Mac, Windows, Android, iOS)",
-      "hero.badge": "Nouveau v1.2 • Aussi sur Windows &amp; Android !",
+      "hero.otherPlatforms": "Autres plateformes",
       "hero.title": "Une nouvelle vie pour votre Hi&#8209;Fi.<br><span class=\"text-gradient\">Zéro compromis sonore.</span>",
-      "hero.lead": "MuStreamer est le lecteur audiophile ultime désormais disponible sur <strong>Mac, iPhone, iPad, Windows 10/11 et Android</strong>. Il associe la pureté <strong>Bit-Perfect 24-bit/192 kHz</strong> de <strong>Qobuz</strong> et <strong>Fichiers Locaux</strong> à <strong>50 000+ Radios FLAC</strong> et <strong>Podcasts</strong>, avec 3 modes (<em>FLAC Pur</em>, <em>Cloud Direct</em>, <em>WAV Local</em>).",
+      "hero.lead": "Écoutez <strong>Qobuz</strong> et vos fichiers jusqu’à <strong>24 bits/192 kHz</strong> sur votre lecteur UPnP. Retrouvez aussi la radio en direct, les podcasts et la musique de votre NAS.",
       "hero.macCaption": "Gratuit pour Mac",
       "hero.macStore": "Télécharger (.dmg)",
       "hero.iosCaption": "Télécharger dans",
@@ -356,19 +340,8 @@
       "hero.subtitle": "Disponible sur <strong>macOS 14+</strong>, <strong>iOS &amp; iPadOS 17+</strong>, <strong>Windows 10/11 (64-bit)</strong> et <strong>Android 8.0+</strong> &bull; UPnP / DLNA Bit-Perfect.",
       "hero.macTip": "<strong>Installation directe :</strong> <strong>Mac</strong> ouvrez le <code>.dmg</code> et glissez dans Applications (si demandé : <em>Réglages Système &rarr; Confidentialité &rarr; Ouvrir quand même</em>) &bull; <strong>Windows</strong> extrayez le <code>.zip</code> et lancez <code>mustreamer.exe</code> (SmartScreen : <em>Informations complémentaires &rarr; Exécuter quand même</em>) &bull; <strong>Android</strong> ouvrez le fichier <code>.apk</code> et autorisez l'installation.",
       "hero.comingSoon": "Disponible dès maintenant sur <strong>Mac, iPhone, iPad, Windows &amp; Android</strong> !",
-      "mockup.title": "MuStreamer — Lecture Hi-Res Bit-Perfect (FLAC 24-bit / 192 kHz)",
-      "mockup.nowPlaying": "En cours • Qobuz Studio Master",
-      "mockup.decodeLine": "⚡ Décodage : Local (Mac/iOS Offload) &bull; Sortie : Bit-Perfect WAV Lossless",
-      "mockup.vumeterTitle": "VU-Mètre Analogique Stéréo",
-      "mockup.newLabel": "Nouveau v1.2",
-      "mockup.newRadio": "50 000+ Radios Live &amp; FLAC",
-      "mockup.newPodcast": "Podcasts &amp; Épisodes du Jour",
-      "mockup.newLocal": "📁 Fichiers Locaux Hi-Res",
-      "mockup.newEngine": "⚙️ 3 Modes : FLAC Pur • Cloud • WAV",
-      "features.badge": "Ingénierie Acoustique • Apple v1.1 &amp; Win/Android v1.2",
       "features.title": "Conçu par et pour des Audiophiles",
       "features.subtitle": "Toutes les sources et technologies pour dépasser les limites des anciens protocoles et savourer chaque nuance musicale.",
-      "features.newTag": "Nouveau 1.0.1",
       "features.c7Title": "Radios Live du Monde (50 000+)",
       "features.c7Desc": "Stations de 224 pays et flux audiophiles FLAC lossless avec titres en direct. Enregistrez vos Favoris, réglez 6 Préréglages P1–P6, ajoutez des URL personnalisées et exportez/importez vos sauvegardes .M3U.",
       "features.c8Title": "Podcasts &amp; Épisodes du Jour",
@@ -496,12 +469,9 @@
       "hero.winStore": "Windows (.zip)",
       "hero.andCaption": "Téléchargement APK gratuit",
       "hero.andStore": "Android (.apk)",
-      "mockup.newWinAnd": "🪟 Windows 10/11 &amp; 🤖 Android",
       "plat.badge": "Grande Nouveauté • Écosystème Complet",
       "plat.title": "Désormais disponible sur <span class=\"text-gradient\">Windows &amp; Android</span>",
       "plat.subtitle": "Le moteur Bit-Perfect 24-bit/192 kHz, les 3 modes audiophiles et la suite studio débarquent sur PC Windows et smartphones/tablettes Android, en plus de Mac, iPhone et iPad.",
-      "plat.chipWin": "🪟 Windows 10/11 (Nouveau v1.2)",
-      "plat.chipAnd": "🤖 Android 8.0+ (Nouveau v1.2)",
       "plat.winTag": "WINDOWS DESKTOP • 64-BIT",
       "plat.winTitle": "MuStreamer pour Windows Desktop",
       "plat.winDesc": "Pilotez votre chaîne Hi-Fi depuis un PC Windows avec la même interface Liquid Glass sombre, découverte SSDP multi-cartes (Ethernet + Wi-Fi) et proxy audio lossless local.",
@@ -577,10 +547,9 @@
       "nav.cta": "App laden",
       "nav.backToApp": "Zurück zur App",
       "nav.menu": "Menü",
-      "hero.otherPlatforms": "Weitere Plattformen (Mac, Windows, Android, iOS)",
-      "hero.badge": "Neu v1.2 • Jetzt auch für Windows &amp; Android!",
+      "hero.otherPlatforms": "Weitere Plattformen",
       "hero.title": "Neues Leben für Ihre Hi&#8209;Fi-Anlage.<br><span class=\"text-gradient\">Null klangliche Kompromisse.</span>",
-      "hero.lead": "MuStreamer ist der ultimative audiophile Player – jetzt für <strong>Mac, iPhone, iPad, Windows 10/11 und Android</strong>. Verbindet <strong>Bit-Perfect 24-Bit/192 kHz</strong> von <strong>Qobuz</strong> und <strong>lokalen Dateien</strong> mit <strong>50.000+ FLAC-Radios</strong> und <strong>Podcasts</strong> inklusive 3 Streaming-Modi (<em>Reines FLAC</em>, <em>Cloud Direkt</em>, <em>Lokales WAV</em>).",
+      "hero.lead": "Spiele <strong>Qobuz</strong> und eigene Dateien mit bis zu <strong>24 Bit/192 kHz</strong> auf deinem UPnP-Streamer ab. Höre auch Live-Radio, Podcasts und Musik vom NAS im selben Player.",
       "hero.macCaption": "Kostenlos für Mac",
       "hero.macStore": "Download (.dmg)",
       "hero.iosCaption": "Laden im",
@@ -588,19 +557,8 @@
       "hero.subtitle": "Verfügbar für <strong>macOS 14+</strong>, <strong>iOS &amp; iPadOS 17+</strong>, <strong>Windows 10/11 (64-Bit)</strong> und <strong>Android 8.0+</strong> &bull; UPnP / DLNA Bit-Perfect.",
       "hero.macTip": "<strong>Direktinstallation:</strong> <strong>Mac</strong> öffnen Sie die <code>.dmg</code> und ziehen Sie sie in Programme (falls nötig: <em>Systemeinstellungen &rarr; Datenschutz &rarr; Dennoch öffnen</em>) &bull; <strong>Windows</strong> entpacken Sie die <code>.zip</code> und starten <code>mustreamer.exe</code> (SmartScreen: <em>Weitere Informationen &rarr; Trotzdem ausführen</em>) &bull; <strong>Android</strong> öffnen Sie die <code>.apk</code> und erlauben Sie die Installation.",
       "hero.comingSoon": "Jetzt verfügbar für <strong>Mac, iPhone, iPad, Windows &amp; Android</strong>!",
-      "mockup.title": "MuStreamer — Hi-Res Bit-Perfect Wiedergabe (FLAC 24-Bit / 192 kHz)",
-      "mockup.nowPlaying": "Aktuelle Wiedergabe • Qobuz Studio Master",
-      "mockup.decodeLine": "⚡ Dekodierung: Lokal (Mac/iOS Offload) &bull; Ausgang: Bit-Perfect WAV Lossless",
-      "mockup.vumeterTitle": "Analoges Stereo-VU-Meter",
-      "mockup.newLabel": "Neu in v1.2",
-      "mockup.newRadio": "50.000+ Live-Radios &amp; FLAC",
-      "mockup.newPodcast": "Podcasts &amp; Tagesepisoden",
-      "mockup.newLocal": "📁 Lokale Hi-Res-Dateien",
-      "mockup.newEngine": "⚙️ 3 Modi: Reines FLAC • Cloud • WAV",
-      "features.badge": "Akustik-Engineering • Apple v1.1 &amp; Win/Android v1.2",
       "features.title": "Von Audiophilen für Audiophile entwickelt",
       "features.subtitle": "Alle Quellen und Technologien, um die Grenzen alter Protokolle zu überwinden und jede musikalische Nuance zu genießen.",
-      "features.newTag": "Neu in 1.0.1",
       "features.c7Title": "Weltweites Live-Radio (50.000+)",
       "features.c7Desc": "Sender aus 224 Ländern sowie audiophile Lossless-FLAC-Streams mit Live-Titelanzeige. Favoriten speichern, 6 Schnell-Presets P1–P6 belegen, eigene URLs hinzufügen und .M3U-Backups exportieren/importieren.",
       "features.c8Title": "Podcasts &amp; Tagesepisoden",
@@ -728,12 +686,9 @@
       "hero.winStore": "Windows (.zip)",
       "hero.andCaption": "Kostenloser APK-Download",
       "hero.andStore": "Android (.apk)",
-      "mockup.newWinAnd": "🪟 Windows 10/11 &amp; 🤖 Android",
       "plat.badge": "Großes Release • Komplettes Ökosystem",
       "plat.title": "Jetzt auch für <span class=\"text-gradient\">Windows &amp; Android</span> verfügbar",
       "plat.subtitle": "Die komplette 24-Bit/192-kHz-Bit-Perfect-Engine, die 3 audiophilen Modi und alle Studio-Messinstrumente kommen neben Mac, iPhone und iPad jetzt auch auf Windows-PCs sowie Android-Smartphones und -Tablets.",
-      "plat.chipWin": "🪟 Windows 10/11 (Neu v1.2)",
-      "plat.chipAnd": "🤖 Android 8.0+ (Neu v1.2)",
       "plat.winTag": "WINDOWS DESKTOP • 64-BIT",
       "plat.winTitle": "MuStreamer für Windows Desktop",
       "plat.winDesc": "Steuern Sie Ihre Hi-Fi-Anlage direkt vom Windows-PC – im dunklen Liquid-Glass-Design mit Multi-NIC SSDP-Erkennung (Ethernet + Wi-Fi) und lokalem Lossless-HTTP-Proxy.",
@@ -809,10 +764,9 @@
       "nav.cta": "Descargar App",
       "nav.backToApp": "Volver a la App",
       "nav.menu": "Menú",
-      "hero.otherPlatforms": "Otras plataformas (Mac, Windows, Android, iOS)",
-      "hero.badge": "Novedad v1.2 • ¡Ahora también en Windows y Android!",
+      "hero.otherPlatforms": "Otras plataformas",
       "hero.title": "Nueva vida para tu equipo Hi&#8209;Fi.<br><span class=\"text-gradient\">Cero compromisos sonoros.</span>",
-      "hero.lead": "MuStreamer es el reproductor audiófilo definitivo, ya disponible en <strong>Mac, iPhone, iPad, Windows 10/11 y Android</strong>. Une la pureza <strong>Bit-Perfect 24-bit/192 kHz</strong> de <strong>Qobuz</strong> y <strong>Archivos Locales</strong> con <strong>50.000+ Radios FLAC</strong> y <strong>Podcasts</strong>, con 3 modos (<em>FLAC Puro</em>, <em>Cloud Directo</em>, <em>WAV Local</em>).",
+      "hero.lead": "Escucha <strong>Qobuz</strong> y tus archivos hasta <strong>24 bits/192 kHz</strong> en tu reproductor UPnP. Disfruta también de radio en directo, podcasts y música de tu NAS.",
       "hero.macCaption": "Gratis para Mac",
       "hero.macStore": "Descargar (.dmg)",
       "hero.iosCaption": "Descárgalo en",
@@ -820,19 +774,8 @@
       "hero.subtitle": "Disponible para <strong>macOS 14+</strong>, <strong>iOS y iPadOS 17+</strong>, <strong>Windows 10/11 (64-bit)</strong> y <strong>Android 8.0+</strong> &bull; UPnP / DLNA Bit-Perfect.",
       "hero.macTip": "<strong>Instalación directa:</strong> <strong>Mac</strong> abre el <code>.dmg</code> y arrastra a Aplicaciones (si se solicita: <em>Ajustes &rarr; Privacidad &rarr; Abrir igualmente</em>) &bull; <strong>Windows</strong> extrae el <code>.zip</code> y ejecuta <code>mustreamer.exe</code> (SmartScreen: <em>Más información &rarr; Ejecutar de todas formas</em>) &bull; <strong>Android</strong> abre el <code>.apk</code> y permite la instalación.",
       "hero.comingSoon": "¡Ya disponible en <strong>Mac, iPhone, iPad, Windows y Android</strong>!",
-      "mockup.title": "MuStreamer — Reproducción Hi-Res Bit-Perfect (FLAC 24-bit / 192 kHz)",
-      "mockup.nowPlaying": "Reproduciendo • Qobuz Studio Master",
-      "mockup.decodeLine": "⚡ Decodificación: Local (Mac/iOS Offload) &bull; Salida: Bit-Perfect WAV Lossless",
-      "mockup.vumeterTitle": "Vúmetro Analógico Estéreo",
-      "mockup.newLabel": "Novedad v1.2",
-      "mockup.newRadio": "50.000+ Radios en Vivo y FLAC",
-      "mockup.newPodcast": "Podcasts y Episodios del Día",
-      "mockup.newLocal": "📁 Archivos Locales Hi-Res",
-      "mockup.newEngine": "⚙️ 3 Modos: FLAC Puro • Cloud • WAV",
-      "features.badge": "Ingeniería Acústica • Apple v1.1 &amp; Win/Android v1.2",
       "features.title": "Diseñado por y para Audiófilos",
       "features.subtitle": "Todas las fuentes y tecnologías necesarias para superar los límites de los protocolos antiguos y disfrutar cada matiz musical.",
-      "features.newTag": "Nuevo 1.0.1",
       "features.c7Title": "Radio en Vivo Mundial (50.000+)",
       "features.c7Desc": "Emisoras de 224 países y flujos audiófilos FLAC lossless con títulos en directo. Guarda Favoritas, configura 6 Presets rápidos P1–P6, añade URL personalizadas y exporta/importa copias .M3U.",
       "features.c8Title": "Podcasts y Episodios del Día",
@@ -960,12 +903,9 @@
       "hero.winStore": "Windows (.zip)",
       "hero.andCaption": "Descarga APK gratis",
       "hero.andStore": "Android (.apk)",
-      "mockup.newWinAnd": "🪟 Windows 10/11 y 🤖 Android",
       "plat.badge": "Gran Lanzamiento • Ecosistema Completo",
       "plat.title": "Ahora Disponible también en <span class=\"text-gradient\">Windows y Android</span>",
       "plat.subtitle": "Todo el motor Bit-Perfect 24-bit/192 kHz, los 3 modos audiófilos y la suite de medición llegan a PCs Windows y móviles o tablets Android, además de Mac, iPhone y iPad.",
-      "plat.chipWin": "🪟 Windows 10/11 (Nuevo v1.2)",
-      "plat.chipAnd": "🤖 Android 8.0+ (Nuevo v1.2)",
       "plat.winTag": "ESCRITORIO WINDOWS • 64-BIT",
       "plat.winTitle": "MuStreamer para Windows Desktop",
       "plat.winDesc": "Controla tu equipo Hi-Fi desde PC Windows con la misma interfaz Liquid Glass oscura, descubrimiento SSDP multi-tarjeta (Ethernet + Wi-Fi) y proxy HTTP lossless local.",
@@ -1041,10 +981,9 @@
       "nav.cta": "Descarregar App",
       "nav.backToApp": "Voltar à App",
       "nav.menu": "Menu",
-      "hero.otherPlatforms": "Outras plataformas (Mac, Windows, Android, iOS)",
-      "hero.badge": "Novo v1.2 • Agora também no Windows &amp; Android!",
+      "hero.otherPlatforms": "Outras plataformas",
       "hero.title": "Nova vida para o seu sistema Hi&#8209;Fi.<br><span class=\"text-gradient\">Zero compromissos sonoros.</span>",
-      "hero.lead": "O MuStreamer é o leitor audiófilo definitivo agora disponível no <strong>Mac, iPhone, iPad, Windows 10/11 e Android</strong>. Une a pureza <strong>Bit-Perfect 24-bit/192 kHz</strong> do <strong>Qobuz</strong> e <strong>Ficheiros Locais</strong> a <strong>50.000+ Rádios FLAC</strong> e <strong>Podcasts</strong>, com 3 modos (<em>FLAC Puro</em>, <em>Cloud Direto</em>, <em>WAV Local</em>).",
+      "hero.lead": "Ouça <strong>Qobuz</strong> e os seus ficheiros até <strong>24 bits/192 kHz</strong> no seu leitor UPnP. Encontre também rádio em direto, podcasts e a música do seu NAS.",
       "hero.macCaption": "Grátis para Mac",
       "hero.macStore": "Descarregar (.dmg)",
       "hero.iosCaption": "Descarregar na",
@@ -1052,19 +991,8 @@
       "hero.subtitle": "Disponível para <strong>macOS 14+</strong>, <strong>iOS e iPadOS 17+</strong>, <strong>Windows 10/11 (64-bit)</strong> e <strong>Android 8.0+</strong> &bull; UPnP / DLNA Bit-Perfect.",
       "hero.macTip": "<strong>Instalação direta:</strong> <strong>Mac</strong> abra o <code>.dmg</code> e arraste para Aplicações (se pedido: <em>Definições &rarr; Privacidade &rarr; Abrir mesmo assim</em>) &bull; <strong>Windows</strong> extraia o <code>.zip</code> e abra <code>mustreamer.exe</code> (SmartScreen: <em>Mais informações &rarr; Executar mesmo assim</em>) &bull; <strong>Android</strong> abra o <code>.apk</code> e permita a instalação.",
       "hero.comingSoon": "Já disponível no <strong>Mac, iPhone, iPad, Windows e Android</strong>!",
-      "mockup.title": "MuStreamer — Reprodução Hi-Res Bit-Perfect (FLAC 24-bit / 192 kHz)",
-      "mockup.nowPlaying": "A reproduzir • Qobuz Studio Master",
-      "mockup.decodeLine": "⚡ Descodificação: Local (Mac/iOS Offload) &bull; Saída: Bit-Perfect WAV Lossless",
-      "mockup.vumeterTitle": "VU Meter Analógico Estéreo",
-      "mockup.newLabel": "Novidade v1.2",
-      "mockup.newRadio": "50.000+ Rádios ao Vivo &amp; FLAC",
-      "mockup.newPodcast": "Podcasts &amp; Episódios do Dia",
-      "mockup.newLocal": "📁 Ficheiros Locais Hi-Res",
-      "mockup.newEngine": "⚙️ 3 Modos: FLAC Puro • Cloud • WAV",
-      "features.badge": "Engenharia Acústica • Apple v1.1 &amp; Win/Android v1.2",
       "features.title": "Criado por e para Audiófilos",
       "features.subtitle": "Todas as fontes e tecnologias para superar os limites dos protocolos antigos e desfrutar de cada nuance sonora.",
-      "features.newTag": "Novidade 1.0.1",
       "features.c7Title": "Rádio ao Vivo do Mundo (50.000+)",
       "features.c7Desc": "Estações de 224 países e streams audiófilos FLAC lossless com títulos em direto. Guarde Favoritas, defina 6 Presets rápidos P1–P6, adicione URLs personalizados e exporte/importe cópias .M3U.",
       "features.c8Title": "Podcasts &amp; Episódios do Dia",
@@ -1192,12 +1120,9 @@
       "hero.winStore": "Windows (.zip)",
       "hero.andCaption": "Transferir APK grátis",
       "hero.andStore": "Android (.apk)",
-      "mockup.newWinAnd": "🪟 Windows 10/11 &amp; 🤖 Android",
       "plat.badge": "Grande Lançamento • Ecossistema Completo",
       "plat.title": "Agora também disponível para <span class=\"text-gradient\">Windows &amp; Android</span>",
       "plat.subtitle": "Levamos todo o motor Bit-Perfect 24-bit/192 kHz, os 3 modos audiófilos e o laboratório acústico para PCs Windows e smartphones/tablets Android, além de Mac, iPhone e iPad.",
-      "plat.chipWin": "🪟 Windows 10/11 (Novo v1.2)",
-      "plat.chipAnd": "🤖 Android 8.0+ (Novo v1.2)",
       "plat.winTag": "WINDOWS DESKTOP • 64-BIT",
       "plat.winTitle": "MuStreamer para Windows Desktop",
       "plat.winDesc": "Controle o seu sistema Hi-Fi diretamente a partir do PC Windows com a mesma interface Liquid Glass escura, descoberta SSDP multi-placa (Ethernet + Wi-Fi) e proxy lossless local.",
@@ -1273,10 +1198,9 @@
       "nav.cta": "Download App",
       "nav.backToApp": "Terug naar App",
       "nav.menu": "Menu",
-      "hero.otherPlatforms": "Andere platforms (Mac, Windows, Android, iOS)",
-      "hero.badge": "Nieuw v1.2 • Nu ook op Windows &amp; Android!",
+      "hero.otherPlatforms": "Andere platforms",
       "hero.title": "Nieuw leven voor uw Hi&#8209;Fi-systeem.<br><span class=\"text-gradient\">Geen enkel geluidscompromis.</span>",
-      "hero.lead": "MuStreamer is dé audiofiele speler, nu beschikbaar voor <strong>Mac, iPhone, iPad, Windows 10/11 en Android</strong>. Combineert <strong>Bit-Perfect 24-bit/192 kHz</strong> van <strong>Qobuz</strong> en <strong>Lokale Bestanden</strong> met <strong>50.000+ FLAC Radio's</strong> en <strong>Podcasts</strong>, inclusief 3 streaming-modi (<em>Pure FLAC</em>, <em>Cloud Direct</em>, <em>Lokale WAV</em>).",
+      "hero.lead": "Speel <strong>Qobuz</strong> en eigen bestanden tot <strong>24-bit/192 kHz</strong> af op je UPnP-streamer. Luister ook naar live radio, podcasts en muziek van je NAS.",
       "hero.macCaption": "Gratis voor Mac",
       "hero.macStore": "Download (.dmg)",
       "hero.iosCaption": "Download in de",
@@ -1284,19 +1208,8 @@
       "hero.subtitle": "Beschikbaar voor <strong>macOS 14+</strong>, <strong>iOS &amp; iPadOS 17+</strong>, <strong>Windows 10/11 (64-bit)</strong> en <strong>Android 8.0+</strong> &bull; UPnP / DLNA Bit-Perfect.",
       "hero.macTip": "<strong>Direct installeren:</strong> <strong>Mac</strong> open <code>.dmg</code> en sleep naar Programma's (indien nodig: <em>Systeeminstellingen &rarr; Privacy &rarr; Open toch</em>) &bull; <strong>Windows</strong> pak de <code>.zip</code> uit en start <code>mustreamer.exe</code> (SmartScreen: <em>Meer informatie &rarr; Toch uitvoeren</em>) &bull; <strong>Android</strong> open het <code>.apk</code>-bestand en sta installatie toe.",
       "hero.comingSoon": "Nu beschikbaar voor <strong>Mac, iPhone, iPad, Windows &amp; Android</strong>!",
-      "mockup.title": "MuStreamer — Hi-Res Bit-Perfect Weergave (FLAC 24-bit / 192 kHz)",
-      "mockup.nowPlaying": "Speelt nu • Qobuz Studio Master",
-      "mockup.decodeLine": "⚡ Decodering: Lokaal (Mac/iOS Offload) &bull; Uitgang: Bit-Perfect WAV Lossless",
-      "mockup.vumeterTitle": "Analoge Stereo VU-Meter",
-      "mockup.newLabel": "Nieuw v1.2",
-      "mockup.newRadio": "50.000+ Live Radio &amp; FLAC",
-      "mockup.newPodcast": "Podcasts &amp; Afleveringen",
-      "mockup.newLocal": "📁 Lokale Hi-Res Bestanden",
-      "mockup.newEngine": "⚙️ 3 Modi: Pure FLAC • Cloud • WAV",
-      "features.badge": "Akoestische Engineering • Apple v1.1 &amp; Win/Android v1.2",
       "features.title": "Ontworpen door en voor Audiofielen",
       "features.subtitle": "Alle bronnen en technologieën om de grenzen van oude protocollen te overwinnen en van elke muzikale nuance te genieten.",
-      "features.newTag": "Nieuw in 1.0.1",
       "features.c7Title": "Wereldwijde Live Radio (50.000+)",
       "features.c7Desc": "Zenders uit 224 landen en audiofiele lossless FLAC-streams met live titelweergave. Bewaar Favorieten, stel 6 snelle P1–P6 Presets in, voeg eigen URL's toe en exporteer/importeer .M3U-back-ups.",
       "features.c8Title": "Podcasts &amp; Afleveringen van de Dag",
@@ -1424,12 +1337,9 @@
       "hero.winStore": "Windows (.zip)",
       "hero.andCaption": "Gratis APK-download",
       "hero.andStore": "Android (.apk)",
-      "mockup.newWinAnd": "🪟 Windows 10/11 &amp; 🤖 Android",
       "plat.badge": "Grote Release • Compleet Ecosysteem",
       "plat.title": "Nu ook beschikbaar voor <span class=\"text-gradient\">Windows &amp; Android</span>",
       "plat.subtitle": "De volledige 24-bit/192 kHz Bit-Perfect engine, 3 audiofiele modi en studiomeettools komen naast Mac, iPhone en iPad nu ook naar Windows-pc's en Android-apparaten.",
-      "plat.chipWin": "🪟 Windows 10/11 (Nieuw v1.2)",
-      "plat.chipAnd": "🤖 Android 8.0+ (Nieuw v1.2)",
       "plat.winTag": "WINDOWS DESKTOP • 64-BIT",
       "plat.winTitle": "MuStreamer voor Windows Desktop",
       "plat.winDesc": "Bedien je Hi-Fi systeem rechtstreeks vanaf je Windows-pc met dezelfde donkere Liquid Glass-interface, multi-NIC SSDP-ontdekking (Ethernet + Wi-Fi) en ingebouwde lossless HTTP-proxy.",
@@ -1505,10 +1415,9 @@
       "nav.cta": "アプリを入手",
       "nav.backToApp": "アプリに戻る",
       "nav.menu": "メニュー",
-      "hero.otherPlatforms": "その他のプラットフォーム (Mac, Windows, Android, iOS)",
-      "hero.badge": "新登場 v1.2 • Windows &amp; Android にも対応！",
+      "hero.otherPlatforms": "その他のプラットフォーム",
       "hero.title": "Hi&#8209;Fiシステムに、新たな息吹を。<br><span class=\"text-gradient\">音質への妥協はゼロ。</span>",
-      "hero.lead": "<strong>Mac、iPhone、iPad、Windows 10/11、Android</strong>で使える究極のオーディオファイル・プレーヤー。<strong>Qobuz</strong>、<strong>ローカル音源</strong>の<strong>Bit-Perfect 24-bit/192 kHz</strong>再生に加え、<strong>50,000+ FLACラジオ</strong>・<strong>Podcast</strong>、さらにUPnP向け3モード（<em>Pure FLAC</em>・<em>Cloud Direct</em>・<em>Local WAV</em>）を搭載。",
+      "hero.lead": "UPnPストリーマーで<strong>Qobuz</strong>やお手持ちの音源を最大<strong>24ビット/192 kHz</strong>で再生。ラジオの生放送、ポッドキャスト、NASの音楽もひとつのプレーヤーで楽しめます。",
       "hero.macCaption": "Mac版 無料",
       "hero.macStore": "ダウンロード (.dmg)",
       "hero.iosCaption": "ダウンロード：",
@@ -1516,19 +1425,8 @@
       "hero.subtitle": "<strong>macOS 14+</strong>、<strong>iOS &amp; iPadOS 17+</strong>、<strong>Windows 10/11 (64-bit)</strong>、<strong>Android 8.0+</strong>対応 &bull; UPnP / DLNA Bit-Perfect。",
       "hero.macTip": "<strong>直接インストール:</strong> <strong>Mac</strong>は<code>.dmg</code>を開いてアプリケーションへ（必要時: <em>システム設定 &rarr; プライバシーとセキュリティ &rarr; このまま開く</em>） &bull; <strong>Windows</strong>は<code>.zip</code>を展開して<code>mustreamer.exe</code>を起動（SmartScreen: <em>詳細情報 &rarr; 実行</em>） &bull; <strong>Android</strong>は<code>.apk</code>を開いてインストールを許可。",
       "hero.comingSoon": "<strong>Mac・iPhone・iPad・Windows・Android</strong> で提供開始！",
-      "mockup.title": "MuStreamer — Hi-Res Bit-Perfect 再生中 (FLAC 24-bit / 192 kHz)",
-      "mockup.nowPlaying": "再生中 • Qobuz Studio Master",
-      "mockup.decodeLine": "⚡ デコード: ローカル (Mac/iOS オフロード) &bull; 出力: Bit-Perfect WAV ロスレス",
-      "mockup.vumeterTitle": "ステレオ アナログ VUメーター",
-      "mockup.newLabel": "v1.2 新機能",
-      "mockup.newRadio": "50,000+ ライブラジオ &amp; FLAC",
-      "mockup.newPodcast": "ポッドキャスト &amp; 最新エピソード",
-      "mockup.newLocal": "📁 ローカル Hi-Res ファイル",
-      "mockup.newEngine": "⚙️ 3モード: Pure FLAC • Cloud • WAV",
-      "features.badge": "音響エンジニアリング • Apple v1.1 &amp; Win/Android v1.2",
       "features.title": "オーディオファイルによる、オーディオファイルのための設計",
       "features.subtitle": "旧世代プロトコルの限界を超え、音楽の微細なニュアンスまで余すことなく楽しむためのすべての音源と技術を搭載。",
-      "features.newTag": "1.0.1 新機能",
       "features.c7Title": "世界中のライブラジオ (50,000+)",
       "features.c7Desc": "224カ国の放送局とオーディオファイル向けロスレスFLACストリームをライブ曲名表示付きで再生。お気に入り保存、P1–P6プリセット、カスタムURL登録、.M3Uバックアップの書き出し/読み込みに対応。",
       "features.c8Title": "ポッドキャスト &amp; 今日のエピソード",
@@ -1656,12 +1554,9 @@
       "hero.winStore": "Windows (.zip)",
       "hero.andCaption": "APK 無料ダウンロード",
       "hero.andStore": "Android (.apk)",
-      "mockup.newWinAnd": "🪟 Windows 10/11 &amp; 🤖 Android",
       "plat.badge": "メジャーリリース • クロスプラットフォーム",
       "plat.title": "<span class=\"text-gradient\">Windows &amp; Android</span> 版がついに登場",
       "plat.subtitle": "24-bit/192 kHz Bit-Perfectエンジン、3つのハイレゾ送信モード、スタジオ計測ツール一式が、Mac・iPhone・iPadに加えてWindows PCおよびAndroid端末でも利用可能に。",
-      "plat.chipWin": "🪟 Windows 10/11（新 v1.2）",
-      "plat.chipAnd": "🤖 Android 8.0+（新 v1.2）",
       "plat.winTag": "WINDOWS デスクトップ • 64-BIT",
       "plat.winTitle": "MuStreamer for Windows Desktop",
       "plat.winDesc": "同じLiquid GlassダークUI、マルチNIC SSDP自動検出（Ethernet + Wi-Fi）、内蔵ロスレスHTTPプロキシにより、Windows PCからHi-Fi機器を自在にコントロール。",
@@ -1913,8 +1808,9 @@
 
   let activeMobileSection = "home";
 
+  const mobileViewport = window.matchMedia("(max-width: 768px)");
   function isMobileViewport() {
-    return window.matchMedia && window.matchMedia("(max-width: 768px)").matches;
+    return mobileViewport.matches;
   }
 
   function getMobileTargetLabel(target) {
@@ -1978,17 +1874,21 @@
 
     syncMobileNavLabels();
 
-    if (opts.updateHash) {
-      try {
-        const nextHash = safeSection === "home" ? "" : (SECTION_TO_HASH[safeSection] || "");
-        const url = new URL(window.location.href);
-        url.hash = nextHash;
-        window.history.replaceState({}, "", url.toString());
-      } catch (_) {}
+    const anchor = opts.anchor === "#platforms" || opts.anchor === "#download" ? opts.anchor : "";
+    const nextHash = anchor || (safeSection === "home" ? "" : SECTION_TO_HASH[safeSection]);
+    if (opts.updateHash && nextHash !== window.location.hash) {
+      const url = new URL(window.location.href);
+      url.hash = nextHash;
+      window.history.pushState(null, "", url);
     }
 
     if (opts.scroll) {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      const target = anchor && document.getElementById(anchor.slice(1));
+      if (target) {
+        target.scrollIntoView({ block: "start" });
+      } else {
+        window.scrollTo({ top: 0, behavior: "instant" });
+      }
     }
   }
 
@@ -2040,20 +1940,11 @@
         if (page === "index" && MOBILE_SECTIONS.includes(target)) {
           e.preventDefault();
           if (isMobileViewport()) {
-            const hashTargetEl = (rawHref === "#platforms" || rawTarget === "platforms") ? document.getElementById("platforms") : null;
-            activateMobileSection(target, { scroll: !hashTargetEl, updateHash: true });
-            if (hashTargetEl) {
-              hashTargetEl.scrollIntoView({ behavior: "smooth", block: "start" });
-            }
+            activateMobileSection(target, { anchor: rawHref });
           } else {
-            activateMobileSection(target, { scroll: false, updateHash: true });
-            const hash = rawHref.startsWith("#") ? rawHref : SECTION_TO_HASH[target];
-            const el = hash ? document.querySelector(hash) : null;
-            if (el) {
-              el.scrollIntoView({ behavior: "smooth", block: "start" });
-            } else {
-              window.scrollTo({ top: 0, behavior: "smooth" });
-            }
+            activateMobileSection(target, { scroll: false, anchor: rawHref });
+            const el = document.getElementById(rawHref.slice(1));
+            if (el) el.scrollIntoView({ block: "start" });
           }
         }
         closeMobileMenu();
@@ -2067,6 +1958,10 @@
     mobilePlatformsToggle.addEventListener("click", () => {
       const expanded = heroDownloadActions.classList.toggle("show-all-downloads");
       mobilePlatformsToggle.setAttribute("aria-expanded", expanded ? "true" : "false");
+      const dock = document.getElementById("iosBottomDock");
+      if (expanded && dock && mobilePlatformsToggle.getBoundingClientRect().bottom > dock.getBoundingClientRect().top) {
+        heroDownloadActions.scrollIntoView({ block: "start" });
+      }
     });
   }
 
@@ -2204,20 +2099,30 @@
     }
 
     document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-      if (anchor.closest("#mobileNavMenu")) return;
+      if (anchor.closest("#mobileNavMenu, #iosBottomDock")) return;
       anchor.addEventListener("click", (e) => {
         if (!isMobileViewport()) return;
         const target = HASH_TO_SECTION[anchor.getAttribute("href")];
         if (!target) return;
         e.preventDefault();
-        activateMobileSection(target, { scroll: true, updateHash: true });
+        activateMobileSection(target, { anchor: anchor.getAttribute("href") });
         closeMobileMenu();
       });
     });
 
+    // La rotazione di un iPhone può passare dalla scheda singola alla pagina intera.
+    mobileViewport.addEventListener("change", () => {
+      const hash = window.location.hash;
+      if (!hash || !HASH_TO_SECTION[hash]) return;
+      const section = HASH_TO_SECTION[hash];
+      activateMobileSection(section, { scroll: false, updateHash: false });
+      const id = hash === "#tools" ? "audiophile-tools" : hash.slice(1);
+      document.getElementById(id)?.scrollIntoView({ block: "start", behavior: "instant" });
+    });
+
     window.addEventListener("hashchange", () => {
       const target = HASH_TO_SECTION[window.location.hash] || "home";
-      activateMobileSection(target, { scroll: isMobileViewport(), updateHash: false });
+      activateMobileSection(target, { scroll: isMobileViewport(), updateHash: false, anchor: window.location.hash });
     });
   }
 
@@ -2232,6 +2137,8 @@
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
+      if (switcher?.classList.contains("open")) langBtn?.focus();
+      if (mobileSwitcher?.classList.contains("open")) mobileNavBtn?.focus();
       closeLangMenu();
       closeMobileMenu();
     }

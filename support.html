@@ -20,7 +20,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
   <link rel="shortcut icon" href="/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=20261201d">
+  <link rel="stylesheet" href="style.css?v=20261212a">
 </head>
 <body>
 
@@ -150,57 +150,57 @@
       </p>
 
       <!-- FAQ Accordion List -->
-      <div style="display: flex; flex-direction: column; gap: 20px;">
+      <div class="faq-list">
         
-        <div class="mockup-card">
-          <h3 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--accent-light);" data-i18n="support.q1Title">1. Come collego il mio streamer di rete o Naim Mu-so a MuStreamer?</h3>
-          <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="support.q1Text">
+        <details class="faq-item">
+          <summary data-i18n="support.q1Title">1. Come collego il mio streamer di rete o Naim Mu-so a MuStreamer?</summary>
+          <p data-i18n="support.q1Text">
             Assicurati semplicemente che il tuo Mac, iPhone, iPad, PC Windows o smartphone Android sia collegato alla <strong>stessa rete Wi-Fi o Ethernet</strong> dello streamer. All'apertura dell'app, MuStreamer scansiona automaticamente la rete tramite SSDP/UPnP multi-scheda (inclusi Naim Mu-so 1ª/2ª gen, NDX 2, Linn, Cambridge, WiiM e DAC DLNA) mostrando anche nella Diagnostica se lo streamer è collegato via Ethernet o Wi-Fi.
           </p>
-        </div>
+        </details>
 
-        <div class="mockup-card">
-          <h3 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--accent-light);" data-i18n="support.q2Title">2. Come funzionano le 3 modalità: FLAC Puro, Cloud Diretto e WAV Locale?</h3>
-          <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="support.q2Text">
+        <details class="faq-item">
+          <summary data-i18n="support.q2Title">2. Come funzionano le 3 modalità: FLAC Puro, Cloud Diretto e WAV Locale?</summary>
+          <p data-i18n="support.q2Text">
             Dal pannello studio <em>Diagnostica &amp; Motore Audio</em> (accessibile anche dal player su Apple, Windows e Android) scegli tra <strong>3 modalità audiophile</strong>:
             <br>&bull; <strong>WAV Locale (Decodifica LPCM + DSP 64-Bit)</strong>: L'app decodifica in RAM i flussi FLAC/Hi-Res (anche locali), applica EQ parametrico 64-bit, Crossfeed e Fase, e trasmette PCM/WAV non compresso con Seek Istantaneo HTTP Range. Ideale per streamer con CPU leggere.
             <br>&bull; <strong>FLAC Puro (Pass-Through Streamer)</strong>: Ponte HTTP locale byte-per-byte senza decodifica né buffer RAM, preservando lo stream FLAC originale 24-bit/192 kHz fino allo streamer.
             <br>&bull; <strong>Cloud Diretto (Zero-Proxy CDN)</strong>: Invio diretto dell'URL certificato allo streamer con carico CPU prossimo allo zero.
           </p>
-        </div>
+        </details>
 
-        <div class="mockup-card">
-          <h3 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--accent-light);" data-i18n="support.q3Title">3. La modalità Bit-Perfect è sempre garantita?</h3>
-          <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="support.q3Text">
+        <details class="faq-item">
+          <summary data-i18n="support.q3Title">3. La modalità Bit-Perfect è sempre garantita?</summary>
+          <p data-i18n="support.q3Text">
             Sì. MuStreamer non applica alcun ricampionamento software non richiesto. Se un brano è inciso a 24-bit / 96 kHz o 24-bit / 192 kHz, i dati audio digitali vengono preservati bit per bit fino all'ingresso del tuo sistema audio.
           </p>
-        </div>
+        </details>
 
-        <div class="mockup-card">
-          <h3 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--accent-light);" data-i18n="support.q4Title">4. Quali abbonamenti servono per usare Qobuz?</h3>
-          <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="support.q4Text">
+        <details class="faq-item">
+          <summary data-i18n="support.q4Title">4. Quali abbonamenti servono per usare Qobuz?</summary>
+          <p data-i18n="support.q4Text">
             Puoi accedere con il tuo normale abbonamento Qobuz (Studio/Sublime). Le <strong>50.000+ Radio Live</strong>, i <strong>Podcast</strong> e la riproduzione di <strong>File Audio Locali</strong> funzionano invece <strong>gratuitamente e senza alcun abbonamento</strong>.
           </p>
-        </div>
+        </details>
 
-        <div class="mockup-card">
-          <h3 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--accent-light);" data-i18n="support.q5NewTitle">5. Quali novità offrono Apple v1.1 e Windows / Android v1.2?</h3>
-          <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="support.q5NewText">
+        <details class="faq-item">
+          <summary data-i18n="support.q5NewTitle">5. Quali novità offrono Apple v1.1 e Windows / Android v1.2?</summary>
+          <p data-i18n="support.q5NewText">
             Con le nuove release <strong>MuStreamer v1.1 (macOS / iOS / iPadOS)</strong> e <strong>v1.2 (Windows 10/11 &amp; Android)</strong> arrivano:
             <br>&bull; <strong>Supporto Windows 10/11 &amp; Android</strong>: interfaccia Liquid Glass scura, discovery UPnP/DLNA nativo multi-scheda, 3 modalità streaming, VU Meter, FFT, DSP 64-bit e passi volume precisi <code>&plusmn;5%</code>.
             <br>&bull; <strong>Radio Live &amp; Podcast</strong>: oltre 50.000 emittenti da 224 Paesi (inclusi stream FLAC lossless), 6 Preset rapidi P1–P6, import/backup <code>.M3U</code>, Podcast RSS con salti <code>-15s / +30s</code>.
             <br>&bull; <strong>File Audio Locali &amp; Seek Istantaneo</strong>: riproduzione immediata di <code>FLAC, WAV, AIFF, ALAC e MP3</code> con scorrimento rapido HTTP Range e telemetria Ethernet/Wi-Fi.
           </p>
-        </div>
+        </details>
 
-        <div class="mockup-card">
-          <h3 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--accent-light);" data-i18n="support.q5Title">6. Come posso inviare un suggerimento o segnalare un'anomalia?</h3>
-          <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="support.q5Text">
+        <details class="faq-item">
+          <summary data-i18n="support.q5Title">6. Come posso inviare un suggerimento o segnalare un'anomalia?</summary>
+          <p data-i18n="support.q5Text">
             Ogni feedback della community audiophile è prezioso! Puoi inviare segnalazioni o idee di nuove funzionalità in qualsiasi momento:
             <br>&bull; Tramite l'apposita sezione <strong>Invia Feedback</strong> nel pannello Impostazioni dell'app.
             <br>&bull; Scrivendoci via email a: <a href="mailto:mustreamer@outlook.it" style="color: var(--accent-light); font-weight: 600;">mustreamer@outlook.it</a>.
           </p>
-        </div>
+        </details>
 
       </div>
 
@@ -264,7 +264,7 @@
   </footer>
 
   <!-- Multilingua i18n -->
-  <script src="i18n.js?v=20261201b"></script>
+  <script src="i18n.js?v=20261212a"></script>
 
   <!-- Statistiche privacy-first (senza cookie) -->
   <script data-goatcounter="https://gian196.goatcounter.com/count"
