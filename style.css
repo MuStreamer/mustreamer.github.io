@@ -2617,66 +2617,75 @@ footer.site-footer {
 }
 
 /* ==============================================================================
-   Avviso di servizio (banner sotto l'header)
+   Stato del servizio e dettagli su richiesta
    ============================================================================== */
 .service-notice {
-  position: relative;
-  z-index: 5;
-  background:
-    linear-gradient(90deg, rgba(255, 107, 0, 0.16), rgba(255, 133, 51, 0.07) 55%, rgba(255, 107, 0, 0.12));
-  border-bottom: 1px solid rgba(255, 133, 51, 0.28);
-  transition: opacity 0.22s ease, transform 0.22s ease;
+  width: min(100% - 32px, 480px);
+  margin: 12px auto 0;
+  transition: opacity .22s ease;
 }
-.service-notice.is-closing { opacity: 0; transform: translateY(-6px); }
-.service-notice[hidden] { display: none; }
-.service-notice-inner {
+.service-notice.is-closing { opacity: 0; }
+.service-notice summary {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding-top: 11px;
-  padding-bottom: 11px;
+  width: fit-content;
+  min-height: 44px;
+  margin: auto;
+  list-style: none;
+  border-radius: 999px;
+  cursor: pointer;
 }
-.service-notice-icon {
-  flex: 0 0 auto;
+.service-notice summary::-webkit-details-marker { display: none; }
+.service-pill {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  width: 30px;
-  height: 30px;
+  gap: 8px;
+  padding: 6px 11px 6px 13px;
+  border: 1px solid #ff984f38;
+  border-radius: 999px;
+  background: #ff984f0c;
+  color: #e6c6af;
+  font-size: .75rem;
+  font-weight: 550;
+  line-height: 1.3;
+}
+.service-pill::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: #ff984f;
   border-radius: 50%;
-  color: var(--accent-light);
-  background: rgba(255, 107, 0, 0.14);
-  box-shadow: 0 0 0 1px rgba(255, 133, 51, 0.25) inset;
+}
+.service-notice summary:hover .service-pill,
+.service-notice[open] .service-pill { color: #ffb57d; border-color: #ff984f70; }
+.service-notice[open] .service-pill svg { transform: rotate(180deg); }
+.service-notice-inner {
+  display: flex;
+  align-items: flex-start;
+  padding: 10px 4px 10px 15px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  background: var(--bg-surface);
+  text-align: left;
 }
 .service-notice-text {
-  flex: 1 1 auto;
-  margin: 0;
-  font-size: 0.9rem;
-  line-height: 1.45;
+  padding-block: 4px;
   color: var(--text-secondary);
+  font-size: .85rem;
+  line-height: 1.5;
 }
-.service-notice-text strong { color: var(--text-primary); font-weight: 700; }
+.service-notice-text strong { color: var(--text-primary); }
 .service-notice-close {
-  flex: 0 0 auto;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  border: 1px solid var(--border-subtle);
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.04);
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  height: 44px;
+  border: none;
+  background: none;
   color: var(--text-secondary);
   cursor: pointer;
-  transition: var(--transition);
 }
-.service-notice-close:hover { color: var(--text-primary); border-color: var(--border-focus); background: rgba(255, 107, 0, 0.12); }
-.service-notice-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-@media (max-width: 640px) {
-  .service-notice-inner { align-items: flex-start; gap: 10px; padding-top: 10px; padding-bottom: 10px; }
-  .service-notice-icon { width: 26px; height: 26px; }
-  .service-notice-text { font-size: 0.84rem; }
-}
+.service-notice-close:hover { color: var(--accent-light); }
 @media (prefers-reduced-motion: reduce) {
   .service-notice { transition: none; }
 }
@@ -2767,8 +2776,6 @@ html.has-reveal .reveal.is-visible { opacity: 1; transform: none; }
 /* Download e pagine di servizio */
 :focus-visible { outline: 2px solid #ff984f; outline-offset: 4px; }
 .header-cta { color: #160d06; background: #ff8937; box-shadow: none; }
-.hero .service-notice { text-align: left; margin-top: 32px; }
-.hero .service-notice-inner { font-size: .85rem; }
 .faq-item { border-top: 1px solid #ffffff21; }
 .faq-item:last-child { border-bottom: 1px solid #ffffff21; }
 .faq-item summary {
@@ -2816,7 +2823,7 @@ html.has-reveal .reveal.is-visible { opacity: 1; transform: none; }
 }
 @media (max-width: 768px) {
   html { scroll-padding-bottom: calc(90px + env(safe-area-inset-bottom)); }
-  .mobile-nav-btn, .lang-btn, .mobile-nav-option, .lang-option, .service-notice-close {
+  .mobile-nav-btn, .lang-btn, .mobile-nav-option, .lang-option {
     min-height: 44px;
     min-width: 44px;
   }
@@ -2874,7 +2881,7 @@ html.has-reveal .reveal.is-visible { opacity: 1; transform: none; }
   .hero-cta-discover span:last-child { display: none; }
   .hero-cta-discover { color: #ffac70; }
   .get-app { display: none; }
-  .hero .service-notice { margin-top: 18px; }
+  .hero .service-notice { margin-top: 0; }
   .faq-item summary { font-size: .98rem; gap: 14px; padding: 15px 0; }
 }
 
