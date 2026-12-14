@@ -2931,3 +2931,46 @@ html.has-reveal .reveal.is-visible { opacity: 1; transform: none; }
   .hero-art { grid-column: 3; grid-row: 1 / 4; width: 85%; margin-block: 0; }
   .hero-links { margin: 0; }
 }
+
+/* The Mac downloads share a row. Mobile shows them only in “Altre piattaforme”. */
+.hero-actions :is(.hero-cta-mac-store, .hero-cta-mac-dmg) {
+  position: relative;
+}
+.hero-actions .mac-download-label {
+  position: absolute;
+  bottom: calc(100% + 7px);
+  inset-inline: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  color: #b6b9c3;
+  font-size: clamp(.67rem, .9vw, .77rem);
+  line-height: 1.2;
+  font-weight: 600;
+  text-align: center;
+  text-wrap: balance;
+  pointer-events: none;
+}
+.hero-actions .app-store-btn .mac-download-label svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+}
+.hero-actions .hero-cta-mac-dmg .mac-download-label { color: #ffac68; }
+.hero-actions .app-store-btn.hero-cta-mac-dmg {
+  border-color: #ff943f99;
+  background: linear-gradient(115deg, #ff861827, #ff86180e);
+}
+.hero-actions .hero-cta-mac-dmg > svg,
+.hero-actions .hero-cta-mac-dmg .caption { color: #ffb070; }
+.hero-actions .app-store-btn.hero-cta-mac-dmg:hover {
+  border-color: #ff963e;
+  background-color: #ff86181a;
+}
+@media (min-width: 769px) {
+  .hero-actions { padding-top: 24px; }
+}
+@media (max-width: 768px) {
+  .hero-actions.show-all-downloads :is(.hero-cta-mac-store, .hero-cta-mac-dmg) { margin-top: 27px; }
+}

@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
   <link rel="shortcut icon" href="/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=20261212b">
+  <link rel="stylesheet" href="style.css?v=20261214direct8">
 
   <!-- Open Graph / Meta Social -->
   <meta property="og:site_name" content="MuStreamer">
@@ -220,10 +220,27 @@
         <div class="hero-actions" id="download">
           <!-- Mac App Store Official Link -->
           <a href="https://apps.apple.com/app/mustreamer/id6834350144" class="app-store-btn app-store-link hero-cta-mac-store" target="_blank" rel="noopener" data-goatcounter-click="click-mac-appstore" data-goatcounter-title="Click Mac App Store">
+            <span class="mac-download-label">
+              <svg aria-hidden="true" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.25"/><path d="M8 4.5V8l2.5 1.5"/></svg>
+              <span data-i18n="hero.macPrevious">Versione precedente</span>
+            </span>
             <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.64-.78 1.08-1.86.96-2.95-1 .04-2.14.67-2.81 1.45-.58.68-1.1 1.77-.96 2.84 1.12.09 2.19-.57 2.81-1.34z"/></svg>
             <div class="app-store-btn-text">
               <span class="caption" data-i18n="hero.iosCaption">Scarica su</span>
               <span class="store-name">Mac App Store</span>
+            </div>
+          </a>
+
+          <!-- Direct macOS DMG Download -->
+          <a href="downloads/MuStreamer-macOS-8.dmg" class="app-store-btn hero-cta-mac-dmg" download="MuStreamer-macOS.dmg" data-goatcounter-click="download-macos-dmg" data-goatcounter-title="Download macOS (.dmg)">
+            <span class="mac-download-label">
+              <svg aria-hidden="true" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v9m-4-4 4 4 4-4M2 12v2h12v-2"/></svg>
+              <span data-i18n="hero.macRecommended">DMG consigliato</span>
+            </span>
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.64-.78 1.08-1.86.96-2.95-1 .04-2.14.67-2.81 1.45-.58.68-1.1 1.77-.96 2.84 1.12.09 2.19-.57 2.81-1.34z"/></svg>
+            <div class="app-store-btn-text">
+              <span class="caption" data-i18n="hero.macCaption">Mac Direct · 1.2.1 (8)</span>
+              <span class="store-name" data-i18n="hero.macStore">Download (.dmg)</span>
             </div>
           </a>
 
@@ -233,15 +250,6 @@
             <div class="app-store-btn-text">
               <span class="caption" data-i18n="hero.iosCaption">Scarica su</span>
               <span class="store-name">App Store (iOS)</span>
-            </div>
-          </a>
-
-          <!-- Direct macOS DMG Download -->
-          <a href="downloads/MuStreamer-macOS-7.dmg" class="app-store-btn hero-cta-mac-dmg" download="MuStreamer-macOS.dmg" data-goatcounter-click="download-macos-dmg" data-goatcounter-title="Download macOS (.dmg)">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.64-.78 1.08-1.86.96-2.95-1 .04-2.14.67-2.81 1.45-.58.68-1.1 1.77-.96 2.84 1.12.09 2.19-.57 2.81-1.34z"/></svg>
-            <div class="app-store-btn-text">
-              <span class="caption" data-i18n="hero.macCaption">Mac Direct · 1.2.1 (7)</span>
-              <span class="store-name" data-i18n="hero.macStore">Download (.dmg)</span>
             </div>
           </a>
 
@@ -689,7 +697,7 @@
   </div>
 
   <!-- Multilingua i18n -->
-  <script src="i18n.js?v=20261214direct7"></script>
+  <script src="i18n.js?v=20261214direct8"></script>
 
   <!-- Schema animato interattivo Signal Path (WAV Locale / FLAC Puro / Cloud Diretto) -->
   <script>
