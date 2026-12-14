@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>MuStreamer Direct</title>
+    <sparkle:bundleIdentifier>com.gianhifi.mustreamer.u9yh9nzfm2.direct</sparkle:bundleIdentifier>
+    <item>
+      <title>MuStreamer Direct 1.2.1 (7)</title>
+      <pubDate>Mon, 14 Dec 2026 22:17:03 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Prima versione di MuStreamer Direct per Mac Intel e Apple Silicon.
+Nel menu MuStreamer Direct puoi cercare le nuove versioni e scegliere se controllare ogni giorno. L’installazione richiede la tua conferma.</description>
+      <enclosure url="https://mustreamer.github.io/downloads/MuStreamer-macOS-7.dmg" length="17329927" type="application/octet-stream" sparkle:edSignature="rnpoPgpM0IFmava0WZafKG8Bmw0NZPg2nSCqLXb/c9nhn2PqZoJ4JrC0D/CPJJgF5huRjpTPOPnUpMwW2ngCDg=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: E7Ig7W3gn22Ynk4PCQBpJOSoDAMIK5xuDwrYMenu5HXvMf5CAX5+7XuFIbU/oiHcF8QxfAhyi8ZkgHVUnrBxCA==
+length: 1386
+-->
