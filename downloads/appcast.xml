@@ -5,17 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>MuStreamer Direct</title>
     <sparkle:bundleIdentifier>com.gianhifi.mustreamer.u9yh9nzfm2.direct</sparkle:bundleIdentifier>
     <item>
-      <title>MuStreamer Direct 1.2.1 (8)</title>
-      <pubDate>Mon, 14 Dec 2026 22:27:04 GMT</pubDate>
-      <sparkle:version>8</sparkle:version>
+      <title>MuStreamer Direct 1.2.1 (9)</title>
+      <pubDate>Tue, 15 Dec 2026 21:30:14 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
       <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Accesso a Qobuz su Mac
-La finestra di «Accedi con Apple» si apre sopra la pagina Qobuz. Puoi chiuderla e riprovare senza perdere la pagina di accesso.</description>
-      <enclosure url="https://mustreamer.github.io/downloads/MuStreamer-macOS-8.dmg" length="17349746" type="application/octet-stream" sparkle:edSignature="2Zz2kxNTnmQ9JhcdPpA9EubuIKU8dh5N6F95SJFRhi2OGU4KwOrKcP6L727oeckB+XR2D6emoxgt+nJKwmEyBA=="></enclosure>
+      <description sparkle:format="plain-text">Streamer OpenHome
+MuStreamer riconosce da solo anche i renderer OpenHome, compresi quelli senza UPnP AV.
+Novità
+Riproduci subito dopo per album interi, Mappamondo Radio Live, Passaporto e MuWrapped (da attivare in Impostazioni), mini player sempre visibile e Libretto con soli dati reali dell'album.</description>
+      <enclosure url="https://mustreamer.github.io/downloads/MuStreamer-macOS-9.dmg" length="18012359" type="application/octet-stream" sparkle:edSignature="gxG3kAlYgYwuV7ZvvvOP/Oy5hepnlWXf82xJhoRo1JV6xeWYfB3+oP0W+LrkIGH8HSO0WNAnNZJEi/8m8KerBQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mfNUgx3AxabvqyW6RBDoa/I+pOcmsS5CPYhwq+AT1zIN7MmrqPN4Arc1ILbhIRIy1nJw8SZGHcHSS9GTqxgdCw==
-length: 1330
+edSignature: 7MTkpYMC6FsXDckHU8CFae/wt2GAJgA6ZdL83OPg9Xk79My9T8pMSjB8saS6aSM7FQVMYdhrVBngYjU1AkFeDA==
+length: 1478
 -->
