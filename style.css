@@ -784,9 +784,15 @@ header.site-header {
 }
 .hero-actions {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
   margin: 0 auto 18px;
+}
+
+@media (min-width: 1280px) {
+  .hero-actions {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
 }
 
 .hero-actions > a {
@@ -1369,14 +1375,16 @@ footer.site-footer {
   html:not(.device-android) .hero-actions:not(.show-all-downloads) .hero-cta-android,
   html:not(.device-android) .hero-actions:not(.show-all-downloads) .hero-cta-mac-store,
   html:not(.device-android) .hero-actions:not(.show-all-downloads) .hero-cta-mac-dmg,
-  html:not(.device-android) .hero-actions:not(.show-all-downloads) .hero-cta-windows {
+  html:not(.device-android) .hero-actions:not(.show-all-downloads) .hero-cta-windows,
+  html:not(.device-android) .hero-actions:not(.show-all-downloads) .hero-cta-linux {
     display: none;
   }
 
   html.device-android .hero-actions:not(.show-all-downloads) .hero-cta-ios,
   html.device-android .hero-actions:not(.show-all-downloads) .hero-cta-mac-store,
   html.device-android .hero-actions:not(.show-all-downloads) .hero-cta-mac-dmg,
-  html.device-android .hero-actions:not(.show-all-downloads) .hero-cta-windows {
+  html.device-android .hero-actions:not(.show-all-downloads) .hero-cta-windows,
+  html.device-android .hero-actions:not(.show-all-downloads) .hero-cta-linux {
     display: none;
   }
 
@@ -2383,6 +2391,21 @@ footer.site-footer {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
   margin-top: 34px;
+}
+
+.platform-card-linux {
+  grid-column: 1 / -1;
+}
+
+.platform-card-linux .platform-shot-wrap {
+  width: 100%;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.platform-alt-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .platform-card {
