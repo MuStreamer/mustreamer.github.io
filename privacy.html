@@ -148,7 +148,7 @@
     <div class="container" style="max-width: 820px;">
       <span class="badge" style="margin-bottom: 20px;" data-i18n="privacy.badge">Documento Ufficiale</span>
       <h1 class="subpage-title" data-i18n="privacy.title">Informativa sulla Privacy</h1>
-      <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 35px;" data-i18n="privacy.updated">Ultimo aggiornamento: 8 Dicembre 2026</p>
+      <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 35px;" data-i18n="privacy.updated">Ultimo aggiornamento: 24 Dicembre 2026</p>
 
       <div class="mockup-card" style="padding: clamp(24px, 5vw, 40px); background: var(--bg-surface); line-height: 1.8;">
         
@@ -182,12 +182,27 @@
           Le stazioni Radio preferite, i Preset P1–P6, gli URL personalizzati, i Podcast, la Sveglia Hi-Fi e il profilo gusti restano archiviati esclusivamente sul tuo dispositivo. Quando apri <strong>File Audio Locali</strong> (FLAC, WAV, AIFF, ALAC, MP3) su macOS, iOS, Windows o Android, MuStreamer legge i brani solo in locale senza mai caricarli online. Le funzioni <strong>MuAI / MuDJ / Conversazione</strong> sono spente di default e richiedono consenso esplicito revocabile in qualsiasi momento: supportano Apple Intelligence on-device oppure chiavi API personali (BYOK) custodite esclusivamente nel Portachiavi locale e inviate in modo diretto e cifrato (HTTPS/WSS) solo al provider AI da te scelto (Google Gemini, OpenAI, Groq, OpenRouter o server locale), senza mai passare da server di MuStreamer.
         </p>
 
-        <h2 style="font-size: 1.35rem; margin-bottom: 12px; color: var(--accent-light);" data-i18n="privacy.s5Title">6. Nessun Tracciamento o Cookie di Terze Parti</h2>
+        <h2 style="font-size: 1.35rem; margin-bottom: 12px; color: var(--accent-light);" data-i18n="privacy.new6Title">6. Fotocamera e scansione di CD e vinili (iPhone, iPad e Mac)</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 24px;" data-i18n="privacy.new6Text">
+          La fotocamera si accende solo quando scansioni un disco, per leggere il codice a barre o le scritte in copertina. Il riconoscimento avviene sul tuo dispositivo: <strong>le immagini non vengono salvate né inviate</strong>. Per trovare l'album, MuStreamer manda a Qobuz solo il codice a barre o le parole lette. Se Qobuz non conosce il codice, lo chiede a MusicBrainz, un archivio musicale pubblico.
+        </p>
+
+        <h2 style="font-size: 1.35rem; margin-bottom: 12px; color: var(--accent-light);" data-i18n="privacy.new7Title">7. Diario d'ascolto, MuWrapped e Passaporto musicale (iPhone, iPad e Mac)</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 24px;" data-i18n="privacy.new7Text">
+          Voti, note e date del Diario restano <strong>solo sul tuo dispositivo</strong> e puoi cancellarli quando vuoi. Anche le statistiche di MuWrapped e del Passaporto musicale, spente finché non le attivi, restano sul dispositivo. Voti e note arrivano a MuAI solo se accendi l'opzione dedicata: in quel caso vanno al servizio AI che hai scelto tu, senza date né nome dello streamer. Quando nel Passaporto cerchi il paese di un artista, MuStreamer manda a MusicBrainz solo il suo nome.
+        </p>
+
+        <h2 style="font-size: 1.35rem; margin-bottom: 12px; color: var(--accent-light);" data-i18n="privacy.new8Title">8. Foto, testi, podcast e radio: a chi si collega l'app</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 24px;" data-i18n="privacy.new8Text">
+          Per mostrare foto degli artisti, testi, podcast e radio, l'app cerca informazioni pubbliche su servizi esterni: Deezer (foto degli artisti), LRCLIB (testi), iTunes di Apple (podcast e copertine), Radio Browser (elenco delle radio), Wikipedia e MusicBrainz (notizie sugli artisti). Ricevono solo ciò che serve alla ricerca, come titolo e artista, e l'indirizzo IP, come per qualsiasi collegamento a internet. <strong>MuStreamer non manda loro il tuo nome, il tuo account o la cronologia d'ascolto.</strong>
+        </p>
+
+        <h2 style="font-size: 1.35rem; margin-bottom: 12px; color: var(--accent-light);" data-i18n="privacy.s5Title">9. Nessun Tracciamento o Cookie di Terze Parti</h2>
         <p style="color: var(--text-secondary); margin-bottom: 24px;" data-i18n="privacy.s5Text">
           L'applicazione non include tracker pubblicitari, librerie di profilazione, Google Analytics o framework di terze parti per la raccolta di metriche comportamentali.
         </p>
 
-        <h2 style="font-size: 1.35rem; margin-bottom: 12px; color: var(--accent-light);" data-i18n="privacy.s6Title">7. Contatti per la Privacy</h2>
+        <h2 style="font-size: 1.35rem; margin-bottom: 12px; color: var(--accent-light);" data-i18n="privacy.s6Title">10. Contatti per la Privacy</h2>
         <p style="color: var(--text-secondary);" data-i18n="privacy.s6Text">
           Per qualsiasi domanda, chiarimento o richiesta riguardante questa informativa, puoi contattare direttamente il team di sviluppo all'indirizzo email: <a href="mailto:mustreamer@outlook.it" style="color: var(--accent-light); font-weight: 600;">mustreamer@outlook.it</a> oppure consultare la nostra <a href="support.html" style="color: var(--accent-light); text-decoration: underline;">pagina di supporto</a>.
         </p>
@@ -230,7 +245,7 @@
   </footer>
 
   <!-- Multilingua i18n -->
-  <script src="i18n.js?v=20261212b"></script>
+  <script src="i18n.js?v=20261224privacy"></script>
 
   <!-- Statistiche privacy-first (senza cookie) -->
   <script data-goatcounter="https://gian196.goatcounter.com/count"
