@@ -5,20 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>MuStreamer Direct</title>
     <sparkle:bundleIdentifier>com.gianhifi.mustreamer.u9yh9nzfm2.direct</sparkle:bundleIdentifier>
     <item>
-      <title>MuStreamer Direct 1.2.1 (10)</title>
-      <pubDate>Thu, 24 Dec 2026 12:04:45 GMT</pubDate>
-      <sparkle:version>10</sparkle:version>
+      <title>MuStreamer Direct 1.2.1 (11)</title>
+      <pubDate>Thu, 24 Dec 2026 12:44:23 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
       <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Server Media NAS &amp; UPnP
-Scoperta automatica migliorata (anche senza multicast) per trovare più server sullo stesso indirizzo IP, tasto NAS/UPnP sempre visibile in Home e supporto ContentDirectory:2.
-
-Novità
-Percorso del segnale audio, Libretto digitale con crediti toccabili, Diario d'ascolto, Diagnosi con un tasto e Scansione totale della rete, Volume Boost con controllo graduale da tastiera, Limite del volume, ripresa automatica dei podcast, Storie Instagram con 6 stili e citazioni testo, e riserva FLAC migliorata.</description>
-      <enclosure url="https://mustreamer.github.io/downloads/MuStreamer-macOS-10.dmg" length="20176819" type="application/octet-stream" sparkle:edSignature="tk0vRK8aubIrBc5cU1nvIbc9RvmpWTX4pkTk18U7zaPk0AN6rG2iEYznF1Mde9gUXIAuvcrpGLGUXVwXqhBqBg=="></enclosure>
+      <description sparkle:format="plain-text">Nuova grafica Studio Liquid Glass con controlli tattili stratificati e proporzioni calibrate per macOS (barra compatta, effetto hover e zero bottoni piatti)
+Home unificata con accesso rapido a NAS / UPnP, File Locali, Hi-Fi Display, Diario d'ascolto, MuWrapped e Passaporto
+Rifinitura completa su Catalogo, Player, Dispositivi, Strumenti Hi-Fi, Radio, Podcast, Percorso del segnale e Impostazioni</description>
+      <enclosure url="https://mustreamer.github.io/downloads/MuStreamer-macOS-11.dmg" length="20109277" type="application/octet-stream" sparkle:edSignature="W37lr64jsygyUc/8vW3stHA7PeVeNx/LbNyRb7tmeb9i2h4lTcImnvodAsguDr7d76uyrJKJs86IWtbhDWLRBg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: E4g+nR8Jk+jtOo8TIWZz8V3jSOOLyArNOs57Ko5hur9bCl0QFOHcenVR8/zzudX3pqsO+z50dqJ6p9PlkIVHDA==
-length: 1708
+edSignature: MIMeySdG6ZIdXufoH7CwX7Ve5oM0jSHJy9AcwDZygYg4pVNBvuYAvkVWLecre9A+NlbekZjNenTmgbepS4+rAg==
+length: 1577
 -->
