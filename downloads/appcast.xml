@@ -5,19 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>MuStreamer Direct</title>
     <sparkle:bundleIdentifier>com.gianhifi.mustreamer.u9yh9nzfm2.direct</sparkle:bundleIdentifier>
     <item>
-      <title>MuStreamer Direct 1.2.2 (12)</title>
-      <pubDate>Thu, 24 Dec 2026 19:19:12 GMT</pubDate>
-      <sparkle:version>12</sparkle:version>
+      <title>MuStreamer Direct 1.2.2 (13)</title>
+      <pubDate>Thu, 24 Dec 2026 19:58:45 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
       <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Nuova Libreria a scaffale: gli album stanno sul ripiano di legno con i loro dorsi e si aprono con un clic, insieme a MuDJ, playlist e artisti preferiti
-Dal menu in alto scegli l'aspetto dei dorsi e del legno, oppure torni alla vista classica
-Ricerca: i riquadri degli artisti hanno tutti la stessa larghezza
-Flusso di rete: un nome lungo dello streamer va a capo invece di essere tagliato</description>
-      <enclosure url="https://mustreamer.github.io/downloads/MuStreamer-macOS-12.dmg" length="20609129" type="application/octet-stream" sparkle:edSignature="Vr/7WeVtPBSARhYYHjfquCTRrY2x8r5J6vFa2TC4bCZihXLVmhAgSEiFIL/J5+UXcsT17wLLSoRUwz8NdCXgDA=="></enclosure>
+      <description sparkle:format="plain-text">Accesso Qobuz ancora più sicuro: la finestra di login consente solo l'accesso ad account esistenti
+Rifiniture alla procedura guidata chiavi MuAI e conformità privacy aggiornata
+Include la nuova Libreria a scaffale, la grafica Studio Liquid Glass e tutte le novità della 1.2.2</description>
+      <enclosure url="https://mustreamer.github.io/downloads/MuStreamer-macOS-13.dmg" length="20613255" type="application/octet-stream" sparkle:edSignature="4bx5bM+XS6L3XkHO2UOd2DM7NbcMewQNv2zDTWLdUVcvk7hlv5Gk9Jl3uAhFj/8jKThfKfoMStrLC750Bt5iBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7w3yH6g6zHZ7AivSjh1Ae487CkqzIghfOCIk/JCCLZ/HuYPwCMW1flgy8NryWDxLVMqQORMQMtqfIaQ65veyAg==
-length: 1569
+edSignature: uMFDq6WfvlHDRPZ+UkLGk/xsWbDqzcGEvgPicBlFYTahTpmeLW2UhEenUOrzgss7rcHARuc0pd+bcMikC6Y7BA==
+length: 1459
 -->
