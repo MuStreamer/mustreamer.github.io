@@ -5,18 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>MuStreamer Direct</title>
     <sparkle:bundleIdentifier>com.gianhifi.mustreamer.u9yh9nzfm2.direct</sparkle:bundleIdentifier>
     <item>
-      <title>MuStreamer Direct 1.2.1 (11)</title>
-      <pubDate>Thu, 24 Dec 2026 12:44:23 GMT</pubDate>
-      <sparkle:version>11</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <title>MuStreamer Direct 1.2.2 (12)</title>
+      <pubDate>Thu, 24 Dec 2026 19:19:12 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Nuova grafica Studio Liquid Glass con controlli tattili stratificati e proporzioni calibrate per macOS (barra compatta, effetto hover e zero bottoni piatti)
-Home unificata con accesso rapido a NAS / UPnP, File Locali, Hi-Fi Display, Diario d'ascolto, MuWrapped e Passaporto
-Rifinitura completa su Catalogo, Player, Dispositivi, Strumenti Hi-Fi, Radio, Podcast, Percorso del segnale e Impostazioni</description>
-      <enclosure url="https://mustreamer.github.io/downloads/MuStreamer-macOS-11.dmg" length="20109277" type="application/octet-stream" sparkle:edSignature="W37lr64jsygyUc/8vW3stHA7PeVeNx/LbNyRb7tmeb9i2h4lTcImnvodAsguDr7d76uyrJKJs86IWtbhDWLRBg=="></enclosure>
+      <description sparkle:format="plain-text">Nuova Libreria a scaffale: gli album stanno sul ripiano di legno con i loro dorsi e si aprono con un clic, insieme a MuDJ, playlist e artisti preferiti
+Dal menu in alto scegli l'aspetto dei dorsi e del legno, oppure torni alla vista classica
+Ricerca: i riquadri degli artisti hanno tutti la stessa larghezza
+Flusso di rete: un nome lungo dello streamer va a capo invece di essere tagliato</description>
+      <enclosure url="https://mustreamer.github.io/downloads/MuStreamer-macOS-12.dmg" length="20609129" type="application/octet-stream" sparkle:edSignature="Vr/7WeVtPBSARhYYHjfquCTRrY2x8r5J6vFa2TC4bCZihXLVmhAgSEiFIL/J5+UXcsT17wLLSoRUwz8NdCXgDA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MIMeySdG6ZIdXufoH7CwX7Ve5oM0jSHJy9AcwDZygYg4pVNBvuYAvkVWLecre9A+NlbekZjNenTmgbepS4+rAg==
-length: 1577
+edSignature: 7w3yH6g6zHZ7AivSjh1Ae487CkqzIghfOCIk/JCCLZ/HuYPwCMW1flgy8NryWDxLVMqQORMQMtqfIaQ65veyAg==
+length: 1569
 -->
