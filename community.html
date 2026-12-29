@@ -222,13 +222,13 @@
           <div class="community-field" style="margin-top: 14px;">
             <label data-i18n="community.lblRating">Valutazione Complessiva</label>
             <div class="star-picker" id="starPicker" role="radiogroup" aria-label="Valutazione in stelle">
-              <input type="hidden" name="Valutazione_Stelle" id="revStarsInput" value="5 / 5">
-              <button type="button" class="star-btn active" data-star="1" aria-label="1 stella">★</button>
-              <button type="button" class="star-btn active" data-star="2" aria-label="2 stelle">★</button>
-              <button type="button" class="star-btn active" data-star="3" aria-label="3 stelle">★</button>
-              <button type="button" class="star-btn active" data-star="4" aria-label="4 stelle">★</button>
-              <button type="button" class="star-btn active" data-star="5" aria-label="5 stelle">★</button>
-              <span class="star-picker-label" id="starPickerLabel">5 / 5</span>
+              <input type="hidden" name="Valutazione_Stelle" id="revStarsInput" value="Non indicata">
+              <button type="button" class="star-btn" data-star="1" aria-label="1 stella">★</button>
+              <button type="button" class="star-btn" data-star="2" aria-label="2 stelle">★</button>
+              <button type="button" class="star-btn" data-star="3" aria-label="3 stelle">★</button>
+              <button type="button" class="star-btn" data-star="4" aria-label="4 stelle">★</button>
+              <button type="button" class="star-btn" data-star="5" aria-label="5 stelle">★</button>
+              <span class="star-picker-label" id="starPickerLabel">– / 5</span>
             </div>
           </div>
 
@@ -266,6 +266,43 @@
         <div id="userSubmittedThreads" class="community-threads-list" style="margin-bottom: 18px;"></div>
 
         <div class="community-threads-list">
+
+          <!-- Domanda reale ricevuta dal modulo — 2026-12-29 -->
+          <article class="mockup-card community-thread-card" lang="fr">
+            <div class="thread-top">
+              <div class="thread-author">
+                <div class="thread-avatar" aria-hidden="true">J</div>
+                <div>
+                  <div class="thread-author-name">
+                    jlbulli
+                    <span class="thread-setup-tag">WiiM Ultra</span>
+                  </div>
+                  <div class="thread-date" lang="it">29 Dicembre 2026</div>
+                </div>
+              </div>
+              <div class="thread-meta-right">
+                <span class="thread-cat-badge" lang="it">🎧 Domanda Tecnica</span>
+              </div>
+            </div>
+
+            <h3 class="thread-title">Problème avec Wiim ultra</h3>
+            <p class="thread-body">
+              Bonjour,<br>
+              Mu streamer fonctionne sur Yamaha isx-18d mais ne fonctionne pas sur Wiim ultra que ce soit Qobuz ou radio , ça mouline.<br>
+              Y a t-il un réglage spécifique?<br>
+              Cordialement
+            </p>
+
+            <details style="margin: -4px 0 0; font-size: 0.86rem; color: var(--text-muted);" lang="it">
+              <summary style="cursor: pointer; color: var(--accent-light); font-weight: 600;">🌐 Traduzione / English Translation</summary>
+              <div style="margin-top: 10px; padding: 12px 14px; border-radius: 10px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); line-height: 1.6; color: var(--text-secondary);">
+                <p style="margin-bottom: 10px;"><strong>IT — «Problema con WiiM Ultra»</strong><br>
+                Buongiorno, MuStreamer funziona su Yamaha ISX-18D ma non funziona su WiiM Ultra, né con Qobuz né con la radio: continua a caricare. C'è un'impostazione specifica? Cordiali saluti</p>
+                <p style="margin: 0;" lang="en"><strong>EN — “Problem with WiiM Ultra”</strong><br>
+                Hello, MuStreamer works on the Yamaha ISX-18D but does not work on the WiiM Ultra, with either Qobuz or radio: it just keeps loading. Is there a specific setting? Kind regards</p>
+              </div>
+            </details>
+          </article>
 
           <!-- Recensione Reale Verificata #1 — 2026-12-08 -->
           <article class="mockup-card community-thread-card" lang="zh-Hant">
@@ -348,12 +385,27 @@
       var starBtns = document.querySelectorAll("#starPicker .star-btn");
       var starsInput = document.getElementById("revStarsInput");
       var starLabel = document.getElementById("starPickerLabel");
-      var currentStars = 5;
+      var currentStars = 0;
+
+      var MSG = {
+        it: { sent: "✅ Grazie! Il messaggio è arrivato a Gianluca. Sarà visibile a tutti solo dopo la verifica.", failed: "⚠️ Invio dal sito non riuscito. Si apre la tua app email: invia da lì il messaggio a mustreamer@outlook.it.", pending: "Inviato allo sviluppatore • Visibile solo a te finché non viene pubblicato" },
+        en: { sent: "✅ Thank you! Your message has reached Gianluca. It will be public only after it is verified.", failed: "⚠️ The site could not send your message. Your email app is opening: send it from there to mustreamer@outlook.it.", pending: "Sent to the developer • Only you can see it until it is published" },
+        fr: { sent: "✅ Merci ! Votre message est bien arrivé à Gianluca. Il ne sera public qu'après vérification.", failed: "⚠️ L'envoi depuis le site a échoué. Votre application e-mail s'ouvre : envoyez le message à mustreamer@outlook.it.", pending: "Envoyé au développeur • Visible uniquement par vous jusqu'à sa publication" },
+        de: { sent: "✅ Danke! Deine Nachricht ist bei Gianluca angekommen. Sie wird erst nach Prüfung öffentlich.", failed: "⚠️ Das Senden über die Website ist fehlgeschlagen. Deine E-Mail-App wird geöffnet: Sende die Nachricht an mustreamer@outlook.it.", pending: "An den Entwickler gesendet • Bis zur Veröffentlichung nur für dich sichtbar" },
+        es: { sent: "✅ ¡Gracias! Tu mensaje ha llegado a Gianluca. Solo será público después de verificarse.", failed: "⚠️ No se pudo enviar desde el sitio. Se abre tu app de correo: envía el mensaje a mustreamer@outlook.it.", pending: "Enviado al desarrollador • Solo tú lo ves hasta que se publique" },
+        pt: { sent: "✅ Obrigado! A sua mensagem chegou ao Gianluca. Só ficará pública depois de verificada.", failed: "⚠️ Não foi possível enviar a partir do site. A sua app de email vai abrir: envie a mensagem para mustreamer@outlook.it.", pending: "Enviado ao programador • Visível só para si até ser publicado" },
+        nl: { sent: "✅ Bedankt! Je bericht is bij Gianluca aangekomen. Het wordt pas na controle openbaar.", failed: "⚠️ Verzenden via de site is mislukt. Je e-mailapp wordt geopend: stuur het bericht naar mustreamer@outlook.it.", pending: "Naar de ontwikkelaar gestuurd • Alleen zichtbaar voor jou tot het is gepubliceerd" },
+        ja: { sent: "✅ ありがとうございます！メッセージはGianlucaに届きました。確認後に公開されます。", failed: "⚠️ サイトから送信できませんでした。メールアプリが開きますので、mustreamer@outlook.it 宛てに送信してください。", pending: "開発者に送信済み • 公開されるまで自分にのみ表示されます" }
+      };
+      function msg(key) {
+        var lang = (document.documentElement.lang || "it").slice(0, 2);
+        return (MSG[lang] || MSG.en)[key];
+      }
 
       function updateStars(val) {
         currentStars = val;
-        if (starsInput) starsInput.value = val + " / 5";
-        if (starLabel) starLabel.textContent = val + " / 5";
+        if (starsInput) starsInput.value = val ? val + " / 5" : "Non indicata";
+        if (starLabel) starLabel.textContent = (val || "–") + " / 5";
         starBtns.forEach(function (btn) {
           var s = parseInt(btn.getAttribute("data-star"), 10);
           btn.classList.toggle("active", s <= val);
@@ -374,7 +426,7 @@
       function renderLocalPost(item) {
         if (!userList) return;
         var initials = (item.name || "U").trim().split(/\s+/).map(function (w) { return w[0]; }).join("").toUpperCase().slice(0, 2) || "HI";
-        var starsStr = "★★★★★".slice(0, item.stars || 5) + "☆☆☆☆☆".slice(0, 5 - (item.stars || 5));
+        var starsStr = item.stars ? "★★★★★".slice(0, item.stars) + "☆☆☆☆☆".slice(0, 5 - item.stars) : "";
         var card = document.createElement("article");
         card.className = "mockup-card community-thread-card";
         card.style.borderColor = "rgba(255, 107, 0, 0.45)";
@@ -401,7 +453,7 @@
         }
         var dateDiv = document.createElement("div");
         dateDiv.className = "thread-date";
-        dateDiv.textContent = "Inviata allo sviluppatore • Visibile solo a te finché non viene approvata e pubblicata";
+        dateDiv.textContent = msg("pending");
         authorInfo.appendChild(authorName);
         authorInfo.appendChild(dateDiv);
         authorWrap.appendChild(av);
@@ -451,7 +503,7 @@
           var message = document.getElementById("revMessage").value.trim();
           if (!name || !email || !title || !message) return;
 
-          var subj = "[MuStreamer Forum - " + category + " " + currentStars + "★] " + title + " (da " + name + ")";
+          var subj = "[MuStreamer Forum - " + category + (currentStars ? " " + currentStars + "★" : "") + "] " + title + " (da " + name + ")";
           var hiddenSubj = document.getElementById("formHiddenSubject");
           if (hiddenSubj) hiddenSubj.value = subj;
 
@@ -476,13 +528,15 @@
               Email: email,
               Impianto_HiFi: setup || "Non specificato",
               Categoria: category,
-              Stelle: currentStars + " / 5",
+              Stelle: currentStars ? currentStars + " / 5" : "Non indicata",
               Titolo: title,
               Messaggio: message
             })
           })
           .then(function (res) { return res.json(); })
-          .then(function () {
+          .then(function (data) {
+            // FormSubmit risponde success "false" quando il messaggio non è stato consegnato
+            if (!data || String(data.success) !== "true") throw new Error("not delivered");
             renderLocalPost(postObj);
             try {
               var arr = JSON.parse(localStorage.getItem("mustreamer_user_forum_posts") || "[]");
@@ -490,19 +544,18 @@
               localStorage.setItem("mustreamer_user_forum_posts", JSON.stringify(arr));
             } catch (err) {}
             form.reset();
-            updateStars(5);
+            updateStars(0);
             if (banner) {
               banner.style.display = "block";
-              banner.textContent = "✅ Grazie! La tua recensione è stata pubblicata qui sotto e una notifica email è stata recapitata a Gianluca (mustreamer@outlook.it).";
+              banner.textContent = msg("sent");
             }
           })
           .catch(function () {
-            renderLocalPost(postObj);
-            var mailBody = "Nome: " + name + "\nEmail: " + email + "\nImpianto: " + (setup || "-") + "\nValutazione: " + currentStars + "/5\n\n" + title + "\n\n" + message;
+            var mailBody = "Nome: " + name + "\nEmail: " + email + "\nImpianto: " + (setup || "-") + "\nValutazione: " + (currentStars ? currentStars + "/5" : "-") + "\n\n" + title + "\n\n" + message;
             window.location.href = "mailto:mustreamer@outlook.it?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(mailBody);
             if (banner) {
               banner.style.display = "block";
-              banner.textContent = "✅ Il tuo post è visibile qui sotto! Si è aperta anche la tua app email per confermare l'invio diretto a mustreamer@outlook.it.";
+              banner.textContent = msg("failed");
             }
           })
           .finally(function () {
