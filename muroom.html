@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="it" data-page="muroom">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#08090c">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>MuRoom — Come suona casa tua? | MuStreamer</title>
+  <meta id="metaDesc" name="description" content="MuRoom è lo spazio di MuStreamer dedicato all’acustica di casa. Ricrea la stanza, posiziona l’impianto e confronta diverse soluzioni in 3D.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mustreamer.github.io/muroom.html">
+  <meta property="og:site_name" content="MuStreamer">
+  <meta property="og:title" content="MuRoom — Come suona casa tua? | MuStreamer">
+  <meta property="og:url" content="https://mustreamer.github.io/muroom.html">
+  <meta property="og:image" content="https://mustreamer.github.io/assets/muroom/cinema.webp">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css?v=20261214direct8">
+  <link rel="stylesheet" href="muroom.css?v=1">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="mobile-nav-switcher" id="mobileNavSwitcher">
+        <button type="button" class="mobile-nav-btn" id="mobileNavBtn" aria-haspopup="true" aria-expanded="false" aria-label="Pagine del sito">
+          <svg class="mobile-nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+          <span class="menu-btn-label" data-i18n="nav.menu">Menu</span>
+          <span class="sr-only" id="currentMobilePage">MuRoom</span>
+        </button>
+        <div class="mobile-nav-menu" id="mobileNavMenu" role="menu">
+          <a href="index.html#home" class="mobile-nav-option" data-mobile-target="home" role="menuitem">
+            <span class="mobile-nav-opt-label" data-i18n="footer.home">Home</span>
+            <span class="mobile-nav-opt-dot" aria-hidden="true"></span>
+          </a>
+          <a href="index.html#platforms" class="mobile-nav-option" data-mobile-target="platforms" role="menuitem">
+            <span class="mobile-nav-opt-label" data-i18n="nav.platforms">Windows &amp; Android</span>
+            <span class="mobile-nav-opt-dot" aria-hidden="true"></span>
+          </a>
+          <a href="index.html#features" class="mobile-nav-option" data-mobile-target="features" role="menuitem">
+            <span class="mobile-nav-opt-label" data-i18n="nav.features">Caratteristiche</span>
+            <span class="mobile-nav-opt-dot" aria-hidden="true"></span>
+          </a>
+          <a href="index.html#audiophile-tools" class="mobile-nav-option" data-mobile-target="tools" role="menuitem">
+            <span class="mobile-nav-opt-label" data-i18n="nav.tools">Strumenti Hi-Fi</span>
+            <span class="mobile-nav-opt-dot" aria-hidden="true"></span>
+          </a>
+          <a href="index.html#story" class="mobile-nav-option" data-mobile-target="story" role="menuitem">
+            <span class="mobile-nav-opt-label" data-i18n="nav.story">La Nostra Storia</span>
+            <span class="mobile-nav-opt-dot" aria-hidden="true"></span>
+          </a>
+          <a href="index.html#specs" class="mobile-nav-option" data-mobile-target="specs" role="menuitem">
+            <span class="mobile-nav-opt-label" data-i18n="nav.specs">Specifiche</span>
+            <span class="mobile-nav-opt-dot" aria-hidden="true"></span>
+          </a>
+          <div class="mobile-nav-divider" role="separator"></div>
+          <a href="muroom.html" class="mobile-nav-option active" aria-current="page" data-mobile-target="muroom" role="menuitem">
+            <span class="mobile-nav-opt-label">MuRoom</span>
+            <span class="mobile-nav-opt-dot" aria-hidden="true"></span>
+          </a>
+          <a href="community.html" class="mobile-nav-option" data-mobile-target="community" role="menuitem">
+            <span class="mobile-nav-opt-label" data-i18n="nav.community">Recensioni & Forum</span>
+            <span class="mobile-nav-opt-dot" aria-hidden="true"></span>
+          </a>
+          <a href="support.html" class="mobile-nav-option" data-mobile-target="support" role="menuitem">
+            <span class="mobile-nav-opt-label" data-i18n="nav.support">Supporto</span>
+            <span class="mobile-nav-opt-dot" aria-hidden="true"></span>
+          </a>
+          <a href="privacy.html" class="mobile-nav-option" data-mobile-target="privacy" role="menuitem">
+            <span class="mobile-nav-opt-label" data-i18n="nav.privacy">Privacy Policy</span>
+            <span class="mobile-nav-opt-dot" aria-hidden="true"></span>
+          </a>
+          <div class="mobile-nav-divider" role="separator"></div>
+          <div class="mobile-nav-social-row">
+            <a href="https://www.instagram.com/mustreamer?lqvp=MWM2YmZ0YnYxd2Vmdw%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener" class="mobile-nav-social-btn social-instagram" aria-label="Instagram @mustreamer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a href="https://www.reddit.com/r/mustreamer/s/UZPLtdZdLY" target="_blank" rel="noopener" class="mobile-nav-social-btn social-reddit" aria-label="Reddit r/mustreamer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg>
+              <span>Reddit</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <a href="index.html" class="brand">
+        <img src="assets/icon.png" alt="MuStreamer Logo" class="brand-icon" width="36" height="36">
+        <span>Mu<span class="text-accent">Streamer</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#features" data-i18n="nav.features">Caratteristiche</a></li>
+        <li><a href="community.html" data-i18n="nav.community">Recensioni & Forum</a></li>
+        <li><a href="support.html" data-i18n="nav.support">Supporto</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="nav-social-group" aria-label="Social MuStreamer">
+          <a href="https://www.instagram.com/mustreamer?lqvp=MWM2YmZ0YnYxd2Vmdw%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener" class="nav-social-link social-instagram" title="Instagram @mustreamer" aria-label="Instagram @mustreamer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://www.reddit.com/r/mustreamer/s/UZPLtdZdLY" target="_blank" rel="noopener" class="nav-social-link social-reddit" title="Reddit r/mustreamer" aria-label="Reddit r/mustreamer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg>
+          </a>
+        </div>
+        <div class="lang-switcher" id="langSwitcher">
+          <button type="button" class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Cambia lingua">
+            <span class="lang-flag" id="currentLangFlag">🇮🇹</span>
+            <span class="lang-code" id="currentLangCode">IT</span>
+            <svg class="lang-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="lang-menu" id="langMenu" role="listbox" aria-label="Seleziona lingua">
+            <button type="button" class="lang-option active" data-lang="it" role="option"><span class="lang-opt-flag">🇮🇹</span><span class="lang-opt-name">Italiano</span><span class="lang-opt-check">✓</span></button>
+            <button type="button" class="lang-option" data-lang="en" role="option"><span class="lang-opt-flag">🇬🇧</span><span class="lang-opt-name">English</span><span class="lang-opt-check">✓</span></button>
+            <button type="button" class="lang-option" data-lang="fr" role="option"><span class="lang-opt-flag">🇫🇷</span><span class="lang-opt-name">Français</span><span class="lang-opt-check">✓</span></button>
+            <button type="button" class="lang-option" data-lang="de" role="option"><span class="lang-opt-flag">🇩🇪</span><span class="lang-opt-name">Deutsch</span><span class="lang-opt-check">✓</span></button>
+            <button type="button" class="lang-option" data-lang="es" role="option"><span class="lang-opt-flag">🇪🇸</span><span class="lang-opt-name">Español</span><span class="lang-opt-check">✓</span></button>
+            <button type="button" class="lang-option" data-lang="pt" role="option"><span class="lang-opt-flag">🇵🇹</span><span class="lang-opt-name">Português</span><span class="lang-opt-check">✓</span></button>
+            <button type="button" class="lang-option" data-lang="nl" role="option"><span class="lang-opt-flag">🇳🇱</span><span class="lang-opt-name">Nederlands</span><span class="lang-opt-check">✓</span></button>
+            <button type="button" class="lang-option" data-lang="ja" role="option"><span class="lang-opt-flag">🇯🇵</span><span class="lang-opt-name">日本語</span><span class="lang-opt-check">✓</span></button>
+          </div>
+        </div>
+        <a href="index.html#download" class="header-cta" data-i18n="nav.backToApp">Torna all'App</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="mr-page">
+    <section class="mr-intro">
+      <div class="mr-wrap mr-grid">
+        <div>
+          <div class="mr-tag"><span data-i18n="mr.new">Novità</span> · Mac Direct 1.2.3</div>
+          <h1>Mu<em>Room</em></h1>
+          <h2><span data-i18n="mr.intro">Prima di spostare il divano, prova qui.</span></h2>
+          <p><span data-i18n="mr.summary">MuRoom è lo spazio di MuStreamer dedicato all’acustica di casa. Ricrea la stanza, posiziona l’impianto e confronta diverse soluzioni in 3D.</span></p>
+          <a class="mr-button" href="#tour"><span data-i18n="mr.tour">Come funziona</span> <b aria-hidden="true">↓</b></a>
+        </div>
+        <img src="assets/muroom/iso.webp" width="1420" height="1244" alt="" fetchpriority="high">
+      </div>
+    </section>
+    <section id="tour" class="mr-wrap mr-grid mr-plan">
+      <div>
+        <div class="mr-step">01 &nbsp; / &nbsp; <span data-i18n="mr.plan">Pianta 2D</span></div>
+        <h2><span data-i18n="mr.draw">Disegna il tuo salotto.</span></h2>
+        <p><span data-i18n="mr.drawText">Inserisci larghezza, profondità e altezza. Aggiungi porte, finestre, tappeti e mobili. Sulla pianta sistema i diffusori e indica il posto da cui ascolti.</span></p>
+      </div>
+      <a class="mr-shot" href="assets/muroom/mac-pianta.webp">
+        <img src="assets/muroom/mac-pianta.webp" alt="MuRoom" width="1770" height="1400" loading="lazy">
+        <span><span data-i18n="mr.plan">Pianta 2D</span> <b aria-hidden="true">↗</b></span>
+      </a>
+    </section>
+    <section class="mr-wrap mr-grid">
+      <div>
+        <div class="mr-step">02 &nbsp; / &nbsp; <span data-i18n="mr.view">Stanza 3D</span></div>
+        <h2><span data-i18n="mr.compare">Che cosa cambieresti?</span></h2>
+        <p><span data-i18n="mr.compareText">Se il divano è contro la parete, i bassi possono risultare troppo forti. Con «Migliora la stanza» puoi vedere dove spostarlo e perché. Prova il suggerimento nel modello, poi verifica con un brano che conosci bene.</span></p>
+      </div>
+      <a class="mr-shot" href="assets/muroom/mac-stanza.webp">
+        <img src="assets/muroom/mac-stanza.webp" alt="MuRoom" width="2160" height="1400" loading="lazy">
+        <span><span data-i18n="mr.view">Stanza 3D</span> <b aria-hidden="true">↗</b></span>
+      </a>
+    </section>
+    <section class="mr-demo" hidden>
+      <div class="mr-wrap mr-grid">
+        <div>
+          <div class="mr-step">03 &nbsp; / &nbsp; <span data-i18n="mr.seat">Punto d’ascolto</span></div>
+          <h2><span data-i18n="mr.demo">Prova sulla pianta</span></h2>
+          <p><span data-i18n="mr.move">Spostati sul divano e osserva le distanze dai diffusori. Al centro sono uguali. Questa demo mostra la geometria di una stanza di esempio.</span></p>
+          <div class="mr-range">
+            <div><span data-i18n="mr.left">Diffusore sinistro</span><output for="mr-seat" id="mr-left"></output></div>
+            <div><span data-i18n="mr.right">Diffusore destro</span><output for="mr-seat" id="mr-right"></output></div>
+            <label for="mr-seat" class="sr-only"><span data-i18n="mr.seat">Punto d’ascolto</span></label>
+            <input id="mr-seat" type="range" min="-100" max="100" step="1" value="-55">
+            <button type="button" id="mr-reset"><span data-i18n="mr.center">Torna al centro</span></button>
+          </div>
+        </div>
+        <div class="mr-map">
+          <img src="assets/muroom/plan.webp" width="1230" height="1230" alt="" loading="lazy">
+          <svg viewBox="0 0 615 615" aria-hidden="true">
+            <path id="mr-lines" fill="#ff720027" stroke="#a93900" stroke-width="3" stroke-dasharray="7 5"/>
+            <g fill="#292322" stroke="#fff" stroke-width="2"><circle cx="167" cy="169" r="6"/><circle cx="448" cy="169" r="6"/></g>
+            <g id="mr-point">
+              <circle r="30" fill="#ff680044"/><circle r="16" stroke="#fff" stroke-width="3" fill="#ff6a00"/>
+              <path d="M-7 0H7M0 -7L0 7" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+    <section class="mr-wrap mr-faq">
+      <h2><span data-i18n="mr.more">Oltre la pianta</span></h2>
+      <div>
+          <details>
+            <summary><span data-i18n="mr.build">Posso lasciare alcuni mobili al loro posto?</span></summary>
+            <p><span data-i18n="mr.buildText">Sì. Con «Costruisci la mia stanza» puoi partire da una stanza vuota o da quella attuale, tenere fermi i mobili e scegliere tra musica, TV o entrambe.</span></p>
+          </details>
+          <details>
+            <summary><span data-i18n="mr.gear">Come inserisco l’impianto?</span></summary>
+            <p><span data-i18n="mr.gearText">Nella sezione Impianto aggiungi sorgenti, amplificatore e diffusori. MuRoom confronta le caratteristiche di ampli e casse e ti aiuta a capire se lavorano bene insieme.</span></p>
+          </details>
+          <details>
+            <summary><span data-i18n="mr.ai">Che cosa posso chiedere a MuAI?</span></summary>
+            <p><span data-i18n="mr.aiText">Ad esempio, «Come riduco i bassi senza spostare il divano?». Se configuri MuAI, puoi discutere le proposte per la tua stanza e fissare un budget per eventuali acquisti.</span></p>
+          </details>
+          <details>
+            <summary><span data-i18n="mr.listen">Come posso fare una prova d’ascolto?</span></summary>
+            <p><span data-i18n="mr.listenText">Scegli «Metti a punto ad orecchio». Con i tuoi brani, MuRoom ti guida in quattro passaggi. Ascolta se la voce è al centro, se distingui le note basse, quanto è profonda la scena e se gli acuti ti affaticano. Le risposte aiutano a scegliere gli interventi da provare.</span></p>
+          </details>
+          <details>
+            <summary><span data-i18n="mr.mic">Serve un microfono?</span></summary>
+            <p><span data-i18n="mr.micText">Le stime si basano sul modello. Se vuoi confrontarle con una misura reale, scegli «Misura con microfono». Quando avvii il test, il Mac riproduce un segnale da 20 Hz a 20 kHz per cinque secondi. Puoi poi esaminare la risposta in frequenza e il tempo di riverbero.</span></p>
+          </details>
+      </div>
+    </section>
+    <section class="mr-end">
+      <div class="mr-wrap">
+        <h2><span data-i18n="mr.start">Apri MuRoom sul Mac.</span></h2>
+        <p><span data-i18n="mr.startText">In MuStreamer per Mac Direct, scegli MuRoom nella barra laterale. Se la voce è nascosta, puoi riattivarla nelle impostazioni.</span></p>
+        <a class="mr-button" href="index.html#download"><span data-i18n="mr.download">Scarica per Mac</span> <b aria-hidden="true">→</b></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="brand">
+          <img src="assets/icon.png" alt="MuStreamer" class="brand-icon" width="30" height="30" style="width: 30px; height: 30px;">
+          <span>Mu<span class="text-accent">Streamer</span></span>
+        </div>
+        <div class="footer-nav">
+          <a href="muroom.html">MuRoom</a>
+          <a href="index.html" data-i18n="footer.home">Home</a>
+          <a href="community.html" data-i18n="nav.community">Recensioni & Forum</a>
+          <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+          <a href="support.html" data-i18n="footer.support">Supporto & Contatti</a>
+          <a href="mailto:mustreamer@outlook.it" style="color: var(--accent-light);">mustreamer@outlook.it</a>
+          <span class="footer-social">
+            <a href="https://www.instagram.com/mustreamer?lqvp=MWM2YmZ0YnYxd2Vmdw%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener" class="nav-social-link social-instagram" title="Instagram @mustreamer" aria-label="Instagram @mustreamer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://www.reddit.com/r/mustreamer/s/UZPLtdZdLY" target="_blank" rel="noopener" class="nav-social-link social-reddit" title="Reddit r/mustreamer" aria-label="Reddit r/mustreamer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg>
+            </a>
+            <a href="https://ko-fi.com/mustreamer" target="_blank" rel="noopener" class="nav-social-link social-kofi" title="Supporta MuStreamer su Ko-fi" aria-label="Supporta MuStreamer su Ko-fi">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5a1 1 0 0 1 1-1h14a4 4 0 0 1 0 8h-1.1A6 6 0 0 1 10 17H8a6 6 0 0 1-6-6V5zm15 5h.5a2 2 0 1 0 0-4H17v4zM4 19h14a1 1 0 1 1 0 2H4a1 1 0 1 1 0-2z"/></svg>
+            </a>
+          </span>
+        </div>
+      </div>
+      <div class="footer-disclaimer">
+        <p data-i18n="footer.copy">&copy; 2026 MuStreamer. Tutti i diritti riservati.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Multilingua i18n -->
+  <script src="i18n.js?v=20270102mr"></script>
+
+  <script src="muroom.js?v=1"></script>
+
+  <!-- Statistiche privacy-first (senza cookie) -->
+  <script data-goatcounter="https://gian196.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+
+</body>
+</html>
