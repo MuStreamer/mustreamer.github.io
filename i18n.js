@@ -2205,6 +2205,7 @@
     "": "home",
     "#": "home",
     "#home": "home",
+    "#muroom": "home",
     "#platforms": "home",
     "#download": "home",
     "#features": "features",
@@ -2301,7 +2302,7 @@
 
     syncMobileNavLabels();
 
-    const anchor = opts.anchor === "#platforms" || opts.anchor === "#download" ? opts.anchor : "";
+    const anchor = ["#platforms", "#download", "#muroom"].includes(opts.anchor) ? opts.anchor : "";
     const nextHash = anchor || (safeSection === "home" ? "" : SECTION_TO_HASH[safeSection]);
     if (opts.updateHash && nextHash !== window.location.hash) {
       const url = new URL(window.location.href);
@@ -2498,6 +2499,14 @@
   ensureMobileDock();
 
   if (document.documentElement.getAttribute("data-page") === "index") {
+    // Su mobile la home è una scheda autonoma. Lascia le piattaforme dopo MuRoom.
+    const roomBanner = document.getElementById("muroom");
+    function placeRoomBanner() {
+      const next = document.getElementById(isMobileViewport() ? "platforms" : "story");
+      if (roomBanner && next && roomBanner.nextElementSibling !== next) next.before(roomBanner);
+    }
+    placeRoomBanner();
+
     const initialSection = HASH_TO_SECTION[window.location.hash] || "home";
     activateMobileSection(initialSection, { scroll: false, updateHash: false });
     if (isMobileViewport() && initialSection !== "home") {
@@ -2539,6 +2548,7 @@
 
     // La rotazione di un iPhone può passare dalla scheda singola alla pagina intera.
     mobileViewport.addEventListener("change", () => {
+      placeRoomBanner();
       const hash = window.location.hash;
       if (!hash || !HASH_TO_SECTION[hash]) return;
       const section = HASH_TO_SECTION[hash];

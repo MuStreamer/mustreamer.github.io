@@ -10,6 +10,7 @@
   overflow-wrap: anywhere;
 }
 .mr-banner {
+  text-align: left;
   isolation: isolate;
   background: #120e0b;
   padding: 0;
