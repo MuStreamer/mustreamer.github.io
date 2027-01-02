@@ -5,18 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>MuStreamer Direct</title>
     <sparkle:bundleIdentifier>com.gianhifi.mustreamer.u9yh9nzfm2.direct</sparkle:bundleIdentifier>
     <item>
-      <title>MuStreamer Direct 1.2.3 (14)</title>
-      <pubDate>Sat, 02 Jan 2027 12:25:15 GMT</pubDate>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+      <title>MuStreamer Direct 1.2.4 (15)</title>
+      <pubDate>Sat, 02 Jan 2027 15:49:35 GMT</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">In Impostazioni → Aspetto e schermo puoi scegliere fra cinque nuovi stili per il player. La vista attuale rimane quella predefinita. Con Aria e Solo puoi fare clic sulla copertina per mostrare o nascondere i comandi secondari.
+      <description sparkle:format="plain-text">Player predefinito A · Linea con stelline DJ AI colorate, menu rapido (MuDJ, cambio vibe e Chiedi a MuAI) e comandi più ordinati.
 
-Mini player Studio e Classico, ricerca più compatta e miglioramenti a MuRoom e alla gestione delle librerie Qobuz di grandi dimensioni.</description>
-      <enclosure url="https://mustreamer.github.io/downloads/MuStreamer-macOS-14.dmg" length="36526671" type="application/octet-stream" sparkle:edSignature="J0u/AxqceQLBq8ui5ITrw0B/k5KJyJGE+pkYNZJBJ7VTVkaGIR746QXdKyXnjz4Yya3xlV0Jr8IsxgkDa8UsCQ=="></enclosure>
+MuRoom più fluido e intelligente: posizionamento migliorato anche con «Mobili fermi» (incluso l'appoggio su rack e mobiletti), avviso casse compatto, frecce di precisione 1/5/10 cm e Strumenti Hi-Fi con guide rapide e fix RT60/SPL.
+
+Nuova Newsletter facoltativa zero-server in Impostazioni → Aiuto e community e maggiore stabilità UPnP in rete locale.</description>
+      <enclosure url="https://mustreamer.github.io/downloads/MuStreamer-macOS-15.dmg" length="36644575" type="application/octet-stream" sparkle:edSignature="K0RhY7gIXbvNuYBrlz5XiWiEEoPWT3Iy2WilV/+8jAwnaBpEbE/8OTxdotBfKkOk7wQCufWrk6beLup0DKmSDQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 1j+9SUYydnhklHpySmkrY7b9InMrFRLBf5mMF1lPB8XfstQeg5D5ufD+xv6fNOj6erNJyT1bigCtAjFd4GiTAQ==
-length: 1547
+edSignature: OLGy4fUW8T4knTkQnQyxP9LaR4SRJ67kf129ewdMiiJY6A2JHNbgPzgP+/K57wXg2E6PTvqTFSw6xpGMLxgZAQ==
+length: 1671
 -->
