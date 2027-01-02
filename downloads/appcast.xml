@@ -5,18 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>MuStreamer Direct</title>
     <sparkle:bundleIdentifier>com.gianhifi.mustreamer.u9yh9nzfm2.direct</sparkle:bundleIdentifier>
     <item>
-      <title>MuStreamer Direct 1.2.2 (13)</title>
-      <pubDate>Thu, 24 Dec 2026 19:58:45 GMT</pubDate>
-      <sparkle:version>13</sparkle:version>
-      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <title>MuStreamer Direct 1.2.3 (14)</title>
+      <pubDate>Sat, 02 Jan 2027 12:25:15 GMT</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Accesso Qobuz ancora più sicuro: la finestra di login consente solo l'accesso ad account esistenti
-Rifiniture alla procedura guidata chiavi MuAI e conformità privacy aggiornata
-Include la nuova Libreria a scaffale, la grafica Studio Liquid Glass e tutte le novità della 1.2.2</description>
-      <enclosure url="https://mustreamer.github.io/downloads/MuStreamer-macOS-13.dmg" length="20613255" type="application/octet-stream" sparkle:edSignature="4bx5bM+XS6L3XkHO2UOd2DM7NbcMewQNv2zDTWLdUVcvk7hlv5Gk9Jl3uAhFj/8jKThfKfoMStrLC750Bt5iBw=="></enclosure>
+      <description sparkle:format="plain-text">In Impostazioni → Aspetto e schermo puoi scegliere fra cinque nuovi stili per il player. La vista attuale rimane quella predefinita. Con Aria e Solo puoi fare clic sulla copertina per mostrare o nascondere i comandi secondari.
+
+Mini player Studio e Classico, ricerca più compatta e miglioramenti a MuRoom e alla gestione delle librerie Qobuz di grandi dimensioni.</description>
+      <enclosure url="https://mustreamer.github.io/downloads/MuStreamer-macOS-14.dmg" length="36526671" type="application/octet-stream" sparkle:edSignature="J0u/AxqceQLBq8ui5ITrw0B/k5KJyJGE+pkYNZJBJ7VTVkaGIR746QXdKyXnjz4Yya3xlV0Jr8IsxgkDa8UsCQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: uMFDq6WfvlHDRPZ+UkLGk/xsWbDqzcGEvgPicBlFYTahTpmeLW2UhEenUOrzgss7rcHARuc0pd+bcMikC6Y7BA==
-length: 1459
+edSignature: 1j+9SUYydnhklHpySmkrY7b9InMrFRLBf5mMF1lPB8XfstQeg5D5ufD+xv6fNOj6erNJyT1bigCtAjFd4GiTAQ==
+length: 1547
 -->
